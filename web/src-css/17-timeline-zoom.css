@@ -1,0 +1,145 @@
+/* 时隅样式 · 17-timeline-zoom.css —— 由 styles.css 自动拆分（原 3519-3661 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* ------------------------------------------------------------ timeline zoom */
+.timeline-zoom-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  color: var(--muted-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px);
+}
+.timeline-zoom-row + .timeline-shell { margin-top: 12px; }
+.timeline-zoom-label { letter-spacing: 0.04em; white-space: nowrap; }
+.timeline-zoom-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-soft);
+}
+.timeline-zoom-btn,
+.timeline-zoom-value {
+  height: 21px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--muted);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px);
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+.timeline-zoom-btn { width: 22px; font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 14px); }
+.timeline-zoom-value { min-width: 42px; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); letter-spacing: 0.02em; }
+.timeline-zoom-btn:hover:not(:disabled),
+.timeline-zoom-value:hover { background: var(--lime-soft); color: var(--green); }
+.timeline-zoom-btn:disabled { opacity: 0.28; cursor: default; }
+.timeline-zoom-hint { margin-left: auto; color: var(--muted-2); opacity: 0.72; white-space: nowrap; }
+.timeline-viewport {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  padding-bottom: 2px;
+}
+.timeline-canvas {
+  width: 100%;
+  min-width: 100%;
+}
+.timeline-viewport::-webkit-scrollbar { height: 6px; }
+.timeline-viewport::-webkit-scrollbar-track { background: transparent; }
+.timeline-viewport::-webkit-scrollbar-thumb {
+  min-height: 24px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--scroll-thumb);
+}
+.timeline-viewport::-webkit-scrollbar-thumb:hover { background-color: var(--scroll-thumb-hover); }
+.timeline-viewport::-webkit-scrollbar-button { display: none; }
+@media (max-width: 700px) {
+  .timeline-zoom-hint { display: none; }
+}
+
+
+/* Adaptive timeline ruler labels */
+.hour-scale span {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+.timeline-zoom-granularity {
+  color: var(--muted);
+  white-space: nowrap;
+  padding-left: 8px;
+  border-left: 1px solid var(--line);
+}
+
+
+/* Hide the native horizontal trough; use a floating timeline thumb instead. */
+.timeline-viewport {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+.timeline-viewport::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+.timeline-hscroll {
+  position: relative;
+  height: 7px;
+  margin-top: 5px;
+  pointer-events: none;
+}
+.timeline-hscroll[hidden] { display: none; }
+.timeline-hscroll-thumb {
+  position: absolute;
+  top: 0;
+  height: 5px;
+  min-width: 34px;
+  border-radius: 999px;
+  background: var(--scroll-thumb);
+  pointer-events: auto;
+  cursor: grab;
+  transition: background 140ms ease, height 140ms ease;
+}
+.timeline-hscroll-thumb:hover,
+.timeline-hscroll-thumb:active {
+  height: 6px;
+  background: var(--scroll-thumb-hover);
+}
+.timeline-hscroll-thumb:active { cursor: grabbing; }
+
+
+.timeline-viewport { scroll-behavior: auto !important; }
+html.timeline-scroll-dragging,
+html.timeline-scroll-dragging * { cursor: grabbing !important; user-select: none !important; }
+
+
+/* Ranking → timeline hover linking */
+.track-segments.app-focus .segment {
+  opacity: 0.16;
+  filter: saturate(0.45) brightness(0.97);
+}
+.track-segments.app-focus .segment.app-match {
+  opacity: 1;
+  filter: saturate(1.12) brightness(1.04);
+  box-shadow:
+    0 0 0 1.5px var(--surface),
+    0 0 0 3px var(--green),
+    0 3px 15px rgba(32, 65, 48, 0.24);
+  z-index: 6;
+}
+.track-segments .segment {
+  transition: filter 130ms ease, transform 130ms ease, box-shadow 130ms ease, opacity 160ms ease;
+}
+html[data-theme="dark"] .track-segments.app-focus .segment.app-match {
+  box-shadow:
+    0 0 0 1.5px var(--surface),
+    0 0 0 3px var(--green),
+    0 3px 18px rgba(0, 0, 0, 0.42);
+}
+
+

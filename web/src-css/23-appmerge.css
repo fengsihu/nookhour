@@ -1,0 +1,147 @@
+/* 时隅样式 · 23-appmerge.css —— 应用时长与手动合并表。
+   新增组件，追加在样式最后，不覆盖既有规则。 */
+
+.appmerge-section { margin-top: 26px; }
+
+.appmerge-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.appmerge-head h2 {
+  margin: 4px 0 6px;
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-large, 1) * 16px);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+.appmerge-sub {
+  margin: 0;
+  max-width: 660px;
+  color: var(--muted);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 11px);
+  line-height: 1.7;
+}
+.appmerge-actions { display: flex; gap: 8px; flex-shrink: 0; }
+
+.appmerge-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.appmerge-toolbar > label {
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 11px);
+  color: var(--muted);
+}
+.appmerge-toolbar select,
+.appmerge-toolbar input {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 11px);
+  min-width: 130px;
+}
+.appmerge-toolbar select:focus,
+.appmerge-toolbar input:focus {
+  outline: 2px solid color-mix(in oklab, var(--green) 45%, transparent);
+  outline-offset: 1px;
+}
+.appmerge-hint {
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 10px);
+  color: var(--muted-2);
+}
+
+.appmerge-table-wrap { margin-top: 12px; overflow-x: auto; }
+.appmerge-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 11px);
+}
+.appmerge-table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line-strong);
+  white-space: nowrap;
+}
+.appmerge-table td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+.appmerge-table tbody tr:hover { background: var(--surface-soft); }
+/* 数字列的表头与单元格都右对齐，保证「总时长/今年/本月/本周」上下对齐 */
+.appmerge-table th:nth-child(n + 3):not(:last-child),
+.appmerge-table td:nth-child(n + 3):not(:last-child) {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.appmerge-table th:last-child,
+.appmerge-table td:last-child { text-align: left; }
+.appmerge-name { font-weight: 620; }
+/* 原始名与显示名同一行，避免两行行高把右侧数字挤得上下不对齐 */
+.appmerge-raw {
+  display: inline;
+  margin-left: 6px;
+  font-weight: 400;
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px);
+  color: var(--muted-2);
+}
+.appmerge-danger { color: var(--orange); border-color: color-mix(in oklab, var(--orange) 40%, transparent); }
+.appmerge-danger:hover:not(:disabled) {
+  background: color-mix(in oklab, var(--orange) 12%, transparent);
+  color: var(--orange);
+}
+.appmerge-danger:disabled { opacity: 0.5; }
+.appmerge-exe {
+  color: var(--muted-2);
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+}
+.appmerge-check-head { font-size: 10px; }
+.appmerge-empty {
+  padding: 24px 0 !important;
+  text-align: center;
+  color: var(--muted-2);
+}
+.appmerge-more {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.appmerge-count {
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 10px);
+  color: var(--muted-2);
+}
+.appmerge-loading {
+  margin: 10px 0 0;
+  color: var(--muted-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 10px);
+}
+
+html[data-theme="dark"] .appmerge-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.045);
+}
+
+@media (max-width: 760px) {
+  .appmerge-head { flex-direction: column; }
+  .appmerge-table th:nth-child(4),
+  .appmerge-table td:nth-child(4),
+  .appmerge-table th:nth-child(6),
+  .appmerge-table td:nth-child(6) {
+    display: none;
+  }
+}

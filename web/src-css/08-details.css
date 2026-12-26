@@ -1,0 +1,38 @@
+/* 时隅样式 · 08-details.css —— 由 styles.css 自动拆分（原 1134-1169 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* ----------------------------------------------------------------- details */
+.detail-card { display: flex; flex-direction: column; min-height: 278px; }
+.recent-list { margin-top: 10px; max-height: 202px; overflow-y: auto; padding-right: 4px; scrollbar-width: thin; scrollbar-color: #d9d2c3 transparent; }
+.recent-list::-webkit-scrollbar { width: 4px; }
+.recent-list::-webkit-scrollbar-thumb { background: #d9d2c3; border-radius: 4px; }
+.recent-item {
+  display: grid;
+  grid-template-columns: 83px 8px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(229, 223, 210, 0.64);
+}
+.recent-item:last-child { border-bottom: 0; }
+.recent-time { font-family: var(--display); color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); letter-spacing: 0.01em; white-space: nowrap; }
+.recent-dot { width: 6px; height: 6px; border-radius: 2px; background: var(--app-color); }
+.recent-dot.idle { background: #c8c1b1; }
+.recent-main { min-width: 0; }
+.recent-app { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 10px); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.recent-title { color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+.recent-duration { font-family: var(--display); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9.5px); color: var(--ink-2); white-space: nowrap; }
+
+/* ------------------------------------------------------------------- footer */
+.page-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 5px 3px 0;
+  color: var(--muted-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px);
+}
+.page-foot p { margin: 0; }
+.foot-mark { color: var(--green); font-weight: 650; letter-spacing: 0.05em; }
+.foot-sep { margin: 0 5px; color: var(--line-strong); }
+

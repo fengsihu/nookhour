@@ -1,0 +1,110 @@
+/* 时隅样式 · 10-responsive.css —— 由 styles.css 自动拆分（原 1439-1546 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* --------------------------------------------------------------- responsive */
+@media (max-width: 1240px) {
+  .main { padding: 30px 30px 24px; }
+  .hero-grid, .content-grid { grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.8fr); }
+  .hero-number .num { font-size: clamp(45px, 4.9vw, 62px); }
+}
+@media (max-width: 1080px) {
+  .app-shell { grid-template-columns: 208px minmax(0, 1fr); }
+  .sidebar { padding: 26px 16px 19px; }
+  .main { padding: 28px 24px 22px; }
+  .hero-card { padding: 23px 24px 18px; }
+  .now-card { padding: 21px 20px 18px; }
+  .hero-orbit { right: -92px; }
+  .week-chart { gap: 4px; }
+}
+@media (max-width: 900px) {
+  .app-shell { display: block; }
+  html.desktop-shell .app-shell { padding-top: 42px; }
+  html.desktop-shell .sidebar { height: auto; padding-top: 13px; }
+  html.desktop-shell .main { padding-top: 24px; }
+  html.desktop-shell .topbar { top: 44px; padding: 14px 18px; }
+  .sidebar {
+    position: sticky;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    padding: 13px 20px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    background: rgba(248, 245, 237, 0.9);
+  }
+  .brand { margin: 0; padding: 0; flex: none; }
+  .brand-mark { width: 31px; height: 31px; border-radius: 10px; }
+  .brand-mark svg { width: 25px; height: 25px; }
+  .brand-type b { font-size: calc(var(--font-scale, 1) * var(--font-scale-large, 1) * 17px); }
+  .brand-type small { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 7px); margin-top: 3px; }
+  .side-nav { flex-direction: row; gap: 2px; overflow-x: auto; flex: 1; scrollbar-width: none; }
+  .side-nav::-webkit-scrollbar { display: none; }
+  .nav-item { min-height: 36px; padding: 0 10px; font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11.5px); gap: 6px; white-space: nowrap; }
+  .nav-item svg { width: 15px; height: 15px; }
+  .nav-item.active::before { display: none; }
+  .side-rule, .privacy-note, .sidebar-foot { display: none; }
+  .main { padding: 24px 22px 20px; }
+}
+@media (max-width: 760px) {
+  .topbar { align-items: flex-start; flex-direction: column; gap: 14px; margin-bottom: 20px; }
+  .top-actions { width: 100%; }
+  .period-switch { flex: 1; }
+  .period-switch button { flex: 1; }
+  .live-chip { margin-left: auto; }
+  .mobile-settings { display: grid; place-items: center; width: 35px; height: 35px; border: 1px solid var(--line); border-radius: 11px; background: rgba(255, 253, 248, 0.65); color: var(--muted); }
+  .mobile-settings svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
+  .hero-grid, .content-grid, .bottom-grid, .insights-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-card { min-height: 256px; }
+  .now-card { min-height: 250px; }
+  .content-grid > .card { animation-delay: 70ms; }
+  .bottom-grid > .card { animation-delay: 100ms; }
+  .week-card, .detail-card { min-height: 0; }
+  .phase-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+  .page-foot { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .week-note { display: none !important; }
+  .hour-scale { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); }
+  .segment { font-size: 0; }
+}
+@media (max-width: 520px) {
+  .main { padding: 20px 14px 18px; }
+  .sidebar { padding: 11px 14px; gap: 10px; }
+  .brand-type small { display: none; }
+  .side-nav { justify-content: flex-end; }
+  .nav-item span { display: none; }
+  .nav-item { padding: 0 9px; }
+  .card { padding: 19px 17px; border-radius: 19px; }
+  .hero-card, .now-card { border-radius: 20px; }
+  .hero-card { padding: 21px 20px 17px; }
+  .now-card { padding: 20px 19px 17px; }
+  .hero-number .num { font-size: calc(var(--font-scale, 1) * var(--font-scale-large, 1) * 44px); }
+  .hero-number .unit { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 10px); margin-left: 4px; margin-right: 4px; }
+  .hero-metrics { gap: 10px; }
+  .hero-metric strong { font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px); }
+  .hero-metric small { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); }
+  .hero-orbit { opacity: 0.7; }
+  .hero-top { align-items: flex-start; flex-direction: column; gap: 3px; }
+  .now-elapsed strong { font-size: calc(var(--font-scale, 1) * var(--font-scale-large, 1) * 29px); }
+  .now-wave { margin-top: 10px; }
+  .card-head { gap: 8px; }
+  .date-nav > span { min-width: 72px; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9.5px); }
+  .today-jump { display: none; }
+  .timeline-shell { margin-top: 22px; }
+  .hour-scale span:nth-child(even) { display: none; }
+  .timeline-foot .hover-hint { display: none; }
+  .week-chart-wrap { grid-template-columns: 26px minmax(0, 1fr); }
+  .week-chart { gap: 2px; padding: 0; }
+  .week-caption { margin-left: 31px; }
+  .week-bar { width: 22px; }
+  .recent-item { grid-template-columns: 74px 7px minmax(0, 1fr) auto; gap: 6px; }
+  .modal-body { padding-left: 18px; padding-right: 18px; }
+  .modal-head { padding-left: 18px; padding-right: 18px; }
+  .modal-foot { padding-left: 18px; padding-right: 18px; }
+  .setting-row { align-items: flex-start; }
+  .setting-row select { min-width: 82px; }
+  .setting-actions { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.001ms !important; }
+}
+
+

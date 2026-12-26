@@ -1,0 +1,87 @@
+/* 时隅样式 · 07-week.css —— 由 styles.css 自动拆分（原 1049-1133 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* ------------------------------------------------------------------- week */
+.week-card { min-height: 278px; }
+.week-total { text-align: right; flex: none; }
+.week-total span { display: block; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); margin-bottom: 1px; }
+.week-total strong { font-family: var(--display); font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 15px); font-weight: 500; letter-spacing: -0.02em; }
+.week-chart-wrap { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 5px; margin-top: 17px; }
+.week-axis {
+  height: 145px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 4px;
+  color: var(--muted-2);
+  font-family: var(--display);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px);
+  text-align: right;
+}
+.week-chart {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+  height: 177px;
+  padding: 0 3px;
+}
+.week-chart::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 32px;
+  background-image: linear-gradient(to bottom, rgba(104, 110, 92, 0.075) 1px, transparent 1px);
+  background-size: 100% 25%;
+  pointer-events: none;
+}
+.week-col {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 8px;
+}
+.week-col:hover .week-bar { filter: brightness(0.97); transform: translateY(-2px); }
+.week-col.selected .week-day { color: var(--green); font-weight: 700; }
+.week-col.today .week-date { background: var(--green-deep); color: var(--surface); }
+.week-col.selected:not(.today) .week-date { box-shadow: 0 0 0 1px var(--green); }
+.bar-area { position: relative; width: 100%; height: 145px; display: flex; align-items: flex-end; justify-content: center; }
+.week-bar {
+  width: 25px;
+  max-width: 68%;
+  min-height: 2px;
+  border-radius: 6px 6px 3px 3px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column-reverse;
+  background: #eeeae0;
+  transition: transform 160ms ease, filter 160ms ease;
+}
+.week-bar .bar-part { width: 100%; flex: none; min-height: 1px; background: var(--bar-color); }
+.week-bar .bar-part:last-child { border-radius: 5px 5px 0 0; }
+.week-bar.empty { background: #e9e4d9; }
+.week-day { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); color: var(--muted); line-height: 1.4; }
+.week-date {
+  width: 19px;
+  height: 19px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  color: var(--muted);
+  font-family: var(--display);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px);
+  line-height: 1;
+}
+.week-caption { display: flex; align-items: center; gap: 13px; margin-left: 37px; margin-top: 2px; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); }
+.week-caption > span { display: inline-flex; align-items: center; gap: 4px; }
+.caption-dot { width: 6px; height: 6px; border-radius: 2px; background: #e4ded1; }
+.caption-dot.today { background: var(--green-deep); }
+.caption-dot.selected { border: 1.5px solid var(--green); background: transparent; }
+.week-note { margin-left: auto; }
+.week-empty { display: flex; align-items: center; justify-content: center; height: 100%; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 10px); }
+

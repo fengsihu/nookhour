@@ -1,0 +1,5 @@
+# 时隅 Nookhour
+# 运行时依赖锁版（见 pyproject.toml）；本文件供 pip 直接安装使用。
+pywebview==6.2.1
+pystray==0.19.5
+Pillow>=10.0.0

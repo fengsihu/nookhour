@@ -1,0 +1,613 @@
+/* 时隅样式 · 22-overrides.css —— 由 styles.css 自动拆分（原 5210-5820 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* Detailed technical manual. */
+.manual-intro {
+  margin: 6px 0 10px;
+  color: var(--muted);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px);
+  line-height: 1.65;
+}
+.manual-section {
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+.manual-section > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--ink-2);
+  cursor: pointer;
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 10.5px);
+  font-weight: 650;
+  list-style: none;
+}
+.manual-section > summary::-webkit-details-marker { display: none; }
+.manual-section > summary::after {
+  content: "▾";
+  flex: none;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1;
+}
+.manual-section:not([open]) > summary::after { content: "▸"; }
+.manual-section ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px);
+  line-height: 1.7;
+}
+.manual-section li { margin: 5px 0; }
+.manual-section b { color: var(--ink-2); }
+
+/* Update log embedded in the detailed manual. */
+.manual-changelog details { border-top: 1px dashed var(--line); padding-top: 6px; margin-top: 6px; }
+.manual-changelog details:first-child { border-top: 0; margin-top: 0; padding-top: 0; }
+.manual-changelog summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px);
+  list-style-position: inside;
+}
+.manual-changelog summary:hover { color: var(--ink-2); }
+.manual-changelog .version-tag { color: var(--green); font-weight: 650; }
+.manual-changelog .version-date { margin-left: auto; color: var(--muted-2); }
+.manual-changelog ul { margin: 5px 0 0; padding-left: 26px; }
+.manual-changelog li { margin: 3px 0; color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); line-height: 1.55; }
+
+/* Make the whole shell follow the selected accent, not only controls. */
+:root {
+  --bg: color-mix(in srgb, var(--theme-accent) 13%, #f2efe6);
+  --bg-deep: color-mix(in srgb, var(--theme-accent) 19%, #eae6da);
+  --surface: color-mix(in srgb, var(--theme-accent) 9%, #fffdf8);
+  --surface-soft: color-mix(in srgb, var(--theme-accent) 13%, #f8f5ed);
+  --ink: color-mix(in srgb, var(--theme-accent) 20%, #1d2b23);
+  --ink-2: color-mix(in srgb, var(--theme-accent) 24%, #38473d);
+  --muted: color-mix(in srgb, var(--theme-accent) 17%, #748078);
+  --muted-2: color-mix(in srgb, var(--theme-accent) 11%, #98a099);
+  --line: color-mix(in srgb, var(--theme-accent) 20%, #e5dfd2);
+  --line-strong: color-mix(in srgb, var(--theme-accent) 26%, #d8d1c0);
+  --shadow: 0 18px 45px color-mix(in srgb, var(--theme-accent) 16%, transparent);
+  --hero-1: color-mix(in srgb, var(--theme-accent) 72%, #0b1510);
+  --hero-2: color-mix(in srgb, var(--theme-accent) 84%, #223329);
+  --hero-3: color-mix(in srgb, var(--theme-accent) 64%, #101a14);
+}
+html[data-theme="dark"] {
+  --bg: color-mix(in srgb, var(--theme-accent) 12%, #111111);
+  --bg-deep: color-mix(in srgb, var(--theme-accent) 16%, #0b0b0b);
+  --surface: color-mix(in srgb, var(--theme-accent) 19%, #262626);
+  --surface-soft: color-mix(in srgb, var(--theme-accent) 23%, #2d2d2d);
+  --ink: color-mix(in srgb, var(--theme-accent) 7%, #f0f0ed);
+  --ink-2: color-mix(in srgb, var(--theme-accent) 11%, #d6d6d1);
+  --muted: color-mix(in srgb, var(--theme-accent) 9%, #c8c8c3);
+  --muted-2: color-mix(in srgb, var(--theme-accent) 7%, #aaaaa4);
+  --line: color-mix(in srgb, var(--theme-accent) 22%, #3b3b3b);
+  --line-strong: color-mix(in srgb, var(--theme-accent) 28%, #4c4c4c);
+  --hero-1: color-mix(in srgb, var(--theme-accent) 60%, #0b0b0b);
+  --hero-2: color-mix(in srgb, var(--theme-accent) 72%, #202020);
+  --hero-3: color-mix(in srgb, var(--theme-accent) 52%, #101010);
+}
+body,
+.card,
+.now-card,
+.sidebar,
+.topbar,
+.hero-card {
+  transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease;
+}
+.card,
+.now-card {
+  background-color: color-mix(in srgb, var(--theme-accent) 8%, rgba(255, 253, 248, var(--panel-alpha)));
+}
+.sidebar {
+  background: color-mix(in srgb, var(--theme-accent) 9%, rgba(248, 245, 237, var(--chrome-alpha)));
+}
+.topbar {
+  background: color-mix(in srgb, var(--theme-accent) 8%, rgba(248, 245, 237, 0.3));
+}
+.hero-card {
+  background: linear-gradient(128deg, var(--hero-1) 0%, var(--hero-2) 48%, var(--hero-3) 100%);
+}
+.now-card {
+  background:
+    radial-gradient(320px 220px at 85% 112%, color-mix(in srgb, var(--lime) 24%, transparent), transparent 65%),
+    color-mix(in srgb, var(--theme-accent) 8%, rgba(255, 253, 248, var(--panel-alpha)));
+}
+.period-switch,
+.live-chip,
+.mode-btn,
+.mobile-settings,
+.top-date-nav {
+  background: color-mix(in srgb, var(--theme-accent) 8%, rgba(255, 253, 248, 0.65));
+}
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .now-card {
+  background-color: color-mix(in srgb, var(--theme-accent) 22%, rgba(38, 38, 38, var(--night-panel-alpha)));
+}
+html[data-theme="dark"] .sidebar {
+  background: color-mix(in srgb, var(--theme-accent) 16%, rgba(28, 28, 28, var(--night-panel-alpha)));
+}
+html[data-theme="dark"] .topbar {
+  background: color-mix(in srgb, var(--theme-accent) 18%, rgba(24, 24, 24, 0.3));
+}
+html[data-theme="dark"] .now-card {
+  background:
+    radial-gradient(320px 220px at 85% 112%, color-mix(in srgb, var(--lime) 20%, transparent), transparent 65%),
+    color-mix(in srgb, var(--theme-accent) 22%, rgba(38, 38, 38, var(--night-panel-alpha)));
+}
+html[data-theme="dark"] .period-switch,
+html[data-theme="dark"] .live-chip,
+html[data-theme="dark"] .top-date-nav {
+  background: color-mix(in srgb, var(--theme-accent) 18%, rgba(35, 48, 39, 0.72));
+}
+body.low-memory,
+body.low-memory .card,
+body.low-memory .now-card,
+body.low-memory .sidebar,
+body.low-memory .topbar,
+body.low-memory .hero-card { transition: none; }
+
+html[data-theme="dark"] .hero-card {
+  background:
+    radial-gradient(500px 300px at 94% -18%, color-mix(in srgb, var(--lime) 16%, transparent), transparent 62%),
+    linear-gradient(128deg, var(--hero-1) 0%, var(--hero-2) 48%, var(--hero-3) 100%);
+}
+
+/* Theme gradient presets and custom two-color gradients. */
+.gradient-picker,
+.gradient-custom {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 7px;
+  flex: none;
+}
+.gradient-picker { max-width: 210px; }
+.gradient-swatch {
+  width: 34px;
+  height: 22px;
+  padding: 0;
+  border-radius: 7px;
+  border: 2px solid transparent;
+  background: linear-gradient(135deg, var(--g1), var(--g2));
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.gradient-swatch:hover { transform: scale(1.08); }
+.gradient-swatch.active { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--green); }
+.gradient-clear {
+  min-height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--muted);
+  font: inherit;
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px);
+  cursor: pointer;
+}
+.gradient-clear:hover { color: var(--ink-2); border-color: var(--green); }
+.gradient-custom input[type="color"] {
+  width: 30px;
+  height: 27px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface);
+  cursor: pointer;
+}
+.gradient-custom > span { color: var(--muted-2); }
+@media (max-width: 520px) {
+  .gradient-picker,
+  .gradient-custom { justify-content: flex-start; }
+}
+
+/* Theme gradients share the same accent variables as solid themes. */
+:root {
+  --theme-accent-2: var(--theme-accent);
+  --theme-gradient: linear-gradient(135deg, var(--theme-accent), var(--theme-accent-2));
+  --hero-2: color-mix(in srgb, var(--theme-accent-2) 84%, #223329);
+}
+html[data-theme="dark"] {
+  --hero-2: color-mix(in srgb, var(--theme-accent-2) 72%, #202020);
+}
+.primary-button,
+.primary-button:hover {
+  background: var(--theme-gradient);
+  border-color: transparent;
+}
+.primary-button:hover { filter: brightness(0.94); }
+.switch input:checked + .switch-track,
+.period-switch button.active,
+.mode-switch button.active {
+  background: var(--theme-gradient);
+  border-color: transparent;
+}
+
+/* Expand any main chart card into a large reading view. */
+.chart-expand {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  margin-left: 2px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-soft);
+  color: var(--muted);
+  cursor: pointer;
+}
+.chart-expand:hover { color: var(--green); border-color: var(--green); background: var(--lime-soft); }
+.chart-expand svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.chart-expand-backdrop {
+  position: fixed;
+  top: var(--chart-stage-top, 0px);
+  left: var(--chart-stage-left, 0px);
+  right: var(--chart-stage-right, 0px);
+  bottom: var(--chart-stage-bottom, 0px);
+  z-index: 870;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.chart-card-expanded {
+  position: fixed !important;
+  top: var(--chart-card-top, var(--chart-stage-top, 24px)) !important;
+  left: var(--chart-stage-left, 24px) !important;
+  right: var(--chart-stage-right, 24px) !important;
+  bottom: auto !important;
+  z-index: 880 !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: var(--chart-stage-height, calc(100vh - 48px)) !important;
+  margin: 0 !important;
+  overflow: auto !important;
+  transform-origin: top left;
+  will-change: transform;
+  background: color-mix(in srgb, var(--theme-accent) 8%, rgba(255, 253, 248, var(--panel-alpha))) !important;
+  backdrop-filter: blur(var(--panel-blur)) saturate(1.04) !important;
+  -webkit-backdrop-filter: blur(var(--panel-blur)) saturate(1.04) !important;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28) !important;
+  animation: none !important;
+}
+html[data-theme="dark"] .chart-card-expanded {
+  background: color-mix(in srgb, var(--theme-accent) 22%, rgba(38, 38, 38, var(--night-panel-alpha))) !important;
+}
+body.low-memory .chart-card-expanded {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.chart-card-expanded .chart-expand { color: var(--green); border-color: var(--green); }
+.chart-card-expanded .timeline-viewport { min-height: 120px; }
+body.low-memory .chart-expand-backdrop { backdrop-filter: none; -webkit-backdrop-filter: none; }
+@media (max-width: 640px) {
+  .chart-card-expanded { max-height: var(--chart-stage-height, calc(100vh - 20px)) !important; }
+}
+
+/* Actual chart geometry, not just the card, grows in the expanded view. */
+.chart-card-expanded .category-overview { grid-template-columns: 220px minmax(0, 1fr); }
+.chart-card-expanded .category-donut { width: 220px; height: 220px; }
+.chart-card-expanded .category-center strong { font-size: calc(var(--font-scale, 1) * var(--font-scale-large, 1) * 26px); }
+.chart-card-expanded .week-chart { height: 260px; }
+.chart-card-expanded .bar-area { height: 220px; }
+.chart-card-expanded .week-axis { height: 220px; }
+.chart-card-expanded .monthly-trend { height: 220px; }
+.chart-card-expanded .candle-chart-wrap { min-height: 300px; }
+
+body.chart-expanded-open { overflow: hidden; }
+
+/* Bars scale with the wider columns instead of staying at their normal width. */
+.chart-card-expanded .week-bar { width: 52%; max-width: 72px; }
+.chart-card-expanded .week-date { width: 24px; height: 24px; }
+.chart-card-expanded .week-day { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9.5px); }
+.chart-card-expanded .week-axis { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); }
+
+.chart-head-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: none;
+  min-width: 0;
+}
+
+.chart-expanded-placeholder {
+  min-width: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Header action rail: the expand button's center follows the h2 title center,
+   independent of how tall the neighbouring controls are. */
+.chart-head-actions .chart-expand {
+  align-self: flex-start;
+  margin-top: 16px;
+}
+
+/* One header baseline for every chart card: left title block, period/view
+   controls, and the expand button all share the same vertical center. */
+.has-chart-expand .card-head,
+.has-chart-expand .calendar-head { align-items: center; }
+.chart-head-actions { align-items: center; }
+.chart-head-actions .chart-expand {
+  align-self: center;
+  margin-top: 0;
+}
+.has-chart-expand .week-head-right {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+.has-chart-expand .week-total {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.has-chart-expand .week-total span {
+  display: inline;
+  margin-bottom: 0;
+}
+.has-chart-expand .week-total strong { display: inline; }
+
+/* Final header standard: one right-aligned action rail, centered on the h2
+   title line. This applies to every chart card and calendar. */
+.has-chart-expand .card-head,
+.has-chart-expand .calendar-head {
+  position: relative;
+  align-items: flex-start;
+}
+.has-chart-expand .chart-head-actions {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  transform: translateY(-50%);
+  align-items: center;
+}
+.has-chart-expand .chart-head-actions .chart-expand {
+  align-self: center;
+  margin-top: 0;
+}
+
+/* Weekly header: controls share the same height, not the same width. */
+.has-chart-expand .week-head-right .week-tabs {
+  height: 28px;
+  justify-content: center;
+}
+.has-chart-expand .week-head-right .week-tabs button {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.chart-expand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.chart-expand-label {
+  color: inherit;
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px);
+  white-space: nowrap;
+}
+
+/* Header pills share the same 28px control height as tabs and expand buttons. */
+.has-chart-expand .chart-head-actions .soft-label {
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 8px;
+}
+
+/* Normalize every interactive control inside a chart card header. */
+.has-chart-expand .chart-head-actions .date-arrow {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+}
+.has-chart-expand .chart-head-actions .date-nav > span {
+  min-height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.has-chart-expand .chart-head-actions .today-jump {
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 8px;
+  margin-left: 4px;
+}
+.has-chart-expand .chart-head-actions .calendar-controls select {
+  height: 28px;
+  padding: 0 8px;
+  border-radius: 8px;
+}
+.has-chart-expand .chart-head-actions .candle-mode,
+.has-chart-expand .chart-head-actions .candle-style,
+.has-chart-expand .chart-head-actions .candle-metric,
+.has-chart-expand .chart-head-actions .candle-range {
+  min-height: 28px;
+  align-items: center;
+}
+.has-chart-expand .chart-head-actions .candle-mode button,
+.has-chart-expand .chart-head-actions .candle-style button,
+.has-chart-expand .chart-head-actions .candle-metric button,
+.has-chart-expand .chart-head-actions .candle-range button {
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* One shared pill size for every header label, with a tighter edge inset. */
+.soft-label {
+  min-width: 64px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  border-radius: 8px;
+}
+.has-chart-expand .chart-head-actions { right: -8px; }
+.card-head > .soft-label { margin-right: -8px; }
+#details .card-head { position: relative; }
+#details .card-head > .soft-label {
+  position: absolute;
+  top: 30px;
+  right: -8px;
+  transform: translateY(-50%);
+}
+
+/* Expanded chart focus: blur the surrounding chart area while the enlarged
+   card itself stays sharp. */
+.chart-expand-backdrop {
+  background: color-mix(in srgb, var(--theme-accent) 8%, rgba(18, 24, 20, 0.12));
+  backdrop-filter: blur(7px) saturate(0.9);
+  -webkit-backdrop-filter: blur(7px) saturate(0.9);
+}
+html[data-theme="dark"] .chart-expand-backdrop {
+  background: rgba(0, 0, 0, 0.24);
+}
+body.low-memory .chart-expand-backdrop {
+  background: rgba(18, 24, 20, 0.12);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* Keep the enlarged card readable while the surrounding area is blurred. */
+.chart-card-expanded {
+  background: color-mix(
+    in srgb,
+    var(--theme-accent) 8%,
+    rgba(255, 253, 248, calc(0.58 + var(--panel-alpha) * 0.32))
+  ) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+html[data-theme="dark"] .chart-card-expanded {
+  background: color-mix(
+    in srgb,
+    var(--theme-accent) 18%,
+    rgba(38, 38, 38, calc(0.58 + var(--night-panel-alpha) * 0.32))
+  ) !important;
+}
+.chart-card-expanded {
+  background: color-mix(
+    in srgb,
+    var(--theme-accent) 7%,
+    rgba(255, 253, 248, calc(0.8 + var(--panel-alpha) * 0.15))
+  ) !important;
+}
+html[data-theme="dark"] .chart-card-expanded {
+  background: color-mix(
+    in srgb,
+    var(--theme-accent) 16%,
+    rgba(38, 38, 38, calc(0.8 + var(--night-panel-alpha) * 0.15))
+  ) !important;
+}
+
+/* Focus blur only: no dimming veil. */
+.chart-expand-backdrop {
+  background: transparent !important;
+}
+html[data-theme="dark"] .chart-expand-backdrop {
+  background: transparent !important;
+}
+body.low-memory .chart-expand-backdrop {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* When the sidebar collapses, let the main column use the freed width. */
+@media (min-width: 901px) {
+  body.sidebar-collapsed .main {
+    max-width: none;
+  }
+}
+
+/* Animate the content width together with the sidebar instead of snapping. */
+.main { transition: max-width 220ms ease; }
+@media (min-width: 901px) {
+  body.sidebar-collapsed .main { max-width: 2400px; }
+}
+body.low-memory .main { transition: none; }
+
+/* Keep the category legend and summary cards as one centered footer group. */
+.candle-breakdown {
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+@media (max-width: 900px) {
+  .candle-breakdown { align-items: stretch; gap: 8px; }
+}
+
+/* Keep the summary cards on the right; align the category legend to their bottom. */
+.candle-breakdown {
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+}
+@media (max-width: 900px) {
+  .candle-breakdown { align-items: stretch; gap: 8px; }
+}
+
+/* Dark mode: keep the weekly view switcher clearly readable. */
+html[data-theme="dark"] .week-tabs {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+html[data-theme="dark"] .week-tabs button {
+  color: #ecece6;
+}
+html[data-theme="dark"] .week-tabs button:hover {
+  color: #ffffff;
+}
+html[data-theme="dark"] .week-tabs button.active {
+  background: color-mix(in srgb, var(--green) 70%, #111111);
+  color: #ffffff;
+}
+
+/* Weekly segmented control follows the same light raised-pill style as the
+   candle mode / K-line switchers. */
+.week-tabs {
+  border-color: transparent;
+  background: rgba(53, 95, 77, 0.07);
+}
+.week-tabs button {
+  padding: 4px 8px;
+  color: var(--muted);
+}
+.week-tabs button.active {
+  background: var(--surface);
+  color: var(--green);
+  box-shadow: 0 1px 3px rgba(28, 43, 35, 0.1);
+  font-weight: 600;
+}
+html[data-theme="dark"] .week-tabs {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: transparent;
+}
+html[data-theme="dark"] .week-tabs button {
+  color: #ecece6;
+}
+html[data-theme="dark"] .week-tabs button.active {
+  background: #304137;
+  color: var(--lime);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+}

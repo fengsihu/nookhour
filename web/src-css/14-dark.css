@@ -1,0 +1,278 @@
+/* 时隅样式 · 14-dark.css —— 由 styles.css 自动拆分（原 2954-3229 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* ================================================================== dark mode */
+html[data-theme="dark"] {
+  --bg: #111111;
+  --bg-deep: #0b0b0b;
+  --surface: #262626;
+  --surface-soft: #2d2d2d;
+  --ink: #f0f0ed;
+  --ink-2: #d6d6d1;
+  --muted: #c8c8c3;
+  --muted-2: #aaaaa4;
+  --line: #3b3b3b;
+  --line-strong: #4c4c4c;
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  --green: color-mix(in srgb, var(--theme-accent) 42%, #e7f0e1);
+  --green-deep: color-mix(in srgb, var(--theme-accent) 42%, #101010);
+  --lime: color-mix(in srgb, var(--theme-accent) 32%, #eaf5b8);
+  --lime-soft: color-mix(in srgb, var(--theme-accent) 22%, #202020);
+  --night-panel-rgb: 38, 38, 38;
+  --night-panel-soft-rgb: 54, 54, 54;
+  --night-panel-deep-rgb: 28, 28, 28;
+  --night-panel-track-rgb: 48, 48, 48;
+  --night-panel-alpha: 0.68;
+  color-scheme: dark;
+}
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(700px 500px at 82% -5%, rgba(255, 255, 255, 0.028), transparent 60%),
+    radial-gradient(650px 450px at 8% 103%, rgba(255, 255, 255, 0.022), transparent 62%),
+    var(--bg);
+}
+html[data-theme="dark"] body.has-custom-bg {
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, var(--bg-veil)), rgba(0, 0, 0, calc(var(--bg-veil) + 0.08))),
+    var(--custom-bg-image);
+}
+html[data-theme="dark"] .sidebar { background: rgba(var(--night-panel-deep-rgb), var(--night-panel-alpha)); border-right-color: var(--line); }
+html[data-theme="dark"] body.has-custom-bg .sidebar {
+  background: linear-gradient(
+    180deg,
+    rgba(var(--night-panel-deep-rgb), calc(var(--night-panel-alpha) * 0.92)),
+    rgba(var(--night-panel-deep-rgb), var(--night-panel-alpha))
+  );
+  border-right-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px) saturate(0.86);
+  -webkit-backdrop-filter: blur(16px) saturate(0.86);
+}
+html[data-theme="dark"] .nav-item:not(.active) {
+  color: #f1f6ed;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+}
+html[data-theme="dark"] body.has-custom-bg .nav-item:not(.active) {
+  color: #f7faf3;
+}
+html[data-theme="dark"] .nav-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+html[data-theme="dark"] .nav-item.active {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--lime);
+  border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+html[data-theme="dark"] .brand-type small,
+html[data-theme="dark"] .side-version,
+html[data-theme="dark"] .side-settings span {
+  color: #cdd9c9;
+}
+html[data-theme="dark"] body.has-custom-bg .brand-type small,
+html[data-theme="dark"] body.has-custom-bg .side-version,
+html[data-theme="dark"] body.has-custom-bg .side-settings span {
+  color: #e0e9db;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .now-card {
+  background-color: rgba(var(--night-panel-rgb), var(--night-panel-alpha));
+  border-color: rgba(180, 180, 180, 0.24);
+}
+html[data-theme="dark"] .topbar {
+  background: rgba(24, 24, 24, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+html[data-theme="dark"] .topbar .greeting {
+  color: #e2eadf;
+}
+html[data-theme="dark"] .topbar h1 {
+  color: #ffffff;
+}
+html[data-theme="dark"] .hero-card {
+  background:
+    radial-gradient(500px 300px at 94% -18%, rgba(255, 255, 255, 0.035), transparent 62%),
+    linear-gradient(128deg, rgba(var(--night-panel-rgb), var(--night-panel-alpha)), rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)));
+}
+html[data-theme="dark"] .now-card {
+  background:
+    radial-gradient(320px 220px at 85% 112%, rgba(255, 255, 255, 0.028), transparent 65%),
+    rgba(var(--night-panel-rgb), var(--night-panel-alpha));
+}
+html[data-theme="dark"] body.night-panel-clear .sidebar,
+html[data-theme="dark"] body.night-panel-clear .card,
+html[data-theme="dark"] body.night-panel-clear .now-card,
+html[data-theme="dark"] body.night-panel-clear .timeline-track,
+html[data-theme="dark"] body.night-panel-clear .rank-bar,
+html[data-theme="dark"] body.night-panel-clear .week-bar,
+html[data-theme="dark"] body.night-panel-clear .today-jump,
+html[data-theme="dark"] body.night-panel-clear .date-arrow,
+html[data-theme="dark"] body.night-panel-clear .calendar-controls select,
+html[data-theme="dark"] body.night-panel-clear .ghost-button,
+html[data-theme="dark"] body.night-panel-clear .mode-switch,
+html[data-theme="dark"] body.night-panel-clear .review-metric,
+html[data-theme="dark"] body.night-panel-clear .review-insight,
+html[data-theme="dark"] body.night-panel-clear .review-app-row,
+html[data-theme="dark"] body.night-panel-clear .review-goal-row,
+html[data-theme="dark"] body.night-panel-clear .review-notes-grid textarea,
+html[data-theme="dark"] body.night-panel-clear .bg-actions .setting-tool {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+html[data-theme="dark"] body.night-panel-clear .category-donut::after { background: transparent !important; }
+html[data-theme="dark"] body.night-panel-clear .card,
+html[data-theme="dark"] body.night-panel-clear .now-card,
+html[data-theme="dark"] body.night-panel-clear .sidebar,
+html[data-theme="dark"] body.night-panel-clear .timeline-track { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); }
+html[data-theme="dark"] .nav-item:hover { background: rgba(255, 255, 255, 0.05); color: var(--ink); }
+html[data-theme="dark"] .nav-item.active { background: rgba(255, 255, 255, 0.075); color: var(--green); border-color: var(--line); }
+html[data-theme="dark"] .privacy-note { background: rgba(255, 255, 255, 0.035); border-color: var(--line); }
+html[data-theme="dark"] .period-switch,
+html[data-theme="dark"] .live-chip,
+html[data-theme="dark"] .mode-btn,
+html[data-theme="dark"] .mobile-settings { background: rgba(28, 28, 28, 0.72); border-color: rgba(255, 255, 255, 0.16); }
+html[data-theme="dark"] .period-switch button { color: #f0f0eb; }
+html[data-theme="dark"] .live-chip { color: #ffffff; }
+html[data-theme="dark"] .live-chip.paused { background: rgba(55, 42, 32, 0.82); border-color: #6a513d; color: #f0c8a8; }
+html[data-theme="dark"] .live-chip.idle { color: #d0d0ca; }
+html[data-theme="dark"] .pause-btn { background: rgba(28, 28, 28, 0.74); border-color: rgba(255, 255, 255, 0.16); color: #f5f5ef; }
+html[data-theme="dark"] .pause-btn:hover { background: #3d4b3f; border-color: #647565; color: #ffffff; }
+html[data-theme="dark"] .round-btn { background: rgba(28, 28, 28, 0.55); color: #deded8; }
+html[data-theme="dark"] .rank-search { background: rgba(24, 24, 24, 0.66); border-color: rgba(255, 255, 255, 0.17); }
+html[data-theme="dark"] .rank-search input::placeholder { color: rgba(255, 255, 255, 0.8); }
+html[data-theme="dark"] .rank-search svg { stroke: #e0e0da; }
+html[data-theme="dark"] .rank-search input { color: #f4f4ef; }
+html[data-theme="dark"] .rank-search input::placeholder { color: rgba(240, 240, 235, 0.62); }
+html[data-theme="dark"] .rank-percent-toggle { background: rgba(24, 24, 24, 0.68); border-color: rgba(255, 255, 255, 0.16); }
+html[data-theme="dark"] .rank-percent-toggle button { color: #ecece6; }
+html[data-theme="dark"] .rank-percent-toggle button.active { background: #444444; color: #ffffff; }
+html[data-theme="dark"] .rank-category-chip { background: rgba(24, 24, 24, 0.48); color: #ecece6; }
+html[data-theme="dark"] .rank-category-chip.active { background: var(--lime-soft); color: #ffffff; }
+html[data-theme="dark"] .quick-pause button { background: rgba(24, 24, 24, 0.55); color: #e4e4de; }
+html[data-theme="dark"] .quick-pause button:hover { background: #3d4b3f; color: #ffffff; }
+html[data-theme="dark"] .eyebrow { color: #d0d0ca; }
+html[data-theme="dark"] .period-switch button.active { background: var(--green-deep); color: #f7f6ed; }
+html[data-theme="dark"] .timeline-track { background: rgba(var(--night-panel-track-rgb), var(--night-panel-alpha)); border-color: #4a4a4a; }
+html[data-theme="dark"] .track-grid { background-image: linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px); }
+html[data-theme="dark"] .timeline-track::after { border-top-color: rgba(255, 255, 255, 0.11); }
+html[data-theme="dark"] .segment.idle { background: repeating-linear-gradient(115deg, rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)) 0 5px, rgba(var(--night-panel-track-rgb), var(--night-panel-alpha)) 5px 9px); }
+html[data-theme="dark"] .rank-bar { background: rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)); }
+html[data-theme="dark"] .year-month { background: rgba(255, 255, 255, 0.035); border-color: var(--line); }
+html[data-theme="dark"] .year-overview { background: radial-gradient(380px 160px at 2% 0%, rgba(255, 255, 255, 0.035), transparent 70%), var(--surface-soft); border-color: var(--line); }
+html[data-theme="dark"] .monthly-usage { background: rgba(255, 255, 255, 0.035); border-color: var(--line); }
+html[data-theme="dark"] .month-bar-area { background: rgba(255, 255, 255, 0.07); }
+html[data-theme="dark"] .day-cell { background: var(--heat, rgba(255, 255, 255, 0.06)); color: var(--day-ink, #d0d0ca); }
+html[data-theme="dark"] .day-cell.blank { background: transparent; }
+html[data-theme="dark"] .day-cell.today { box-shadow: inset 0 0 0 1.5px var(--lime); }
+html[data-theme="dark"] .week-bar { background: rgba(var(--night-panel-track-rgb), var(--night-panel-alpha)); }
+html[data-theme="dark"] .week-chart::before { background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px); }
+html[data-theme="dark"] .soft-label,
+html[data-theme="dark"] .today-jump { background: rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)); border-color: var(--line); color: var(--muted); }
+html[data-theme="dark"] .date-arrow:hover:not(:disabled) { background: rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)); border-color: var(--line); color: var(--ink); }
+html[data-theme="dark"] .calendar-controls select { background: rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)); border-color: var(--line); color: var(--ink-2); }
+html[data-theme="dark"] .calendar-controls .today-jump { background: rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)); }
+html[data-theme="dark"] .year-month-total { color: var(--muted) !important; }
+html[data-theme="dark"] .range-wrap input[type="range"] { background: linear-gradient(90deg, var(--green), rgba(255, 255, 255, 0.12)); }
+html[data-theme="dark"] .range-wrap input[type="range"]::-webkit-slider-thumb { background: var(--surface); border-color: var(--green); }
+html[data-theme="dark"] .range-wrap input[type="range"]::-moz-range-thumb { background: var(--surface); border-color: var(--green); }
+html[data-theme="dark"] .modal { background: var(--surface); border-color: var(--line); }
+html[data-theme="dark"] .modal-backdrop { background: rgba(0, 0, 0, 0.56); }
+html[data-theme="dark"] .modal-close,
+html[data-theme="dark"] .setting-tool,
+html[data-theme="dark"] .ghost-button { background: rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)); border-color: var(--line); color: var(--ink-2); }
+html[data-theme="dark"] .danger-zone { background: rgba(255, 255, 255, 0.03); border-color: #473a33; }
+html[data-theme="dark"] .danger-zone b { color: #e0b69f; }
+html[data-theme="dark"] .danger-zone p { color: #ab8f80; }
+html[data-theme="dark"] .sidebar-collapse { background: var(--surface); border-color: var(--line); box-shadow: 3px 0 12px rgba(0, 0, 0, 0.18); }
+html[data-theme="dark"] .bg-preview { border-color: var(--line-strong); }
+html[data-theme="dark"] .month-item.current .month-bar { background: linear-gradient(to top, color-mix(in srgb, var(--green) 55%, #7f9c55), var(--lime)); }
+html[data-theme="dark"] .mode-switch { background: rgba(var(--night-panel-deep-rgb), var(--night-panel-alpha)); border-color: var(--line); }
+html[data-theme="dark"] .mode-switch button.active { background: var(--green-deep); color: #f7f6ed; }
+html[data-theme="dark"] .week-col.today .week-date { background: var(--green-deep); color: #f7f6ed; }
+html[data-theme="dark"] .week-col.selected:not(.today) .week-date { box-shadow: 0 0 0 1px var(--green); }
+html[data-theme="dark"] .year-hint,
+html[data-theme="dark"] .timeline-foot,
+html[data-theme="dark"] .week-caption { color: var(--muted-2); }
+html[data-theme="dark"] .page-heading h1 { color: var(--ink); }
+html[data-theme="dark"] .greeting { color: var(--muted); }
+html[data-theme="dark"] .week-total strong,
+html[data-theme="dark"] .year-total strong { color: var(--ink); }
+html[data-theme="dark"] .recent-item { border-bottom-color: rgba(255, 255, 255, 0.07); }
+html[data-theme="dark"] .rank-item { border-bottom-color: rgba(255, 255, 255, 0.07); }
+html[data-theme="dark"] .legend-item { color: var(--muted); }
+html[data-theme="dark"] .legend-item b { color: var(--ink-2); }
+html[data-theme="dark"] .timeline-empty p { color: var(--ink-2); }
+html[data-theme="dark"] .timeline-highlight { background: linear-gradient(100deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)); border-color: var(--line); }
+html[data-theme="dark"] .timeline-highlight strong { color: var(--ink-2); }
+html[data-theme="dark"] .bg-actions .setting-tool { background: rgba(var(--night-panel-soft-rgb), var(--night-panel-alpha)); }
+html[data-theme="dark"] .brand-mark { background: var(--lime-soft); border-color: var(--line); }
+html[data-theme="dark"] .side-version { color: var(--muted-2); }
+html[data-theme="dark"] .page-foot { color: var(--muted-2); }
+
+@media (max-width: 760px) {
+  .theme-picker { max-width: none; justify-content: flex-start; }
+  .mode-btn { display: grid; }
+}
+@media (max-width: 520px) {
+  .theme-row { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .theme-picker { justify-content: flex-start; }
+  .mode-switch { align-self: stretch; }
+  .mode-switch button { flex: 1; }
+  .mode-btn { display: grid; }
+}
+
+html[data-theme="dark"] .day-cell { --day-ink: #d0d0ca; color: var(--day-ink);}
+
+/* night mode must keep light text readable over bright custom wallpapers */
+html[data-theme="dark"] body {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.34);
+}
+html[data-theme="dark"] body.has-custom-bg {
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, var(--bg-veil)), rgba(0, 0, 0, var(--bg-veil))),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.36), rgba(0, 0, 0, 0.46)),
+    var(--custom-bg-image);
+}
+html[data-theme="dark"] .hero-card,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .now-card,
+html[data-theme="dark"] .sidebar {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* stronger night fallback so a bright wallpaper never washes out light UI text */
+html[data-theme="dark"] body { text-shadow: 0 1px 3px rgba(0, 0, 0, 0.46); }
+html[data-theme="dark"] body.has-custom-bg {
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, var(--bg-veil)), rgba(0, 0, 0, var(--bg-veil))),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.44), rgba(0, 0, 0, 0.54)),
+    var(--custom-bg-image);
+}
+
+/* keep the user's wallpaper fixed to the viewport in both themes.
+   The dark body shorthand must not reset size/position/attachment. */
+html[data-theme="dark"] body.has-custom-bg {
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, var(--bg-veil)), rgba(0, 0, 0, calc(var(--bg-veil) + 0.06))),
+    var(--custom-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+/* undo the previous readability fallback; the user wants the original night wallpaper */
+html[data-theme="dark"] body,
+html[data-theme="dark"] .hero-card,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .now-card,
+html[data-theme="dark"] .sidebar {
+  text-shadow: none;
+}
+
+

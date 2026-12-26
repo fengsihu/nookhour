@@ -1,0 +1,50 @@
+[project]
+name = "timenook"
+version = "1.5.0"
+description = "时隅 Timenook — 本地优先的 Windows 前台应用使用时长记录器"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "pywebview==6.2.1",
+    "pystray==0.19.5",
+    "Pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6.0",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["."]
+# 构建产物与第三方运行时副本：不参与 lint（安装包目录里的 Python 运行时是打包时生成的）
+extend-exclude = [
+    "installer_build",
+    "安装包",
+    "data",
+    "demo_data",
+    "web/node_modules",
+    "**/site-packages",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4"]
+ignore = [
+    "E501",   # 行长：大量文案与 ctypes 声明天然超长
+    "B905",   # 显式位置参数——typing 兼容，非缺陷
+    "SIM108", # 三元表达式风格——可读性取舍
+    "SIM117", # 嵌套 with——本代码库有意保留
+    "SIM105", # try/except/pass 防御式代码——Windows/ctypes 场景刻意为之
+    "SIM112", # 环境变量名大小写——Windows 环境变量读取，保持原样
+    "SIM115", # open 上下文——多处临时文件句柄跨作用域，刻意保留
+]
+
+[tool.ruff.lint.per-file-ignores]
+"demo.py" = ["F401"]
+"tests/*" = ["B018"]
+
+[tool.ruff.format]
+quote-style = "double"

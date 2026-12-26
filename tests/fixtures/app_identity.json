@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Store UWP Adobe XD",
+    "evidence": {
+      "exe": "C:\\Program Files\\WindowsApps\\Adobe.XD_59.0.12.2_x64__pc75e8sa7ep4e\\XD.exe",
+      "parent_exe": "ApplicationFrameHost.exe",
+      "package_family": "Adobe.XD_pc75e8sa7ep4e",
+      "aumid": "Adobe.XD_pc75e8sa7ep4e!App",
+      "host_child_class": "Windows.UI.Core.CoreWindow",
+      "window_class": "ApplicationFrameWindow",
+      "session_id": 1,
+      "dpi": 144,
+      "monitor_count": 2
+    },
+    "expected": {
+      "app_id": "adobe.xd",
+      "display_name": "Adobe XD",
+      "source": "registry"
+    }
+  },
+  {
+    "name": "Adobe XD executable fallback",
+    "evidence": {
+      "exe": "D:\\Apps\\XD.exe",
+      "publisher": "Adobe Inc.",
+      "product": "Adobe XD",
+      "signature": "valid"
+    },
+    "expected": {
+      "app_id": "adobe.xd",
+      "display_name": "Adobe XD",
+      "source": "registry"
+    }
+  },
+  {
+    "name": "WinUI 3 packaged app",
+    "evidence": {
+      "exe": "C:\\Program Files\\WindowsApps\\Contoso.Notes_1.0.0.0_x64__abc\\Contoso.Notes.exe",
+      "package_family": "Contoso.Notes_abc",
+      "aumid": "Contoso.Notes_abc!App",
+      "publisher": "Contoso",
+      "product": "Contoso Notes",
+      "signature": "valid",
+      "session_id": 1,
+      "dpi": 120
+    },
+    "expected": {
+      "app_id": "aumid:contoso.notes_abc!app",
+      "display_name": "Contoso Notes",
+      "source": "fallback"
+    }
+  },
+  {
+    "name": "Unsigned game in exclusive fullscreen",
+    "evidence": {
+      "exe": "D:\\Games\\NightRun\\nightrun.exe",
+      "publisher": "Night Run Studio",
+      "product": "Night Run",
+      "signature": "unsigned",
+      "fullscreen": true,
+      "elevated": true,
+      "session_id": 1,
+      "dpi": 96
+    },
+    "expected": {
+      "app_id": "exe:nightrun.exe",
+      "display_name": "Night Run",
+      "source": "fallback"
+    }
+  },
+  {
+    "name": "Remote desktop session",
+    "evidence": {
+      "exe": "C:\\Program Files\\Contoso\\Editor.exe",
+      "publisher": "Contoso",
+      "product": "Contoso Editor",
+      "signature": "valid",
+      "remote_session": true,
+      "session_id": 3,
+      "dpi": 144,
+      "monitor_count": 1
+    },
+    "expected": {
+      "app_id": "exe:editor.exe",
+      "display_name": "Contoso Editor",
+      "source": "fallback"
+    }
+  },
+  {
+    "name": "Virtual machine",
+    "evidence": {
+      "exe": "C:\\Tools\\utility.exe",
+      "publisher": "Utility Corp",
+      "product": "Utility",
+      "signature": "valid",
+      "virtual_machine": "VMware",
+      "dpi": 120
+    },
+    "expected": {
+      "app_id": "exe:utility.exe",
+      "display_name": "Utility",
+      "source": "fallback"
+    }
+  },
+  {
+    "name": "User mapping wins",
+    "mappings": [
+      {
+        "kind": "exe",
+        "value": "xd.exe",
+        "app_id": "user.xd",
+        "display_name": "我的 XD"
+      }
+    ],
+    "evidence": {
+      "exe": "C:\\Apps\\XD.exe"
+    },
+    "expected": {
+      "app_id": "user.xd",
+      "display_name": "我的 XD",
+      "source": "user"
+    }
+  },
+  {
+    "name": "Unknown executable",
+    "evidence": {
+      "exe": "C:\\Temp\\mystery.exe",
+      "publisher": "",
+      "product": ""
+    },
+    "expected": {
+      "app_id": "exe:mystery.exe",
+      "display_name": "Mystery",
+      "source": "fallback"
+    }
+  }
+]

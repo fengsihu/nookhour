@@ -1,0 +1,27 @@
+/* 时隅样式 · 01-tokens.css —— 由 styles.css 自动拆分（原 1-25 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+:root {
+  --bg: #f2efe6;
+  --bg-deep: #eae6da;
+  --surface: #fffdf8;
+  --surface-soft: #f8f5ed;
+  --ink: #1d2b23;
+  --ink-2: #38473d;
+  --muted: #748078;
+  --muted-2: #98a099;
+  --line: #e5dfd2;
+  --line-strong: #d8d1c0;
+  --green: #355f4d;
+  --green-deep: #1c2b23;
+  --lime: #d8ef83;
+  --lime-soft: #eef6cf;
+  --orange: #d8895b;
+  --radius: 24px;
+  --shadow: 0 18px 45px rgba(53, 57, 39, 0.055);
+  --font-scale: 1;
+  --font-scale-small: 1;
+  --font-scale-body: 1;
+  --font-scale-large: 1;
+  --font: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --display: "Bahnschrift", "Segoe UI", "Microsoft YaHei UI", sans-serif;
+}

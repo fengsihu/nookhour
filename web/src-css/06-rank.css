@@ -1,0 +1,123 @@
+/* 时隅样式 · 06-rank.css —— 由 styles.css 自动拆分（原 928-1048 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* ------------------------------------------------------------------- rank */
+.ranking-card { display: flex; flex-direction: column; min-height: 360px; }
+.rank-head-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.rank-percent-toggle { display: inline-flex; padding: 2px; border: 1px solid var(--line); border-radius: 6px; background: rgba(255,255,255,.36); }
+.rank-percent-toggle button { border: 0; background: transparent; color: var(--muted-2); padding: 3px 7px; border-radius: 4px; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); cursor: pointer; }
+.rank-percent-toggle button.active { background: var(--lime-soft); color: var(--ink-2); }
+.rank-percent-toggle button:hover { color: var(--ink-2); }
+.rank-tools { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-top: 10px; }
+.rank-search { display: flex; align-items: center; gap: 5px; flex: 1 1 180px; min-width: 140px; padding: 0 7px; border: 1px solid var(--line); border-radius: 7px; background: rgba(255,255,255,.42); }
+.rank-search svg { width: 12px; height: 12px; flex: none; fill: none; stroke: var(--muted-2); stroke-width: 1.5; stroke-linecap: round; }
+.rank-search input { width: 100%; min-width: 0; padding: 6px 0; border: 0; outline: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); }
+.rank-search input::-webkit-search-cancel-button { display: none; }
+.rank-search-clear { flex: none; border: 0; background: transparent; color: var(--muted-2); cursor: pointer; padding: 0 3px; font-size: 14px; line-height: 1; }
+.rank-categories { display: flex; gap: 4px; flex-wrap: wrap; }
+.rank-category-chip { border: 1px solid var(--line); background: transparent; color: var(--muted-2); border-radius: 99px; padding: 3px 8px; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); cursor: pointer; }
+.rank-category-chip.active { border-color: var(--green); color: var(--ink-2); background: var(--lime-soft); }
+.rank-filter-count { color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); white-space: nowrap; }
+.rank-filter-empty { padding: 18px 8px; text-align: center; color: var(--muted); }
+.rank-filter-empty b { display: block; color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 10px); margin-bottom: 4px; }
+.rank-filter-empty small { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); }
+.night-tone-control { display: flex; align-items: center; gap: 7px; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); }
+.night-tone-control input { width: 126px; accent-color: var(--green); }
+.night-tone-control output { min-width: 22px; text-align: right; color: var(--ink-2); font-family: var(--display); }
+.notify-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.notify-controls input[type="time"], .notify-controls select { min-height: 28px; padding: 2px 7px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink-2); font: inherit; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); }
+.goal-summary { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+.goal-pill { display: flex; align-items: center; gap: 6px; min-width: 150px; flex: 1 1 160px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 7px; background: rgba(255,255,255,.38); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); color: var(--muted); }
+.goal-pill b { color: var(--ink-2); font-weight: 600; }
+.goal-pill .goal-bar { flex: 1; height: 4px; min-width: 30px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.goal-pill .goal-bar i { display: block; height: 100%; width: var(--pct); background: var(--green); }
+.goal-pill.warn .goal-bar i { background: var(--orange); }
+.goal-pill.over .goal-bar i { background: #c45a5a; }
+.goal-list { border-top: 1px solid var(--line); margin-bottom: 10px; }
+.goal-row { display: grid; grid-template-columns: minmax(0,1fr) auto auto; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.goal-row b { display: block; color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); }
+.goal-row small { color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); }
+.goal-row .goal-target { color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); }
+.goal-delete { border: 0; background: transparent; color: var(--muted-2); font: inherit; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); cursor: pointer; }
+.goal-delete:hover { color: #a34d4d; }
+.goal-empty { padding: 14px 0; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); }
+.goal-add { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 10px 0 6px; border-top: 1px solid var(--line); }
+.goal-add select, .goal-add input { min-height: 28px; padding: 2px 7px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink-2); font: inherit; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); }
+.goal-add input { width: 68px; }
+.goal-add .setting-tool { margin-left: auto; }
+@media (max-width: 620px) { .goal-row { grid-template-columns: minmax(0,1fr) auto; } .goal-row .goal-delete { grid-column: 2; } }
+.rank-list { margin-top: 12px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #d9d2c3 transparent; flex: 1; max-height: 280px; }
+.rank-list::-webkit-scrollbar { width: 4px; }
+.rank-list::-webkit-scrollbar-thumb { background: #d9d2c3; border-radius: 4px; }
+.rank-item {
+  display: grid;
+  grid-template-columns: 16px 34px minmax(0, 1fr) auto 20px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(229, 223, 210, 0.66);
+}
+.rank-item:last-child { border-bottom: 0; }
+.rank-index { font-family: var(--display); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); color: var(--muted-2); letter-spacing: 0.02em; }
+.rank-icon {
+  position: relative;
+  overflow: hidden;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-family: var(--display);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px);
+  font-weight: 600;
+  color: var(--app-color);
+  background: color-mix(in srgb, var(--app-color) 12%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--app-color) 16%, var(--surface));
+}
+.rank-icon-glyph { line-height: 1; }
+.app-icon-letter { display: grid; place-items: center; font-family: var(--display); font-weight: 600; line-height: 1; }
+.app-simple-icon { display: grid; place-items: center; width: 100%; height: 100%; }
+.app-simple-icon svg { width: 72%; height: 72%; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.app-native-icon { position: relative; display: grid; place-items: center; width: 100%; height: 100%; }
+.app-native-img { position: absolute; inset: 10%; width: 80%; height: 80%; object-fit: contain; border-radius: 4px; }
+.app-custom-icon { position: relative; display: grid; place-items: center; width: 100%; height: 100%; }
+.app-custom-img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; border-radius: 5px; }
+.rank-simple-icon { display: grid; place-items: center; width: 22px; height: 22px; }
+.rank-simple-icon svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.rank-icon-img {
+  position: absolute;
+  inset: 3px;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+.rank-main { min-width: 0; padding-right: 6px; }
+.rank-name-row { display: flex; align-items: baseline; gap: 7px; min-width: 0; }
+.rank-name { font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rank-title { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); margin-top: 1px; }
+.rank-bar { height: 3px; border-radius: 3px; background: #f0ece2; margin-top: 5px; overflow: hidden; }
+.rank-bar i { display: block; height: 100%; width: 0; border-radius: 3px; background: var(--app-color); transition: width 650ms cubic-bezier(0.2, 0.75, 0.3, 1); }
+.rank-side { text-align: right; flex: none; }
+.rank-time { font-family: var(--display); font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px); color: var(--ink-2); letter-spacing: -0.01em; white-space: nowrap; }
+.rank-percent { display: block; margin-top: 1px; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); color: var(--muted-2); }
+.rank-delete {
+  width: 20px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--muted);
+  opacity: 0.62;
+  transition: opacity 140ms ease, color 140ms ease, background 140ms ease;
+}
+.rank-delete svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; }
+.rank-item:hover .rank-delete, .rank-delete:focus-visible { opacity: 1; }
+.rank-delete:hover { color: #a65d4b; background: rgba(166, 93, 75, 0.1); }
+html[data-theme="dark"] .rank-delete:hover { color: #e0a18c; background: rgba(224, 161, 140, 0.1); }
+.rank-empty, .recent-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 200px; color: var(--muted); text-align: center; }
+.rank-empty p, .recent-empty p { margin: 0; font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11.5px); color: var(--ink-2); }
+.rank-empty small { font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9.5px); color: var(--muted-2); }
+

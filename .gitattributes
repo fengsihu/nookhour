@@ -1,0 +1,20 @@
+# 统一换行符，避免 Windows/Linux 协作时整文件 diff
+* text=auto eol=lf
+
+# 二进制资源不要做文本转换
+*.png binary
+*.ico binary
+*.jpg binary
+*.wav binary
+*.dll binary
+*.exe binary
+*.db binary
+
+# PowerShell / Inno Setup 在 Windows 上使用 CRLF 更稳妥
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+
+# GitHub 语言统计：不要把构建产物算成主要语言
+web/app.js linguist-generated=true
+web/styles.css linguist-generated=true
+web/i18n.js linguist-generated=true

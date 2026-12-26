@@ -1,0 +1,273 @@
+/* 时隅样式 · 21-diagnostics.css —— 由 styles.css 自动拆分（原 4939-5209 行），
+   顺序敏感：请勿在文件间调换顺序，构建脚本按文件名序号拼接。 */
+/* ---------------------------------------------------------- diagnostics */
+.diagnostics-current {
+  margin: 6px 0 10px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+.diagnostics-current-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.diagnostics-current-head strong { color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px); }
+.diagnostics-badge { padding: 2px 8px; border-radius: 99px; background: rgba(120, 160, 110, .14); color: var(--green); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); }
+.diagnostics-badge.warn { background: rgba(216, 137, 91, .16); color: var(--orange); }
+.diagnostics-badge.bad { background: rgba(196, 86, 86, .14); color: #b85a5a; }
+.diagnostics-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.diagnostics-grid div { min-width: 0; padding-top: 7px; border-top: 1px dashed var(--line); }
+.diagnostics-grid span { display: block; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); }
+.diagnostics-grid b { display: block; margin-top: 3px; color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.diagnostics-grid b.warn { color: var(--orange); }
+.diagnostics-resolution { margin-top: 9px; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px); line-height: 1.5; }
+.diagnostics-identity-actions { display: flex; justify-content: flex-end; margin-top: 8px; }
+.identity-mappings { display: flex; flex-direction: column; gap: 6px; margin-top: 7px; }
+.identity-mapping-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-soft); }
+.identity-mapping-row div { min-width: 0; }
+.identity-mapping-row b { display: block; color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); }
+.identity-mapping-row span { display: block; margin-top: 2px; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.diagnostics-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+.diagnostics-ranges { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-soft); }
+.diagnostics-ranges button { border: 0; border-radius: 7px; background: transparent; color: var(--muted); padding: 5px 9px; font: inherit; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); cursor: pointer; }
+.diagnostics-ranges button.active { background: var(--green-deep); color: #f7f5ee; }
+.diagnostics-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.diagnostics-actions .setting-tool { flex: none; min-height: 29px; padding: 0 10px; }
+.diagnostics-list { border: 1px solid var(--line); border-radius: 10px; overflow: auto; max-height: 300px; background: var(--surface-soft); }
+.diagnostics-row { display: grid; grid-template-columns: 50px 44px minmax(70px, 1fr) minmax(85px, 1.15fr) 70px 40px; gap: 5px; align-items: center; padding: 7px 9px; border-top: 1px solid var(--line); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.2px); color: var(--muted); }
+.diagnostics-row:first-child { border-top: 0; }
+.diagnostics-row-head { color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8px); letter-spacing: .02em; background: rgba(127, 127, 127, .06); }
+.diagnostics-row b { color: var(--ink-2); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.diagnostics-row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.diagnostics-row .decision { font-weight: 600; }
+.diagnostics-row .decision.active { color: var(--green); }
+.diagnostics-row .decision.grace { color: #8c7d4f; }
+.diagnostics-row .decision.idle { color: var(--muted-2); }
+.diagnostics-row .decision.paused, .diagnostics-row .decision.gap { color: var(--orange); }
+.diagnostics-empty { display: block; padding: 14px 10px; color: var(--muted-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); text-align: center; }
+@media (max-width: 760px) {
+  .diagnostics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .diagnostics-row { grid-template-columns: 58px 52px minmax(90px, 1fr) 70px; }
+  .diagnostics-row > :nth-child(4), .diagnostics-row > :nth-child(6) { display: none; }
+}
+
+/* Low-memory mode: software compositing, no blur and no animation. */body.low-memory *,
+body.low-memory *::before,
+body.low-memory *::after {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+body.low-memory .hero-orbit,
+body.low-memory .boot-screen { display: none !important; }
+
+/* Keyboard and screen-reader affordances. */
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -60px;
+  z-index: 1000;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--green);
+  color: #fff;
+  font-size: 12px;
+  text-decoration: none;
+  transition: top 120ms ease;
+}
+.skip-link:focus-visible { top: 12px; outline: 2px solid #fff; outline-offset: 2px; }
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+body.low-memory .skip-link { transition: none; }
+
+/* First-run feature tour. */
+.tour-overlay { position: fixed; inset: 0; z-index: 900; pointer-events: none; }
+.tour-spotlight {
+  position: fixed;
+  z-index: 901;
+  border: 2px solid var(--green);
+  border-radius: 12px;
+  box-shadow: 0 0 0 9999px rgba(8, 12, 10, 0.58);
+  pointer-events: none;
+  transition: all 160ms ease;
+}
+.tour-card {
+  position: fixed;
+  z-index: 903;
+  width: min(370px, calc(100vw - 32px));
+  padding: 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.28);
+  pointer-events: auto;
+}
+.tour-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tour-progress { color: var(--muted-2); font-size: 10px; letter-spacing: 0.08em; }
+.tour-card h2 { margin: 8px 0 6px; font-size: 20px; }
+.tour-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
+.tour-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.tour-actions .ghost-button, .tour-actions .primary-button { min-height: 32px; padding: 0 12px; }
+html.desktop-shell .tour-card { max-height: calc(100vh - 40px); overflow: auto; }
+body.low-memory .tour-spotlight { transition: none; }
+
+.tour-overlay.tour-centered {
+  background: rgba(8, 12, 10, 0.48);
+  pointer-events: auto;
+}
+.tour-overlay.tour-centered .tour-card { pointer-events: auto; }
+
+/* Diagnostics self-explanatory guide. */
+.diagnostics-guide {
+  margin: 6px 0 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(120, 160, 110, 0.06);
+}
+.diagnostics-guide-head b { display: block; color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px); }
+.diagnostics-guide-head p { margin: 4px 0 2px; color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); line-height: 1.6; }
+.diagnostics-guide details { border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 6px; }
+.diagnostics-guide summary { color: var(--muted); cursor: pointer; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); list-style-position: inside; }
+.diagnostics-guide summary:hover { color: var(--ink-2); }
+.diagnostics-guide details p { margin: 5px 0 0; color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); line-height: 1.65; }
+
+/* Goals and reminders guide. */
+.goals-guide {
+  margin: 6px 0 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(216, 137, 91, 0.06);
+}
+.goals-guide-head b { display: block; color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px); }
+.goals-guide-head p { margin: 4px 0 2px; color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); line-height: 1.6; }
+.goals-guide details { border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 6px; }
+.goals-guide summary { color: var(--muted); cursor: pointer; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); list-style-position: inside; }
+.goals-guide summary:hover { color: var(--ink-2); }
+.goals-guide details p { margin: 5px 0 0; color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); line-height: 1.65; }
+
+/* Data explanation and backup tutorial. */
+.data-guide {
+  margin: 6px 0 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(120, 160, 110, 0.06);
+}
+.data-guide-actions { background: rgba(216, 137, 91, 0.05); }
+.data-guide-head b { display: block; color: var(--ink-2); font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px); }
+.data-guide-head p { margin: 4px 0 2px; color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); line-height: 1.6; }
+.data-guide details { border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 6px; }
+.data-guide summary { color: var(--muted); cursor: pointer; font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); list-style-position: inside; }
+.data-guide summary:hover { color: var(--ink-2); }
+.data-guide details p { margin: 5px 0 0; color: var(--muted); font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px); line-height: 1.65; }
+
+.data-guide-divider {
+  margin: 12px 0 8px;
+  border-top: 1px dashed var(--line);
+}
+
+/* One overall expand/collapse for the data guide. */
+.data-guide > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 2px 0;
+}
+.data-guide > summary::-webkit-details-marker { display: none; }
+.data-guide > summary b {
+  display: block;
+  color: var(--ink-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-large, 1) * 12px);
+}
+.data-guide > summary span {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px);
+}
+.data-guide > summary::after {
+  content: "▾";
+  float: right;
+  margin-top: -30px;
+  color: var(--muted);
+}
+.data-guide:not([open]) > summary::after { content: "▸"; }
+.data-guide-subtitle {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-body, 1) * 11px);
+  font-weight: 650;
+}
+.data-guide-intro {
+  margin: 6px 0 2px;
+  color: var(--muted);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px);
+  line-height: 1.65;
+}
+
+/* Overall collapsible headers for all three guides. */
+.data-guide > summary,
+.goals-guide > summary,
+.diagnostics-guide > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2px 12px;
+  list-style: none;
+  cursor: pointer;
+  padding: 2px 0;
+  color: inherit;
+  font-size: inherit;
+}
+.data-guide > summary::-webkit-details-marker,
+.goals-guide > summary::-webkit-details-marker,
+.diagnostics-guide > summary::-webkit-details-marker { display: none; }
+.data-guide > summary::marker,
+.goals-guide > summary::marker,
+.diagnostics-guide > summary::marker { content: ""; }
+.data-guide > summary b,
+.goals-guide > summary b,
+.diagnostics-guide > summary b {
+  grid-column: 1;
+  display: block;
+  color: var(--ink-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-large, 1) * 12px);
+}
+.data-guide > summary span,
+.goals-guide > summary span,
+.diagnostics-guide > summary span {
+  grid-column: 1;
+  display: block;
+  margin-top: 3px;
+  color: var(--muted-2);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 8.5px);
+}
+.data-guide > summary::after,
+.goals-guide > summary::after,
+.diagnostics-guide > summary::after {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  content: "▾";
+  float: none;
+  margin: 0;
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1;
+}
+.data-guide:not([open]) > summary::after,
+.goals-guide:not([open]) > summary::after,
+.diagnostics-guide:not([open]) > summary::after { content: "▸"; }
+.goals-guide-intro,
+.diagnostics-guide-intro {
+  margin: 6px 0 2px;
+  color: var(--muted);
+  font-size: calc(var(--font-scale, 1) * var(--font-scale-small, 1) * 9px);
+  line-height: 1.65;
+}
+

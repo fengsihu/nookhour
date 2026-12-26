@@ -1,0 +1,3698 @@
+{
+  "时隅 · 你的时间去了哪里": {
+    "en": "Nookhour · Where did your time go?",
+    "ja": "Nookhour · 時間はどこへ？"
+  },
+  "让每一段时间，都有迹可循": {
+    "en": "Every moment leaves a trace",
+    "ja": "ひとつひとつの時間に、足跡を。"
+  },
+  "点击任意处跳过": {
+    "en": "Click anywhere to skip",
+    "ja": "どこかをクリックしてスキップ"
+  },
+  "总览": {
+    "en": "Overview",
+    "ja": "概要"
+  },
+  "时间线": {
+    "en": "Timeline",
+    "ja": "タイムライン"
+  },
+  "一周节奏": {
+    "en": "Weekly rhythm",
+    "ja": "週間リズム"
+  },
+  "分类洞察": {
+    "en": "Category insights",
+    "ja": "カテゴリ分析"
+  },
+  "时间日历": {
+    "en": "Calendar",
+    "ja": "カレンダー"
+  },
+  "只在你的电脑上": {
+    "en": "Only on your computer",
+    "ja": "あなたのパソコンの中だけ"
+  },
+  "所有记录保存在本机，不上传云端。": {
+    "en": "All records stay on this device; nothing is uploaded.",
+    "ja": "すべての記録は本機に保存され、クラウドには送信されません。"
+  },
+  "设置": {
+    "en": "Settings",
+    "ja": "設定"
+  },
+  "凌晨好，": {
+    "en": "Late night, ",
+    "ja": "深夜ですね、"
+  },
+  "今天，时间去了哪里？": {
+    "en": "Where did today's time go?",
+    "ja": "今日、時間はどこへ？"
+  },
+  "今天": {
+    "en": "Today",
+    "ja": "今日"
+  },
+  "本周": {
+    "en": "This week",
+    "ja": "今週"
+  },
+  "正在记录": {
+    "en": "Recording",
+    "ja": "記録中"
+  },
+  "演示模式": {
+    "en": "Demo mode",
+    "ja": "デモモード"
+  },
+  "这里展示的是一份示例数据，不会记录你的真实活动。": {
+    "en": "This is sample data — your real activity isn't recorded.",
+    "ja": "ここに表示されるのはサンプルデータです。実際のアクティビティは記録されません。"
+  },
+  "与本地记录服务的连接中断了": {
+    "en": "Connection to the local recording service was lost",
+    "ja": "ローカル記録サービスとの接続が切れました"
+  },
+  "重新连接": {
+    "en": "Reconnect",
+    "ja": "再接続"
+  },
+  "屏幕使用时间": {
+    "en": "Screen time",
+    "ja": "スクリーンタイム"
+  },
+  "正在加载…": {
+    "en": "Loading…",
+    "ja": "読み込み中…"
+  },
+  "小时": {
+    "en": "hrs",
+    "ja": "時間"
+  },
+  "分钟": {
+    "en": "min",
+    "ja": "分"
+  },
+  "今天刚刚开始": {
+    "en": "Today is just getting started",
+    "ja": "今日はまだ始まったばかり"
+  },
+  "最常用": {
+    "en": "Most used",
+    "ja": "よく使う"
+  },
+  "还没有记录": {
+    "en": "No records yet",
+    "ja": "まだ記録がありません"
+  },
+  "活跃占比": {
+    "en": "Active ratio",
+    "ja": "アクティブ率"
+  },
+  "在座时间里": {
+    "en": "of desk time",
+    "ja": "在席時間のうち"
+  },
+  "应用切换": {
+    "en": "App switches",
+    "ja": "アプリ切り替え"
+  },
+  "最长专注 —": {
+    "en": "Longest focus —",
+    "ja": "最長集中 —"
+  },
+  "每一段专注，都值得被看见": {
+    "en": "Every focus session deserves to be seen",
+    "ja": "集中した時間を、ひとつ残らず。"
+  },
+  "此刻": {
+    "en": "Now",
+    "ja": "いま"
+  },
+  "正在等待活动": {
+    "en": "Waiting for activity",
+    "ja": "アクティビティを待っています"
+  },
+  "打开一个应用，这里会实时显示": {
+    "en": "Open an app and it shows up here live",
+    "ja": "アプリを開くと、ここにリアルタイムで表示されます"
+  },
+  "连续使用": {
+    "en": "Continuous use",
+    "ja": "連続使用"
+  },
+  "暂停记录": {
+    "en": "Pause recording",
+    "ja": "記録を一時停止"
+  },
+  "暂时离开": {
+    "en": "Step away",
+    "ja": "離席する"
+  },
+  "15 分钟": {
+    "en": "15 min",
+    "ja": "15 分"
+  },
+  "30 分钟": {
+    "en": "30 min",
+    "ja": "30 分"
+  },
+  "1 小时": {
+    "en": "1 hour",
+    "ja": "1 時間"
+  },
+  "＋ 补录": {
+    "en": "＋ Manual entry",
+    "ja": "＋ 手動追加"
+  },
+  "时间轴缩放": {
+    "en": "Timeline zoom",
+    "ja": "タイムラインのズーム"
+  },
+  "每 3 小时": {
+    "en": "Every 3 hours",
+    "ja": "3 時間ごと"
+  },
+  "Ctrl + 滚轮": {
+    "en": "Ctrl + scroll",
+    "ja": "Ctrl + スクロール"
+  },
+  "现在": {
+    "en": "Now",
+    "ja": "現在"
+  },
+  "这一天还没有使用记录": {
+    "en": "No usage recorded for this day yet",
+    "ja": "この日の使用記録はまだありません"
+  },
+  "时隅会在后台安静地记下你的每一次专注": {
+    "en": "Nookhour quietly logs every focus session in the background",
+    "ja": "Nookhour はバックグラウンドで静かに集中を記録します"
+  },
+  "悬停色块查看": {
+    "en": "Hover a block for details",
+    "ja": "ブロックにカーソルを合わせて表示"
+  },
+  "应用用时": {
+    "en": "App usage",
+    "ja": "アプリ使用時間"
+  },
+  "还没有可以排名的应用": {
+    "en": "No apps to rank yet",
+    "ja": "ランキングできるアプリがまだありません"
+  },
+  "使用一会儿电脑再回来看看": {
+    "en": "Use your computer for a while and check back",
+    "ja": "しばらくパソコンを使ってから、また見に来てください"
+  },
+  "查看全部应用": {
+    "en": "View all apps",
+    "ja": "すべてのアプリを見る"
+  },
+  "本周累计": {
+    "en": "This week",
+    "ja": "今週の合計"
+  },
+  "正在查看": {
+    "en": "Viewing",
+    "ja": "表示中"
+  },
+  "点击柱形查看当天时间线": {
+    "en": "Click a bar to see that day's timeline",
+    "ja": "棒をクリックするとその日のタイムラインを表示"
+  },
+  "时间明细": {
+    "en": "Activity details",
+    "ja": "アクティビティ詳細"
+  },
+  "最近记录": {
+    "en": "Recent records",
+    "ja": "最近の記録"
+  },
+  "暂无明细": {
+    "en": "No details yet",
+    "ja": "詳細はまだありません"
+  },
+  "分类分布": {
+    "en": "Category breakdown",
+    "ja": "カテゴリ分布"
+  },
+  "总使用": {
+    "en": "Total usage",
+    "ja": "合計使用時間"
+  },
+  "专注与趋势": {
+    "en": "Focus & trends",
+    "ja": "集中とトレンド"
+  },
+  "近 6 个月": {
+    "en": "Last 6 months",
+    "ja": "直近 6 か月"
+  },
+  "专注占比": {
+    "en": "Focus ratio",
+    "ja": "集中率"
+  },
+  "工作 + 学习 ÷ 总使用时长": {
+    "en": "Work + Study ÷ total usage",
+    "ja": "仕事 + 学習 ÷ 総使用時間"
+  },
+  "使用日历": {
+    "en": "Usage calendar",
+    "ja": "使用カレンダー"
+  },
+  "一年里的每一天，使用了多久、最常用什么。": {
+    "en": "Every day of the year: how long you used it and what you used most.",
+    "ja": "1 年分の毎日を、使用時間とよく使ったアプリで振り返れます。"
+  },
+  "今年": {
+    "en": "This year",
+    "ja": "今年"
+  },
+  "年度使用": {
+    "en": "Yearly usage",
+    "ja": "年間使用"
+  },
+  "活跃": {
+    "en": "Active",
+    "ja": "アクティブ"
+  },
+  "天": {
+    "en": "days",
+    "ja": "日"
+  },
+  "日均": {
+    "en": "Daily avg",
+    "ja": "1 日平均"
+  },
+  "颜色越深，使用时间越长；点击任意一天查看当天时间线。": {
+    "en": "Darker means longer usage. Click any day to see its timeline.",
+    "ja": "色が濃いほど使用時間が長くなります。日をクリックするとその日のタイムラインを表示します。"
+  },
+  "月度用量": {
+    "en": "Monthly usage",
+    "ja": "月別使用量"
+  },
+  "每个月的累计使用时长": {
+    "en": "Total usage per month",
+    "ja": "月ごとの累計使用時間"
+  },
+  "正在整理这一年的时间…": {
+    "en": "Putting this year together…",
+    "ja": "この 1 年をまとめています…"
+  },
+  "· 看见时间，才更懂得如何使用它。": {
+    "en": "· See your time, then use it better.",
+    "ja": "· 時間が見えれば、もっと上手に使える。"
+  },
+  "数据仅存于本机": {
+    "en": "Data stays on this device",
+    "ja": "データは本機だけに"
+  },
+  "自动保存": {
+    "en": "Autosave",
+    "ja": "自動保存"
+  },
+  "多久没操作，算离开？": {
+    "en": "How long without input counts as away?",
+    "ja": "操作がないまま何分で離席とみなす？"
+  },
+  "离开期间不会计入应用使用时长；推荐 2–3 分钟，10 分钟容易多算。": {
+    "en": "Time away isn't counted as app usage. 2–3 minutes is recommended; 10 minutes tends to overcount.",
+    "ja": "離席中の時間はアプリ使用時間に含まれません。2〜3 分がおすすめです（10 分は多く計上されがち）。"
+  },
+  "1 分钟": {
+    "en": "1 min",
+    "ja": "1 分"
+  },
+  "2 分钟": {
+    "en": "2 min",
+    "ja": "2 分"
+  },
+  "5 分钟": {
+    "en": "5 min",
+    "ja": "5 分"
+  },
+  "10 分钟": {
+    "en": "10 min",
+    "ja": "10 分"
+  },
+  "记录频率": {
+    "en": "Recording frequency",
+    "ja": "記録の頻度"
+  },
+  "越频繁越精细，占用也略微增加。": {
+    "en": "More frequent means finer detail, at a slight cost in overhead.",
+    "ja": "頻度が高いほど細かくなり、負荷も少し増えます。"
+  },
+  "每 3 秒": {
+    "en": "Every 3 s",
+    "ja": "3 秒ごと"
+  },
+  "每 5 秒": {
+    "en": "Every 5 s",
+    "ja": "5 秒ごと"
+  },
+  "每 10 秒": {
+    "en": "Every 10 s",
+    "ja": "10 秒ごと"
+  },
+  "每 15 秒": {
+    "en": "Every 15 s",
+    "ja": "15 秒ごと"
+  },
+  "数据保留": {
+    "en": "Data retention",
+    "ja": "データ保持"
+  },
+  "超过天数的明细会自动清理；默认保留 10 年，便于查看历年日历。": {
+    "en": "Details older than this are cleaned up automatically. The default of 10 years keeps past calendars available.",
+    "ja": "指定日数を超えた詳細は自動で整理されます。既定の 10 年なら過去のカレンダーも見られます。"
+  },
+  "开机自启": {
+    "en": "Launch at startup",
+    "ja": "スタートアップ"
+  },
+  "登录 Windows 后自动在系统托盘开始记录。": {
+    "en": "Start recording from the system tray after you sign in to Windows.",
+    "ja": "Windows へのサインイン後、タスクトレイで自動的に記録を開始します。"
+  },
+  "启动动画": {
+    "en": "Intro animation",
+    "ja": "起動アニメーション"
+  },
+  "打开窗口时播放片头动画；下次启动生效。": {
+    "en": "Play the intro animation when the window opens. Applies on next launch.",
+    "ja": "ウィンドウを開いたときにオープニングアニメーションを再生します。次回の起動から有効です。"
+  },
+  "启动音效": {
+    "en": "Intro sound",
+    "ja": "起動サウンド"
+  },
+  "打开窗口时播放轻柔音效；下次启动生效。": {
+    "en": "Play a soft sound when the window opens. Applies on next launch.",
+    "ja": "ウィンドウを開いたときにやわらかい音を再生します。次回の起動から有効です。"
+  },
+  "隐私与记录范围": {
+    "en": "Privacy & recording scope",
+    "ja": "プライバシーと記録範囲"
+  },
+  "即时生效": {
+    "en": "Applies immediately",
+    "ja": "すぐに反映"
+  },
+  "排除应用": {
+    "en": "Excluded apps",
+    "ja": "除外するアプリ"
+  },
+  "这些应用在前台时不会计入使用时长，也不记录窗口标题。": {
+    "en": "While these apps are in the foreground, their time isn't counted and window titles aren't recorded.",
+    "ja": "これらのアプリが前面にある間は使用時間に含めず、ウィンドウタイトルも記録しません。"
+  },
+  "添加": {
+    "en": "Add",
+    "ja": "追加"
+  },
+  "敏感窗口标题": {
+    "en": "Sensitive window titles",
+    "ja": "機密性の高いウィンドウタイトル"
+  },
+  "标题包含关键词时，按右侧方式隐藏，避免记录敏感内容。": {
+    "en": "Titles containing a keyword are hidden as set on the right, so sensitive content isn't recorded.",
+    "ja": "キーワードを含むタイトルは右側の方式で隠し、機密情報を記録しないようにします。"
+  },
+  "打码标题": {
+    "en": "Mask title",
+    "ja": "タイトルをマスク"
+  },
+  "忽略这段": {
+    "en": "Ignore it",
+    "ja": "この部分を無視"
+  },
+  "外观": {
+    "en": "Appearance",
+    "ja": "外観"
+  },
+  "拖动即时生效并自动保存": {
+    "en": "Changes apply as you drag and save automatically",
+    "ja": "ドラッグするとすぐに反映され、自動保存されます"
+  },
+  "自定义背景": {
+    "en": "Custom background",
+    "ja": "カスタム背景"
+  },
+  "选择一张图片作为主界面背景，只保存在本机。": {
+    "en": "Choose an image as the main background. It's saved on this device only.",
+    "ja": "メイン画面の背景にする画像を選べます。この端末にのみ保存されます。"
+  },
+  "选择图片": {
+    "en": "Choose image",
+    "ja": "画像を選択"
+  },
+  "恢复默认": {
+    "en": "Reset to default",
+    "ja": "既定に戻す"
+  },
+  "界面透明度": {
+    "en": "Interface opacity",
+    "ja": "画面の透明度"
+  },
+  "面板透明度": {
+    "en": "Panel opacity",
+    "ja": "パネルの透明度"
+  },
+  "数值越低，卡片越透，背景越明显；0% 为完全透明。": {
+    "en": "Lower values make cards more see-through and the background more visible; 0% is fully transparent.",
+    "ja": "値を下げるほどカードが透けて背景が目立ち、0% で完全に透明になります。"
+  },
+  "侧栏透明度": {
+    "en": "Sidebar opacity",
+    "ja": "サイドバーの透明度"
+  },
+  "控制左侧导航栏的磨砂玻璃浓度；0% 为完全透明。": {
+    "en": "Sets how frosted the left nav looks; 0% is fully transparent.",
+    "ja": "左側ナビゲーションのすりガラスの濃さを調整します。0% で完全に透明になります。"
+  },
+  "面板模糊": {
+    "en": "Panel blur",
+    "ja": "パネルのぼかし"
+  },
+  "数值越低，背景细节越清楚；0px 为完全清晰。": {
+    "en": "Lower values keep background details sharper; 0px is fully sharp.",
+    "ja": "値を下げるほど背景の細部まではっきり見え、0px で完全にくっきりします。"
+  },
+  "背景遮罩": {
+    "en": "Background dimming",
+    "ja": "背景の暗さ"
+  },
+  "越低，自定义背景图越清晰；过高会影响文字可读性。": {
+    "en": "Lower keeps your background image clearer; too high hurts text legibility.",
+    "ja": "低いほど背景画像がはっきり見え、高すぎると文字が読みにくくなります。"
+  },
+  "主题颜色": {
+    "en": "Accent color",
+    "ja": "テーマカラー"
+  },
+  "按钮、导航高亮和图表强调色会跟随主题。": {
+    "en": "Buttons, nav highlights and chart accents follow the theme.",
+    "ja": "ボタン、ナビのハイライト、グラフの強調色がテーマに合わせて変わります。"
+  },
+  "显示模式": {
+    "en": "Display mode",
+    "ja": "表示モード"
+  },
+  "白天模式明亮清晰，夜晚模式降低整体亮度。": {
+    "en": "Light mode is bright and clear; night mode dims everything.",
+    "ja": "ライトモードは明るくはっきり、ナイトモードは全体の明るさを抑えます。"
+  },
+  "白天": {
+    "en": "Light",
+    "ja": "ライト"
+  },
+  "夜晚": {
+    "en": "Night",
+    "ja": "ナイト"
+  },
+  "当前透明度较低，文字对比度可能不足。": {
+    "en": "Opacity is quite low, so text contrast may be insufficient.",
+    "ja": "現在の透明度が低いため、文字のコントラストが不足するおそれがあります。"
+  },
+  "恢复默认外观": {
+    "en": "Reset appearance",
+    "ja": "外観を既定に戻す"
+  },
+  "应用颜色：在右侧「应用用时」中点击应用图标，会在图标旁边展开推荐色；Shift + 点击恢复默认颜色。": {
+    "en": "App colors: click an app icon under \"App usage\" on the right to open suggested colors beside it; Shift + click to restore the default.",
+    "ja": "アプリの色：右側の「アプリ使用時間」でアプリアイコンをクリックすると、その横におすすめ色が表示されます。Shift + クリックで既定の色に戻ります。"
+  },
+  "数据管理": {
+    "en": "Data management",
+    "ja": "データ管理"
+  },
+  "自动备份只保存在本机": {
+    "en": "Automatic backups stay on this device",
+    "ja": "自動バックアップは本機にのみ保存されます"
+  },
+  "正在读取数据占用…": {
+    "en": "Reading data usage…",
+    "ja": "データ使用量を読み取り中…"
+  },
+  "完整备份 JSON": {
+    "en": "Full JSON backup",
+    "ja": "完全バックアップ JSON"
+  },
+  "下载 SQLite": {
+    "en": "Download SQLite",
+    "ja": "SQLite をダウンロード"
+  },
+  "从备份恢复": {
+    "en": "Restore from backup",
+    "ja": "バックアップから復元"
+  },
+  "打开数据文件夹": {
+    "en": "Open data folder",
+    "ja": "データフォルダを開く"
+  },
+  "导出 CSV": {
+    "en": "Export CSV",
+    "ja": "CSV を書き出す"
+  },
+  "清除全部使用记录": {
+    "en": "Clear all usage records",
+    "ja": "すべての使用記録を消去"
+  },
+  "删除所有应用、标题和离开记录，保留当前外观与隐私设置。无法撤销。": {
+    "en": "Deletes all app, title and away records while keeping your appearance and privacy settings. This can't be undone.",
+    "ja": "アプリ・タイトル・離席の記録をすべて削除します。現在の外観とプライバシー設定は保持されます。元に戻せません。"
+  },
+  "清除记录": {
+    "en": "Clear records",
+    "ja": "記録を消去"
+  },
+  "退出时隅": {
+    "en": "Quit Nookhour",
+    "ja": "Nookhour を終了"
+  },
+  "退出后将停止记录，已保存的数据不受影响。": {
+    "en": "Recording stops after you quit; saved data is unaffected.",
+    "ja": "終了すると記録は停止しますが、保存済みのデータは影響を受けません。"
+  },
+  "退出程序": {
+    "en": "Quit app",
+    "ja": "アプリを終了"
+  },
+  "时隅完全离线运行。关闭窗口不会中断记录：程序会缩到系统托盘，重新打开时隅即可回到这里。": {
+    "en": "Nookhour runs fully offline. Closing the window doesn't stop recording — the app minimizes to the system tray; open Nookhour again to come back here.",
+    "ja": "Nookhour は完全にオフラインで動作します。ウィンドウを閉じても記録は止まりません。タスクトレイに格納されるので、Nookhour を開き直せばここに戻れます。"
+  },
+  "取消": {
+    "en": "Cancel",
+    "ja": "キャンセル"
+  },
+  "保存设置": {
+    "en": "Save settings",
+    "ja": "設定を保存"
+  },
+  "编辑时间段": {
+    "en": "Edit time block",
+    "ja": "時間帯を編集"
+  },
+  "在这个时间点拆成两段": {
+    "en": "Split into two at this point",
+    "ja": "この時点で 2 つに分割"
+  },
+  "拆分": {
+    "en": "Split",
+    "ja": "分割"
+  },
+  "改成离开": {
+    "en": "Mark as away",
+    "ja": "離席に変更"
+  },
+  "与上一段合并": {
+    "en": "Merge with previous",
+    "ja": "前のブロックと結合"
+  },
+  "与下一段合并": {
+    "en": "Merge with next",
+    "ja": "次のブロックと結合"
+  },
+  "删除这段": {
+    "en": "Delete this block",
+    "ja": "このブロックを削除"
+  },
+  "补录离线时间": {
+    "en": "Add offline time",
+    "ja": "オフライン時間を追加"
+  },
+  "用于补录会议、阅读等离开电脑的时间；如果时段与已有应用记录重叠会被拒绝。": {
+    "en": "For meetings, reading and other time away from the computer. Any overlap with existing app records is rejected.",
+    "ja": "会議や読書など、パソコンを離れていた時間を追加します。既存のアプリ記録と重なる時間帯は登録できません。"
+  },
+  "开始": {
+    "en": "Start",
+    "ja": "開始"
+  },
+  "结束": {
+    "en": "End",
+    "ja": "終了"
+  },
+  "活动/应用": {
+    "en": "Activity/app",
+    "ja": "アクティビティ/アプリ"
+  },
+  "备注": {
+    "en": "Note",
+    "ja": "メモ"
+  },
+  "保存补录": {
+    "en": "Save entry",
+    "ja": "追加を保存"
+  },
+  "版本更新": {
+    "en": "Release notes",
+    "ja": "バージョン情報"
+  },
+  "当前版本": {
+    "en": "Current version",
+    "ja": "現在のバージョン"
+  },
+  "应用使用时段": {
+    "en": "App usage periods",
+    "ja": "アプリの使用時間帯"
+  },
+  "关闭": {
+    "en": "Close",
+    "ja": "閉じる"
+  },
+  "选择时间线颜色": {
+    "en": "Choose timeline color",
+    "ja": "タイムラインの色を選択"
+  },
+  "推荐颜色": {
+    "en": "Suggested colors",
+    "ja": "おすすめの色"
+  },
+  "自定义颜色": {
+    "en": "Custom color",
+    "ja": "カスタムカラー"
+  },
+  "应用": {
+    "en": "Apply",
+    "ja": "適用"
+  },
+  "点击推荐色立即应用": {
+    "en": "Click a swatch to apply instantly",
+    "ja": "おすすめ色をクリックするとすぐに適用されます"
+  },
+  "关于记录，先说清楚": {
+    "en": "A word about recording",
+    "ja": "記録について、先にお伝えします"
+  },
+  "时隅只在你的电脑本地记录用于统计的时间信息，不会上传任何内容。": {
+    "en": "Nookhour records only the on-device timing information it needs for statistics. Nothing is uploaded.",
+    "ja": "Nookhour は統計に必要な時間情報を、お使いのパソコン内だけに記録します。何もアップロードしません。"
+  },
+  "会记录": {
+    "en": "What's recorded",
+    "ja": "記録するもの"
+  },
+  "前台应用名称、窗口标题、使用时间段和离开状态。": {
+    "en": "Foreground app names, window titles, usage periods and away status.",
+    "ja": "前面のアプリ名、ウィンドウタイトル、使用時間帯、離席状態。"
+  },
+  "不会记录": {
+    "en": "What isn't",
+    "ja": "記録しないもの"
+  },
+  "键盘输入、截图、网页内容、文件内容，也不联网上传。": {
+    "en": "Keystrokes, screenshots, web page content or file contents — and nothing is uploaded.",
+    "ja": "キー入力、スクリーンショット、Web ページの内容、ファイルの内容。ネットワーク送信も行いません。"
+  },
+  "由你控制": {
+    "en": "You're in control",
+    "ja": "あなたが決められます"
+  },
+  "随时可排除应用、隐藏敏感标题或暂停记录；关闭窗口会缩到托盘，右键托盘 →「退出时隅」或在设置中退出。": {
+    "en": "Exclude apps, hide sensitive titles or pause recording at any time. Closing the window sends it to the tray; right-click the tray → \"Quit Nookhour\", or quit from settings.",
+    "ja": "いつでもアプリを除外し、機密タイトルを隠し、記録を一時停止できます。ウィンドウを閉じるとトレイに格納されます。トレイを右クリック →「Nookhour を終了」、または設定から終了できます。"
+  },
+  "所有记录只保存在本机：": {
+    "en": "All records stay on this device: ",
+    "ja": "すべての記録は本機にのみ保存されます："
+  },
+  "。请只在自己拥有或已获得同意的设备上使用。": {
+    "en": ". Please use it only on devices you own or have permission to use.",
+    "ja": "。ご自身が所有するか、同意を得た端末でのみご使用ください。"
+  },
+  "我知道了，开始使用": {
+    "en": "Got it, let's start",
+    "ja": "了解しました、はじめます"
+  },
+  "时隅首页": {
+    "en": "Nookhour home",
+    "ja": "Nookhour ホーム"
+  },
+  "页面导航": {
+    "en": "Page navigation",
+    "ja": "ページナビゲーション"
+  },
+  "时间线与应用排行": {
+    "en": "Timeline and app ranking",
+    "ja": "タイムラインとアプリランキング"
+  },
+  "打开设置": {
+    "en": "Open settings",
+    "ja": "設定を開く"
+  },
+  "查看版本更新": {
+    "en": "View release notes",
+    "ja": "バージョン情報を見る"
+  },
+  "收起侧边栏": {
+    "en": "Collapse sidebar",
+    "ja": "サイドバーを閉じる"
+  },
+  "切换白天或夜晚模式": {
+    "en": "Switch between light and night mode",
+    "ja": "ライト／ナイトモードを切り替え"
+  },
+  "切换白天 / 夜晚": {
+    "en": "Toggle light / night",
+    "ja": "ライト／ナイトを切り替え"
+  },
+  "统计范围": {
+    "en": "Stats range",
+    "ja": "集計範囲"
+  },
+  "查看记录状态": {
+    "en": "View recording status",
+    "ja": "記録状態を表示"
+  },
+  "当前活动": {
+    "en": "Current activity",
+    "ja": "現在のアクティビティ"
+  },
+  "刷新数据": {
+    "en": "Refresh data",
+    "ja": "データを更新"
+  },
+  "刷新": {
+    "en": "Refresh",
+    "ja": "更新"
+  },
+  "前一天": {
+    "en": "Previous day",
+    "ja": "前日"
+  },
+  "后一天": {
+    "en": "Next day",
+    "ja": "翌日"
+  },
+  "缩小时间轴": {
+    "en": "Zoom timeline out",
+    "ja": "タイムラインを縮小"
+  },
+  "恢复 100%": {
+    "en": "Reset to 100%",
+    "ja": "100% に戻す"
+  },
+  "放大时间轴": {
+    "en": "Zoom timeline in",
+    "ja": "タイムラインを拡大"
+  },
+  "一天的使用时间块": {
+    "en": "Time blocks for the day",
+    "ja": "1 日の使用時間ブロック"
+  },
+  "时段分布": {
+    "en": "Time-of-day distribution",
+    "ja": "時間帯の分布"
+  },
+  "应用分类占比": {
+    "en": "App category share",
+    "ja": "アプリカテゴリの割合"
+  },
+  "近六个月分类趋势": {
+    "en": "Category trend, last 6 months",
+    "ja": "直近 6 か月のカテゴリ推移"
+  },
+  "上一年": {
+    "en": "Previous year",
+    "ja": "前年"
+  },
+  "选择年份": {
+    "en": "Choose year",
+    "ja": "年を選択"
+  },
+  "下一年": {
+    "en": "Next year",
+    "ja": "翌年"
+  },
+  "每月使用时长": {
+    "en": "Monthly usage time",
+    "ja": "月ごとの使用時間"
+  },
+  "全年使用日历": {
+    "en": "Full-year usage calendar",
+    "ja": "1 年分の使用カレンダー"
+  },
+  "关闭设置": {
+    "en": "Close settings",
+    "ja": "設定を閉じる"
+  },
+  "登录时自动启动": {
+    "en": "Launch at sign-in",
+    "ja": "サインイン時に自動起動"
+  },
+  "进程名，如 KeePassXC.exe": {
+    "en": "Process name, e.g. KeePassXC.exe",
+    "ja": "プロセス名（例：KeePassXC.exe）"
+  },
+  "关键词，如 银行、密码、私人": {
+    "en": "Keywords, e.g. bank, password, private",
+    "ja": "キーワード（例：銀行、パスワード、プライベート）"
+  },
+  "敏感标题处理方式": {
+    "en": "How sensitive titles are handled",
+    "ja": "機密タイトルの扱い"
+  },
+  "青绿": {
+    "en": "Teal",
+    "ja": "青緑"
+  },
+  "海蓝": {
+    "en": "Sea blue",
+    "ja": "マリンブルー"
+  },
+  "琥珀": {
+    "en": "Amber",
+    "ja": "アンバー"
+  },
+  "雾紫": {
+    "en": "Misty violet",
+    "ja": "ミストバイオレット"
+  },
+  "玫红": {
+    "en": "Rose",
+    "ja": "ローズ"
+  },
+  "自定义主题颜色": {
+    "en": "Custom accent color",
+    "ja": "カスタムテーマカラー"
+  },
+  "例如：线下会议": {
+    "en": "e.g. In-person meeting",
+    "ja": "例：対面会議"
+  },
+  "可选": {
+    "en": "Optional",
+    "ja": "任意"
+  },
+  "红色": {
+    "en": "Red",
+    "ja": "赤"
+  },
+  "绿色": {
+    "en": "Green",
+    "ja": "緑"
+  },
+  "蓝色": {
+    "en": "Blue",
+    "ja": "青"
+  },
+  "十六进制颜色": {
+    "en": "Hex color",
+    "ja": "16 進数の色"
+  },
+  "每 1 小时": {
+    "en": "Every 1 hour",
+    "ja": "1 時間ごと"
+  },
+  "每 30 分钟": {
+    "en": "Every 30 min",
+    "ja": "30 分ごと"
+  },
+  "每 30 分钟 · 细格 15 分钟": {
+    "en": "Every 30 min · 15-min sub-ticks",
+    "ja": "30 分ごと・細目盛り 15 分"
+  },
+  "每 15 分钟": {
+    "en": "Every 15 min",
+    "ja": "15 分ごと"
+  },
+  "分类、统计与可靠性": {
+    "en": "Categories, stats & reliability",
+    "ja": "カテゴリ、統計、信頼性"
+  },
+  "品牌更名为时隅 Nookhour": {
+    "en": "Renamed to Nookhour",
+    "ja": "「Nookhour」に名称変更"
+  },
+  "新增应用分类：工作、沟通、学习、娱乐、其他，分类可直接在应用用时中修改": {
+    "en": "New app categories — Work, Communication, Study, Entertainment, Other — editable right in App usage",
+    "ja": "アプリのカテゴリを追加（仕事・コミュニケーション・学習・娯楽・その他）。「アプリ使用時間」で直接変更できます"
+  },
+  "新增专注占比、分类环图、近六个月分类趋势和上期对比": {
+    "en": "Adds focus ratio, category donut, 6-month category trend and previous-period comparison",
+    "ja": "集中率、カテゴリのドーナツグラフ、直近 6 か月のカテゴリ推移、前期比較を追加"
+  },
+  "新增自定义应用颜色、18 个推荐色和 RGB/HEX 自定义颜色": {
+    "en": "Custom app colors: 18 suggested swatches plus RGB/HEX input",
+    "ja": "アプリのカスタムカラーを追加（おすすめ 18 色、RGB/HEX 指定に対応）"
+  },
+  "时间线支持 100%–400% 缩放，刻度自适应 3 小时/1 小时/30 分钟/15 分钟": {
+    "en": "Timeline zooms 100%–400%, with ticks adapting to 3h / 1h / 30min / 15min",
+    "ja": "タイムラインが 100%〜400% のズームに対応。目盛りは 3 時間/1 時間/30 分/15 分に自動調整"
+  },
+  "应用排行、时间明细与时间线、周柱形联动高亮": {
+    "en": "App ranking, activity details and timeline highlight together",
+    "ja": "アプリランキング、アクティビティ詳細、タイムライン、週の棒グラフが連動してハイライト"
+  },
+  "周节奏支持按应用色段查看当天具体使用时段": {
+    "en": "Weekly rhythm shows exact usage periods via app color bands",
+    "ja": "週間リズムで、アプリの色帯からその日の使用時間帯を確認できます"
+  },
+  "数据库升级到 v3：日级汇总、历史回填、编辑后自动重算": {
+    "en": "Database upgraded to v3: daily rollups, history backfill, automatic recalculation after edits",
+    "ja": "データベースを v3 に更新：日次集計、履歴の補完、編集後の自動再計算"
+  },
+  "增强单实例互斥、WebView2 检测、数据库维护和启动项开关": {
+    "en": "Hardened single-instance handling, WebView2 detection, database maintenance and startup toggle",
+    "ja": "単一インスタンス制御、WebView2 検出、データベース保守、スタートアップ設定を強化"
+  },
+  "编辑、备份与数据安全": {
+    "en": "Editing, backups & data safety",
+    "ja": "編集、バックアップ、データの安全性"
+  },
+  "点击时间块可拆分、合并、删除或改成离开": {
+    "en": "Click a time block to split, merge, delete or mark as away",
+    "ja": "時間ブロックをクリックして分割・結合・削除・離席への変更が可能"
+  },
+  "新增手动补录离线时间": {
+    "en": "Manual entries for offline time",
+    "ja": "オフライン時間の手動追加に対応"
+  },
+  "新增完整 JSON 备份/恢复、SQLite 下载和每日自动备份": {
+    "en": "Full JSON backup/restore, SQLite download and daily automatic backups",
+    "ja": "完全な JSON バックアップ／復元、SQLite のダウンロード、毎日の自動バックアップを追加"
+  },
+  "数据库升级到 v2，增加来源和备注字段": {
+    "en": "Database upgraded to v2 with source and note fields",
+    "ja": "データベースを v2 に更新し、ソースとメモの項目を追加"
+  },
+  "安装包卸载时询问保留还是删除使用数据": {
+    "en": "Uninstaller asks whether to keep or delete usage data",
+    "ja": "アンインストール時に使用データを残すか削除するか確認"
+  },
+  "隐私控制": {
+    "en": "Privacy controls",
+    "ja": "プライバシー管理"
+  },
+  "新增按应用排除和敏感标题打码/忽略": {
+    "en": "Per-app exclusion and masking/ignoring of sensitive titles",
+    "ja": "アプリ単位の除外、機密タイトルのマスク／無視を追加"
+  },
+  "新增 15/30/60 分钟快速暂停": {
+    "en": "15/30/60-minute quick pause",
+    "ja": "15/30/60 分のクイック一時停止を追加"
+  },
+  "首次启动展示隐私说明，确认后才开始记录": {
+    "en": "Privacy notice on first launch; recording starts only after you confirm",
+    "ja": "初回起動時にプライバシー説明を表示し、確認後に記録を開始"
+  },
+  "设置中可清除全部使用记录": {
+    "en": "Clear all usage records from settings",
+    "ja": "設定からすべての使用記録を消去できます"
+  },
+  "首个版本": {
+    "en": "First release",
+    "ja": "最初のバージョン"
+  },
+  "前台应用使用时长、时间线、周节奏和应用排行": {
+    "en": "Foreground app usage time, timeline, weekly rhythm and app ranking",
+    "ja": "前面アプリの使用時間、タイムライン、週間リズム、アプリランキング"
+  },
+  "全年使用日历、月度用量和自定义背景": {
+    "en": "Full-year usage calendar, monthly usage and custom background",
+    "ja": "1 年分の使用カレンダー、月別使用量、カスタム背景"
+  },
+  "透明度、模糊、主题色和昼夜模式": {
+    "en": "Opacity, blur, accent color and light/night mode",
+    "ja": "透明度、ぼかし、テーマカラー、昼夜モード"
+  },
+  "启动动画与音效、系统托盘、开机自启": {
+    "en": "Intro animation and sound, system tray, launch at startup",
+    "ja": "起動アニメーションとサウンド、タスクトレイ、スタートアップ"
+  },
+  "工作": {
+    "en": "Work",
+    "ja": "仕事"
+  },
+  "沟通": {
+    "en": "Communication",
+    "ja": "コミュニケーション"
+  },
+  "学习": {
+    "en": "Study",
+    "ja": "学習"
+  },
+  "娱乐": {
+    "en": "Entertainment",
+    "ja": "娯楽"
+  },
+  "其他": {
+    "en": "Other",
+    "ja": "その他"
+  },
+  "深松绿": {
+    "en": "Deep pine",
+    "ja": "ディープパイン"
+  },
+  "雾海蓝": {
+    "en": "Misty blue",
+    "ja": "ミストブルー"
+  },
+  "靛青": {
+    "en": "Indigo",
+    "ja": "インディゴ"
+  },
+  "青灰": {
+    "en": "Blue gray",
+    "ja": "ブルーグレー"
+  },
+  "鼠尾草": {
+    "en": "Sage",
+    "ja": "セージ"
+  },
+  "橄榄绿": {
+    "en": "Olive",
+    "ja": "オリーブ"
+  },
+  "松石绿": {
+    "en": "Turquoise",
+    "ja": "ターコイズ"
+  },
+  "苔绿": {
+    "en": "Moss",
+    "ja": "モス"
+  },
+  "驼色": {
+    "en": "Camel",
+    "ja": "キャメル"
+  },
+  "赤陶": {
+    "en": "Terracotta",
+    "ja": "テラコッタ"
+  },
+  "砖红": {
+    "en": "Brick",
+    "ja": "ブリック"
+  },
+  "珊瑚": {
+    "en": "Coral",
+    "ja": "コーラル"
+  },
+  "梅子": {
+    "en": "Plum",
+    "ja": "プラム"
+  },
+  "樱粉": {
+    "en": "Cherry blossom",
+    "ja": "桜色"
+  },
+  "紫藤": {
+    "en": "Wisteria",
+    "ja": "藤色"
+  },
+  "藕紫": {
+    "en": "Mauve",
+    "ja": "モーヴ"
+  },
+  "石板灰": {
+    "en": "Slate gray",
+    "ja": "スレートグレー"
+  },
+  "周日": {
+    "en": "Sunday",
+    "ja": "日曜日"
+  },
+  "周一": {
+    "en": "Monday",
+    "ja": "月曜日"
+  },
+  "周二": {
+    "en": "Tuesday",
+    "ja": "火曜日"
+  },
+  "周三": {
+    "en": "Wednesday",
+    "ja": "水曜日"
+  },
+  "周四": {
+    "en": "Thursday",
+    "ja": "木曜日"
+  },
+  "周五": {
+    "en": "Friday",
+    "ja": "金曜日"
+  },
+  "周六": {
+    "en": "Saturday",
+    "ja": "土曜日"
+  },
+  "${h} 小时 ${m} 分钟": {
+    "en": "${h} hr ${m} min",
+    "ja": "${h} 時間 ${m} 分"
+  },
+  "${h} 小时": {
+    "en": "${h} hr",
+    "ja": "${h} 時間"
+  },
+  "${m} 分钟": {
+    "en": "${m} min",
+    "ja": "${m} 分"
+  },
+  "${s} 秒": {
+    "en": "${s} sec",
+    "ja": "${s} 秒"
+  },
+  "0 分钟": {
+    "en": "0 min",
+    "ja": "0 分"
+  },
+  "${h}小时 ${pad(m)}分": {
+    "en": "${h}h ${pad(m)}m",
+    "ja": "${h}時間${pad(m)}分"
+  },
+  "${m}分 ${pad(s % 60)}秒": {
+    "en": "${m}m ${pad(s % 60)}s",
+    "ja": "${m}分${pad(s % 60)}秒"
+  },
+  "${s}秒": {
+    "en": "${s}s",
+    "ja": "${s}秒"
+  },
+  "${d.getMonth() + 1}月${d.getDate()}日": {
+    "en": "${d.getMonth() + 1}/${d.getDate()}",
+    "ja": "${d.getMonth() + 1}月${d.getDate()}日"
+  },
+  "${d.getMonth() + 1}月${d.getDate()}日 · ${WEEKDAYS[d.getDay()]}": {
+    "en": "${d.getMonth() + 1}/${d.getDate()} · ${WEEKDAYS[d.getDay()]}",
+    "ja": "${d.getMonth() + 1}月${d.getDate()}日・${WEEKDAYS[d.getDay()]}"
+  },
+  "昨天": {
+    "en": "Yesterday",
+    "ja": "昨日"
+  },
+  "夜深了，": {
+    "en": "It's late, ",
+    "ja": "夜も更けましたね、"
+  },
+  "早上好，": {
+    "en": "Good morning, ",
+    "ja": "おはようございます、"
+  },
+  "上午好，": {
+    "en": "Morning, ",
+    "ja": "おはようございます、"
+  },
+  "中午好，": {
+    "en": "Good afternoon, ",
+    "ja": "こんにちは、"
+  },
+  "下午好，": {
+    "en": "Afternoon, ",
+    "ja": "こんにちは、"
+  },
+  "晚上好，": {
+    "en": "Good evening, ",
+    "ja": "こんばんは、"
+  },
+  "本机数据目录": {
+    "en": "Local data folder",
+    "ja": "ローカルデータフォルダ"
+  },
+  "<span class=\"num\">${Math.round(active)}</span><span class=\"unit\">秒</span>": {
+    "en": "<span class=\"num\">${Math.round(active)}</span><span class=\"unit\">sec</span>",
+    "ja": "<span class=\"num\">${Math.round(active)}</span><span class=\"unit\">秒</span>"
+  },
+  "<span class=\"num\">${hours}</span><span class=\"unit\">小时</span><span class=\"num\">${minutes}</span><span class=\"unit\">分钟</span>": {
+    "en": "<span class=\"num\">${hours}</span><span class=\"unit\">h</span><span class=\"num\">${minutes}</span><span class=\"unit\">m</span>",
+    "ja": "<span class=\"num\">${hours}</span><span class=\"unit\">時間</span><span class=\"num\">${minutes}</span><span class=\"unit\">分</span>"
+  },
+  ", summary.recorded_seconds > 0 ? `${summary.switches} 次` :": {
+    "en": ", summary.recorded_seconds > 0 ? `${summary.switches} switches` :",
+    "ja": ", summary.recorded_seconds > 0 ? `${summary.switches} 回` :"
+  },
+  ", summary.longest_seconds > 0 ? `最长专注 ${fmtDuration(summary.longest_seconds,": {
+    "en": ", summary.longest_seconds > 0 ? `Longest focus ${fmtDuration(summary.longest_seconds,",
+    "ja": ", summary.longest_seconds > 0 ? `最長集中 ${fmtDuration(summary.longest_seconds,"
+  },
+  "已有 ${summary.app_count} 个应用被记录 · 数据只留在本机": {
+    "en": "${summary.app_count} apps recorded · data stays on this device",
+    "ja": "${summary.app_count} 個のアプリを記録中・データは本機だけに"
+  },
+  "记录已停止，": {
+    "en": "Recording stopped, ",
+    "ja": "記録は停止しています、"
+  },
+  "时隅已退出": {
+    "en": "Nookhour has quit",
+    "ja": "Nookhour は終了しました"
+  },
+  "这一周，时间去了哪里？": {
+    "en": "Where did this week's time go?",
+    "ja": "今週、時間はどこへ？"
+  },
+  "回看这一周": {
+    "en": "Look back on this week",
+    "ja": "この 1 週間を振り返る"
+  },
+  "回看这一天": {
+    "en": "Look back on this day",
+    "ja": "この日を振り返る"
+  },
+  "这段时间还没有记录，去忙点喜欢的事吧": {
+    "en": "Nothing recorded for this stretch — go enjoy something you like",
+    "ja": "この時間帯はまだ記録がありません。好きなことに時間を使ってください"
+  },
+  "上次同期没有记录，无法对比": {
+    "en": "No records for the previous period, so no comparison",
+    "ja": "前の同じ期間に記録がないため比較できません"
+  },
+  "较上周同期": {
+    "en": "vs. same time last week",
+    "ja": "先週の同時期と比較"
+  },
+  "较昨日同期": {
+    "en": "vs. same time yesterday",
+    "ja": "昨日の同時期と比較"
+  },
+  "持平": {
+    "en": "Flat",
+    "ja": "横ばい"
+  },
+  "正在使用": {
+    "en": "In use",
+    "ja": "使用中"
+  },
+  "定时暂停中": {
+    "en": "Paused on timer",
+    "ja": "タイマー一時停止中"
+  },
+  "记录已暂停": {
+    "en": "Recording paused",
+    "ja": "記録は一時停止中"
+  },
+  "服务已退出，可以关闭此页面": {
+    "en": "The service has exited; you can close this page",
+    "ja": "サービスが終了しました。このページを閉じてかまいません"
+  },
+  "将在 ${pausedUntil} 自动恢复记录，也可以现在继续": {
+    "en": "Recording resumes automatically at ${pausedUntil}; you can also resume now",
+    "ja": "${pausedUntil} に自動で記録を再開します。今すぐ再開することもできます"
+  },
+  "已停止写入新的使用记录": {
+    "en": "No new usage records are being written",
+    "ja": "新しい使用記録の書き込みを停止しました"
+  },
+  ", pausedUntil ? `暂停至 ${pausedUntil}` :": {
+    "en": ", pausedUntil ? `Paused until ${pausedUntil}` :",
+    "ja": ", pausedUntil ? `${pausedUntil} まで一時停止` :"
+  },
+  "<i></i> 已暂停": {
+    "en": "<i></i> Paused",
+    "ja": "<i></i> 一時停止中"
+  },
+  "已停止记录": {
+    "en": "Recording stopped",
+    "ja": "記録を停止しました"
+  },
+  "继续记录": {
+    "en": "Resume recording",
+    "ja": "記録を再開"
+  },
+  "最近没有键盘或鼠标活动": {
+    "en": "No keyboard or mouse activity recently",
+    "ja": "最近キーボードやマウスの操作がありません"
+  },
+  "不计入使用时长": {
+    "en": "Not counted as usage time",
+    "ja": "使用時間に含まれません"
+  },
+  "<i></i> 暂时离开": {
+    "en": "<i></i> Away",
+    "ja": "<i></i> 離席中"
+  },
+  "等待前台窗口": {
+    "en": "Waiting for a foreground window",
+    "ja": "前面のウィンドウを待っています"
+  },
+  "<i></i> 此刻": {
+    "en": "<i></i> Now",
+    "ja": "<i></i> いま"
+  },
+  "已停止": {
+    "en": "Stopped",
+    "ja": "停止中"
+  },
+  "等待活动": {
+    "en": "Waiting for activity",
+    "ja": "アクティビティ待ち"
+  },
+  "离开": {
+    "en": "Away",
+    "ja": "離席"
+  },
+  "没有键鼠活动": {
+    "en": "No input activity",
+    "ja": "キーボード・マウス操作なし"
+  },
+  "只有离开记录，没有应用使用": {
+    "en": "Only away time — no app usage",
+    "ja": "離席の記録のみで、アプリの使用はありません"
+  },
+  "使用 ${fmtDuration(activeSeconds)}": {
+    "en": "Used ${fmtDuration(activeSeconds)}",
+    "ja": "使用 ${fmtDuration(activeSeconds)}"
+  },
+  "共 ${activeApps.length} 个应用": {
+    "en": "across ${activeApps.length} apps",
+    "ja": "${activeApps.length} 個のアプリ"
+  },
+  "离开 ${fmtDuration(idleSeconds)}": {
+    "en": "Away ${fmtDuration(idleSeconds)}",
+    "ja": "離席 ${fmtDuration(idleSeconds)}"
+  },
+  "<i></i>暂无应用记录": {
+    "en": "<i></i>No app records",
+    "ja": "<i></i>アプリの記録なし"
+  },
+  "共 ${fmtDuration(activeSeconds)} 使用记录": {
+    "en": "Total usage ${fmtDuration(activeSeconds)}",
+    "ja": "使用記録 合計 ${fmtDuration(activeSeconds)}"
+  },
+  "凌晨": {
+    "en": "Overnight",
+    "ja": "深夜"
+  },
+  "上午": {
+    "en": "Morning",
+    "ja": "午前"
+  },
+  "下午": {
+    "en": "Afternoon",
+    "ja": "午後"
+  },
+  "晚上": {
+    "en": "Evening",
+    "ja": "夜"
+  },
+  "${esc(phase.name)} · ${phase.range} 点": {
+    "en": "${esc(phase.name)} · ${phase.range}",
+    "ja": "${esc(phase.name)}・${phase.range} 時"
+  },
+  "使用 ${esc(fmtDuration(phase.seconds))} · 占该时段 ${Math.round(phase.ratio)}%": {
+    "en": "Used ${esc(fmtDuration(phase.seconds))} · ${Math.round(phase.ratio)}% of this period",
+    "ja": "使用 ${esc(fmtDuration(phase.seconds))}・この時間帯の ${Math.round(phase.ratio)}%"
+  },
+  "${phase.topApp ? `最常用：${esc(phase.topApp)}` :": {
+    "en": "${phase.topApp ? `Top app: ${esc(phase.topApp)}` :",
+    "ja": "${phase.topApp ? `最常用：${esc(phase.topApp)}` :"
+  },
+  "没有记录": {
+    "en": "No records",
+    "ja": "記録なし"
+  },
+  "点击设置应用颜色；Shift+点击恢复默认": {
+    "en": "Click to set the app color; Shift+click to restore the default",
+    "ja": "クリックでアプリの色を設定。Shift+クリックで既定に戻す"
+  },
+  "设置 ${esc(app.name)} 的颜色": {
+    "en": "Set the color for ${esc(app.name)}",
+    "ja": "${esc(app.name)} の色を設定"
+  },
+  "${esc(app.name)} 的分类": {
+    "en": "Category for ${esc(app.name)}",
+    "ja": "${esc(app.name)} のカテゴリ"
+  },
+  "${state.expandedRanking ? \"收起\" :": {
+    "en": "${state.expandedRanking ? \"Collapse\" :",
+    "ja": "${state.expandedRanking ? \"折りたたむ\" :"
+  },
+  "查看 ${esc(app.name)} 在 ${esc(fmtDay(day.date))} 的使用时段": {
+    "en": "View when ${esc(app.name)} was used on ${esc(fmtDay(day.date))}",
+    "ja": "${esc(fmtDay(day.date))} の ${esc(app.name)} の使用時間帯を見る"
+  },
+  "${fmtDayLong(day.date)}，使用 ${fmtDuration(active)}": {
+    "en": "${fmtDayLong(day.date)}, used ${fmtDuration(active)}",
+    "ja": "${fmtDayLong(day.date)}・使用 ${fmtDuration(active)}"
+  },
+  "使用 ${fmtDuration(active)}": {
+    "en": "Used ${fmtDuration(active)}",
+    "ja": "使用 ${fmtDuration(active)}"
+  },
+  "最常用：${day.top_app}": {
+    "en": "Top app: ${day.top_app}",
+    "ja": "最常用：${day.top_app}"
+  },
+  "暂无记录": {
+    "en": "No records yet",
+    "ja": "記録はまだありません"
+  },
+  "查看 ${fmtDayLong(day.date)} 的时间线": {
+    "en": "View the timeline for ${fmtDayLong(day.date)}",
+    "ja": "${fmtDayLong(day.date)} のタイムラインを見る"
+  },
+  "点击应用色段查看时段，点击柱底切换当天": {
+    "en": "Click an app band to see its periods; click a bar base to switch days",
+    "ja": "アプリの色帯をクリックで時間帯、棒の下をクリックで日付を切り替え"
+  },
+  "离开电脑": {
+    "en": "Away from computer",
+    "ja": "パソコンを離席"
+  },
+  "暂无上期使用数据可对比": {
+    "en": "No previous-period data to compare",
+    "ja": "比較できる前期間のデータがありません"
+  },
+  "总使用较上期 ${delta >= 0 ? \"+\" : \"\"}${Number(delta).toFixed(1)}%": {
+    "en": "Total usage vs. last period ${delta >= 0 ? \"+\" : \"\"}${Number(delta).toFixed(1)}%",
+    "ja": "合計使用時間は前期間比 ${delta >= 0 ? \"+\" : \"\"}${Number(delta).toFixed(1)}%"
+  },
+  "<span class=\"trend-empty\">暂无月度数据</span>": {
+    "en": "<span class=\"trend-empty\">No monthly data yet</span>",
+    "ja": "<span class=\"trend-empty\">月別データはまだありません</span>"
+  },
+  "${month.label} · 使用 ${fmtDuration(active, \"compact\")} · 专注 ${Math.round(Number(month.focus_ratio) || 0)}%": {
+    "en": "${month.label} · Used ${fmtDuration(active, \"compact\")} · Focus ${Math.round(Number(month.focus_ratio) || 0)}%",
+    "ja": "${month.label}・使用 ${fmtDuration(active, \"compact\")}・集中 ${Math.round(Number(month.focus_ratio) || 0)}%"
+  },
+  ", `专注占比较上月 ${delta >= 0 ?": {
+    "en": ", `Focus ratio vs. last month ${delta >= 0 ?",
+    "ja": ", `集中率は前月比 ${delta >= 0 ?"
+  },
+  "<span class=\"trend-empty\">趋势数据读取失败</span>": {
+    "en": "<span class=\"trend-empty\">Couldn't load trend data</span>",
+    "ja": "<span class=\"trend-empty\">トレンドデータを読み込めませんでした</span>"
+  },
+  "已将「${app}」归为${CATEGORY_LABELS[category] || \"其他\"}": {
+    "en": "Moved \"${app}\" to ${CATEGORY_LABELS[category] || \"其他\"}",
+    "ja": "「${app}」を${CATEGORY_LABELS[category] || \"其他\"}に変更しました"
+  },
+  "分类保存失败": {
+    "en": "Couldn't save the category",
+    "ja": "カテゴリを保存できませんでした"
+  },
+  "已继续记录": {
+    "en": "Recording resumed",
+    "ja": "記録を再開しました"
+  },
+  "操作没有成功，请稍后重试": {
+    "en": "That didn't work. Please try again later.",
+    "ja": "操作に失敗しました。しばらくしてからもう一度お試しください"
+  },
+  "${year} 年": {
+    "en": "${year}",
+    "ja": "${year} 年"
+  },
+  "这一年暂时读取失败，稍后再试": {
+    "en": "Couldn't load this year right now — try again later",
+    "ja": "この 1 年の読み込みに失敗しました。あとでもう一度お試しください"
+  },
+  "一月": {
+    "en": "January",
+    "ja": "1月"
+  },
+  "二月": {
+    "en": "February",
+    "ja": "2月"
+  },
+  "三月": {
+    "en": "March",
+    "ja": "3月"
+  },
+  "四月": {
+    "en": "April",
+    "ja": "4月"
+  },
+  "五月": {
+    "en": "May",
+    "ja": "5月"
+  },
+  "六月": {
+    "en": "June",
+    "ja": "6月"
+  },
+  "七月": {
+    "en": "July",
+    "ja": "7月"
+  },
+  "八月": {
+    "en": "August",
+    "ja": "8月"
+  },
+  "九月": {
+    "en": "September",
+    "ja": "9月"
+  },
+  "十月": {
+    "en": "October",
+    "ja": "10月"
+  },
+  "十一月": {
+    "en": "November",
+    "ja": "11月"
+  },
+  "十二月": {
+    "en": "December",
+    "ja": "12月"
+  },
+  "一": {
+    "en": "M",
+    "ja": "月"
+  },
+  "二": {
+    "en": "T",
+    "ja": "火"
+  },
+  "三": {
+    "en": "W",
+    "ja": "水"
+  },
+  "四": {
+    "en": "T",
+    "ja": "木"
+  },
+  "五": {
+    "en": "F",
+    "ja": "金"
+  },
+  "六": {
+    "en": "S",
+    "ja": "土"
+  },
+  "日": {
+    "en": "S",
+    "ja": "日"
+  },
+  "${calendar.year} 年 ${month} 月": {
+    "en": "${month} ${calendar.year}",
+    "ja": "${calendar.year} 年 ${month} 月"
+  },
+  "${seconds ? `使用 ${esc(fmtDuration(seconds))}` :": {
+    "en": "${seconds ? `Used ${esc(fmtDuration(seconds))}` :",
+    "ja": "${seconds ? `使用 ${esc(fmtDuration(seconds))}` :"
+  },
+  "本月每日用量汇总": {
+    "en": "Daily usage this month",
+    "ja": "今月の日別使用量"
+  },
+  "这个月还没有数据": {
+    "en": "No data for this month yet",
+    "ja": "今月はまだデータがありません"
+  },
+  "最常用：${info.top_app}": {
+    "en": "Top app: ${info.top_app}",
+    "ja": "最常用：${info.top_app}"
+  },
+  "没有使用记录": {
+    "en": "No usage records",
+    "ja": "使用記録がありません"
+  },
+  "无记录": {
+    "en": "No record",
+    "ja": "記録なし"
+  },
+  "切换到白天模式": {
+    "en": "Switch to light mode",
+    "ja": "ライトモードに切り替え"
+  },
+  "切换到夜晚模式": {
+    "en": "Switch to night mode",
+    "ja": "ナイトモードに切り替え"
+  },
+  "外观设置保存失败，请稍后重试": {
+    "en": "Couldn't save appearance settings. Please try again.",
+    "ja": "外観設定を保存できませんでした。もう一度お試しください"
+  },
+  "展开侧边栏": {
+    "en": "Expand sidebar",
+    "ja": "サイドバーを開く"
+  },
+  "处理中…": {
+    "en": "Working…",
+    "ja": "処理中…"
+  },
+  "背景已更换": {
+    "en": "Background updated",
+    "ja": "背景を変更しました"
+  },
+  "图片太大了，请选择 20MB 以内的图片": {
+    "en": "That image is too large — choose one under 20MB",
+    "ja": "画像が大きすぎます。20MB 以内の画像を選んでください"
+  },
+  "图片处理失败，请换一张试试": {
+    "en": "Couldn't process the image — try another one",
+    "ja": "画像を処理できませんでした。別の画像でお試しください"
+  },
+  "已恢复默认背景": {
+    "en": "Default background restored",
+    "ja": "既定の背景に戻しました"
+  },
+  "恢复默认背景失败": {
+    "en": "Couldn't restore the default background",
+    "ja": "既定の背景に戻せませんでした"
+  },
+  "设置已保存": {
+    "en": "Settings saved",
+    "ja": "設定を保存しました"
+  },
+  "保存失败，请检查数值后重试": {
+    "en": "Save failed — check the values and try again",
+    "ja": "保存に失敗しました。数値を確認してもう一度お試しください"
+  },
+  "外观已恢复默认": {
+    "en": "Appearance reset to defaults",
+    "ja": "外観を既定に戻しました"
+  },
+  "恢复默认外观失败": {
+    "en": "Couldn't reset the appearance",
+    "ja": "外観を既定に戻せませんでした"
+  },
+  "已设置开机自启": {
+    "en": "Launch at startup enabled",
+    "ja": "スタートアップに設定しました"
+  },
+  "已关闭开机自启": {
+    "en": "Launch at startup disabled",
+    "ja": "スタートアップを解除しました"
+  },
+  "开机自启设置失败，请稍后重试": {
+    "en": "Couldn't change the startup setting. Please try again.",
+    "ja": "スタートアップ設定を変更できませんでした。もう一度お試しください"
+  },
+  "<span class=\"chip\"><span>${esc(name)}</span><button type=\"button\" data-privacy-list=\"apps\" data-index=\"${index}\" aria-label=\"移除 ${esc(name)}\">×</button></span>": {
+    "en": "<span class=\"chip\"><span>${esc(name)}</span><button type=\"button\" data-privacy-list=\"apps\" data-index=\"${index}\" aria-label=\"Remove ${esc(name)}\">×</button></span>",
+    "ja": "<span class=\"chip\"><span>${esc(name)}</span><button type=\"button\" data-privacy-list=\"apps\" data-index=\"${index}\" aria-label=\"${esc(name)} を削除\">×</button></span>"
+  },
+  "<span class=\"chip-empty\">还没有排除的应用</span>": {
+    "en": "<span class=\"chip-empty\">No excluded apps yet</span>",
+    "ja": "<span class=\"chip-empty\">除外するアプリはまだありません</span>"
+  },
+  "<span class=\"chip\"><span>${esc(word)}</span><button type=\"button\" data-privacy-list=\"keywords\" data-index=\"${index}\" aria-label=\"移除 ${esc(word)}\">×</button></span>": {
+    "en": "<span class=\"chip\"><span>${esc(word)}</span><button type=\"button\" data-privacy-list=\"keywords\" data-index=\"${index}\" aria-label=\"Remove ${esc(word)}\">×</button></span>",
+    "ja": "<span class=\"chip\"><span>${esc(word)}</span><button type=\"button\" data-privacy-list=\"keywords\" data-index=\"${index}\" aria-label=\"${esc(word)} を削除\">×</button></span>"
+  },
+  "<span class=\"chip-empty\">还没有设置敏感关键词</span>": {
+    "en": "<span class=\"chip-empty\">No sensitive keywords yet</span>",
+    "ja": "<span class=\"chip-empty\">機密キーワードはまだ設定されていません</span>"
+  },
+  "隐私设置已生效": {
+    "en": "Privacy settings applied",
+    "ja": "プライバシー設定を反映しました"
+  },
+  "隐私设置保存失败": {
+    "en": "Couldn't save privacy settings",
+    "ja": "プライバシー設定を保存できませんでした"
+  },
+  "隐私说明已确认，开始记录": {
+    "en": "Privacy notice confirmed — recording started",
+    "ja": "プライバシー説明を確認しました。記録を開始します"
+  },
+  "确认失败，请稍后再试": {
+    "en": "Confirmation failed — please try again later",
+    "ja": "確認に失敗しました。あとでもう一度お試しください"
+  },
+  "已暂停记录 ${minutes} 分钟": {
+    "en": "Recording paused for ${minutes} min",
+    "ja": "記録を ${minutes} 分間一時停止しました"
+  },
+  "暂停失败，请稍后重试": {
+    "en": "Couldn't pause. Please try again.",
+    "ja": "一時停止できませんでした。もう一度お試しください"
+  },
+  "确定要删除全部使用记录吗？这会清空时间线、排行和日历数据，但会保留外观与隐私设置。此操作无法撤销。": {
+    "en": "Delete all usage records? This clears timeline, ranking and calendar data but keeps your appearance and privacy settings. It can't be undone.",
+    "ja": "すべての使用記録を削除しますか？タイムライン、ランキング、カレンダーのデータが消去されますが、外観とプライバシー設定は保持されます。元に戻せません。"
+  },
+  "已清除全部记录（${result.removed} 段）": {
+    "en": "All records cleared (${result.removed} blocks)",
+    "ja": "すべての記録を消去しました（${result.removed} 件）"
+  },
+  "清除失败，请稍后重试": {
+    "en": "Couldn't clear records. Please try again.",
+    "ja": "消去できませんでした。もう一度お試しください"
+  },
+  "自动备份正在准备…": {
+    "en": "Preparing automatic backup…",
+    "ja": "自動バックアップを準備しています…"
+  },
+  "尚未生成": {
+    "en": "Not created yet",
+    "ja": "まだ作成されていません"
+  },
+  "使用记录 <b>${storage.segments}</b> 段 · 数据库 <b>${fmtBytes(storage.db_bytes + storage.wal_bytes)}</b><br>自动备份 <b>${storage.backups}</b> 份 / ${fmtBytes(storage.backup_bytes)} · 最近：${esc(last)} · 结构 v${storage.schema_version}": {
+    "en": "Usage records <b>${storage.segments}</b> · Database <b>${fmtBytes(storage.db_bytes + storage.wal_bytes)}</b><br>Auto backups <b>${storage.backups}</b> / ${fmtBytes(storage.backup_bytes)} · Latest: ${esc(last)} · Schema v${storage.schema_version}",
+    "ja": "使用記録 <b>${storage.segments}</b> 件・データベース <b>${fmtBytes(storage.db_bytes + storage.wal_bytes)}</b><br>自動バックアップ <b>${storage.backups}</b> 件 / ${fmtBytes(storage.backup_bytes)}・最新：${esc(last)}・スキーマ v${storage.schema_version}"
+  },
+  "确定删除这段记录吗？此操作无法撤销。": {
+    "en": "Delete this record? It can't be undone.",
+    "ja": "この記録を削除しますか？元に戻せません。"
+  },
+  "合并后两段之间的间隔也会被算进当前应用，继续吗？": {
+    "en": "Merging also counts the gap between the two as this app. Continue?",
+    "ja": "結合すると、2 つの間の間隔もこのアプリの時間として計算されます。続けますか？"
+  },
+  "已拆分": {
+    "en": "Split",
+    "ja": "分割しました"
+  },
+  "已合并": {
+    "en": "Merged",
+    "ja": "結合しました"
+  },
+  "已改成离开": {
+    "en": "Marked as away",
+    "ja": "離席に変更しました"
+  },
+  "已删除": {
+    "en": "Deleted",
+    "ja": "削除しました"
+  },
+  "编辑失败，请先刷新后重试": {
+    "en": "Edit failed — refresh and try again",
+    "ja": "編集に失敗しました。更新してからもう一度お試しください"
+  },
+  "请输入 #RRGGBB 格式的颜色": {
+    "en": "Enter a color in #RRGGBB format",
+    "ja": "#RRGGBB 形式の色を入力してください"
+  },
+  "${fmtDayLong(date)} · 正在读取…": {
+    "en": "${fmtDayLong(date)} · Loading…",
+    "ja": "${fmtDayLong(date)}・読み込み中…"
+  },
+  "<div class=\"app-day-loading\">正在整理这一天的使用时段…</div>": {
+    "en": "<div class=\"app-day-loading\">Gathering usage periods for this day…</div>",
+    "ja": "<div class=\"app-day-loading\">この日の使用時間帯をまとめています…</div>"
+  },
+  "${fmtDayLong(date)} · 共 ${fmtDuration(data.total_seconds)} · ${data.periods.length} 个时段": {
+    "en": "${fmtDayLong(date)} · Total ${fmtDuration(data.total_seconds)} · ${data.periods.length} periods",
+    "ja": "${fmtDayLong(date)}・合計 ${fmtDuration(data.total_seconds)}・${data.periods.length} 件"
+  },
+  "<p class=\"app-day-hint\">相邻片段已合并展示，时长为实际使用累计。</p>": {
+    "en": "<p class=\"app-day-hint\">Adjacent segments are merged; durations are actual usage totals.</p>",
+    "ja": "<p class=\"app-day-hint\">隣接する区間はまとめて表示され、時間は実際の使用時間の合計です。</p>"
+  },
+  "<div class=\"app-day-empty\">这一天没有找到该应用的使用记录</div>": {
+    "en": "<div class=\"app-day-empty\">No usage found for this app on this day</div>",
+    "ja": "<div class=\"app-day-empty\">この日はこのアプリの使用記録が見つかりません</div>"
+  },
+  "<div class=\"app-day-empty\">读取失败，请稍后再试</div>": {
+    "en": "<div class=\"app-day-empty\">Couldn't load — please try again later</div>",
+    "ja": "<div class=\"app-day-empty\">読み込めませんでした。あとでもう一度お試しください</div>"
+  },
+  "已更新「${app}」的颜色": {
+    "en": "Color updated for \"${app}\"",
+    "ja": "「${app}」の色を更新しました"
+  },
+  "已恢复「${app}」的默认颜色": {
+    "en": "Default color restored for \"${app}\"",
+    "ja": "「${app}」の色を既定に戻しました"
+  },
+  "应用颜色保存失败": {
+    "en": "Couldn't save the app color",
+    "ja": "アプリの色を保存できませんでした"
+  },
+  "请填写开始和结束时间": {
+    "en": "Enter a start and end time",
+    "ja": "開始と終了の時刻を入力してください"
+  },
+  "手动记录": {
+    "en": "Manual entry",
+    "ja": "手動記録"
+  },
+  "离线时间已补录": {
+    "en": "Offline time added",
+    "ja": "オフライン時間を追加しました"
+  },
+  "补录失败，请检查时间是否与已有记录重叠": {
+    "en": "Couldn't add the entry — check whether the time overlaps existing records",
+    "ja": "追加できませんでした。既存の記録と重なっていないか確認してください"
+  },
+  "正在下载完整 JSON 备份": {
+    "en": "Downloading full JSON backup",
+    "ja": "完全な JSON バックアップをダウンロード中"
+  },
+  "正在下载 SQLite 数据库": {
+    "en": "Downloading SQLite database",
+    "ja": "SQLite データベースをダウンロード中"
+  },
+  "恢复备份会覆盖当前全部使用记录和设置。确定继续吗？当前数据会先自动备份。": {
+    "en": "Restoring a backup replaces all current usage records and settings. Continue? Your current data is backed up first.",
+    "ja": "バックアップを復元すると、現在の使用記録と設定がすべて上書きされます。続けますか？現在のデータは先に自動バックアップされます。"
+  },
+  "已恢复 ${result.imported} 段记录": {
+    "en": "Restored ${result.imported} records",
+    "ja": "${result.imported} 件の記録を復元しました"
+  },
+  "恢复失败：不是有效的时隅备份文件": {
+    "en": "Restore failed: not a valid Nookhour backup",
+    "ja": "復元に失敗しました：有効な Nookhour バックアップではありません"
+  },
+  "确定要退出时隅吗？退出后会停止记录，但已经保存的数据不会丢失。": {
+    "en": "Quit Nookhour? Recording stops, but saved data won't be lost.",
+    "ja": "Nookhour を終了しますか？記録は停止しますが、保存済みのデータは失われません。"
+  },
+  "时隅已退出，可以关闭这个页面了": {
+    "en": "Nookhour has quit — you can close this page",
+    "ja": "Nookhour は終了しました。このページを閉じてかまいません"
+  },
+  "请选择拆分时间": {
+    "en": "Choose a split time",
+    "ja": "分割する時刻を選んでください"
+  },
+  "已打开数据文件夹": {
+    "en": "Data folder opened",
+    "ja": "データフォルダを開きました"
+  },
+  "无法打开文件夹": {
+    "en": "Couldn't open the folder",
+    "ja": "フォルダを開けませんでした"
+  },
+  "正在导出 CSV": {
+    "en": "Exporting CSV",
+    "ja": "CSV を書き出し中"
+  },
+  "界面语言": {
+    "en": "Interface language",
+    "ja": "表示言語"
+  },
+  "切换后界面会重新加载，记录数据不受影响。": {
+    "en": "The interface will reload after switching. Your records are unaffected.",
+    "ja": "切り替えると画面が再読み込みされます。記録データへの影響はありません。"
+  },
+  "多语言支持": {
+    "en": "Multilingual support",
+    "ja": "多言語対応"
+  },
+  "新增简体中文、英语和日语界面": {
+    "en": "Added Simplified Chinese, English, and Japanese interfaces",
+    "ja": "簡体字中国語・英語・日本語の画面を追加"
+  },
+  "安装时可以选择应用界面语言，设置中可随时切换": {
+    "en": "Choose the app language during installation and change it anytime in Settings",
+    "ja": "インストール時にアプリの言語を選べ、設定でいつでも変更できます"
+  },
+  "系统托盘菜单和通知跟随界面语言": {
+    "en": "Tray menu and notifications follow the UI language",
+    "ja": "トレイメニューと通知も表示言語に連動"
+  },
+  "还没有排除的应用": {
+    "en": "No excluded apps yet",
+    "ja": "除外アプリはまだありません"
+  },
+  "还没有设置敏感关键词": {
+    "en": "No sensitive keywords yet",
+    "ja": "機密キーワードはまだ設定されていません"
+  },
+  "今天 · 11月5日": {
+    "en": "Today · Nov 5",
+    "ja": "今日 · 11月5日"
+  },
+  "节奏": {
+    "en": "Rhythm",
+    "ja": "リズム"
+  },
+  "应用折线": {
+    "en": "App trends",
+    "ja": "アプリ推移"
+  },
+  "每周视图": {
+    "en": "Weekly view",
+    "ja": "週間ビュー"
+  },
+  "每周应用使用趋势": {
+    "en": "Weekly app usage trend",
+    "ja": "週間アプリ使用推移"
+  },
+  "点击图例隐藏或显示应用": {
+    "en": "Click a legend item to hide or show an app",
+    "ja": "凡例をクリックしてアプリを表示/非表示"
+  },
+  "暂无应用数据": {
+    "en": "No app data yet",
+    "ja": "アプリデータがありません"
+  },
+  "默认显示前 8 个应用，点击图例显示更多": {
+    "en": "Top 8 apps shown by default. Click a legend item to show more.",
+    "ja": "既定では上位8件を表示。凡例をクリックすると追加できます。"
+  },
+  "一周节奏新增应用折线，可切换查看每个应用每天的使用时长": {
+    "en": "Added an app line chart to Weekly rhythm for daily usage by app",
+    "ja": "週間リズムにアプリ推移を追加し、アプリごとの1日ごとの使用時間を確認できます"
+  },
+  "切换日期": {
+    "en": "Change date",
+    "ja": "日付を切り替え"
+  },
+  "回到今天": {
+    "en": "Back to today",
+    "ja": "今日に戻る"
+  },
+  "选择日期": {
+    "en": "Choose date",
+    "ja": "日付を選択"
+  },
+  "上个月": {
+    "en": "Previous month",
+    "ja": "前の月"
+  },
+  "下个月": {
+    "en": "Next month",
+    "ja": "次の月"
+  },
+  "复盘": {
+    "en": "Review",
+    "ja": "レビュー"
+  },
+  "阶段复盘": {
+    "en": "Period review",
+    "ja": "期間レビュー"
+  },
+  "把这一段时间的使用，整理成一份可以带走的总结。": {
+    "en": "Turn this period into a takeaway summary.",
+    "ja": "この期間の使用を、持ち帰れるまとめに。"
+  },
+  "复盘周期": {
+    "en": "Review period",
+    "ja": "レビュー期間"
+  },
+  "本月": {
+    "en": "This month",
+    "ja": "今月"
+  },
+  "上一期": {
+    "en": "Previous period",
+    "ja": "前の期間"
+  },
+  "下一期": {
+    "en": "Next period",
+    "ja": "次の期間"
+  },
+  "回到本期": {
+    "en": "Back to this period",
+    "ja": "今期に戻る"
+  },
+  "正在整理本期数据…": {
+    "en": "Preparing this period's data…",
+    "ja": "今期のデータを整理しています…"
+  },
+  "自动洞察": {
+    "en": "Automated insights",
+    "ja": "自動インサイト"
+  },
+  "基于本地规则": {
+    "en": "Based on local rules",
+    "ja": "ローカルルールに基づく"
+  },
+  "应用排行": {
+    "en": "App ranking",
+    "ja": "アプリランキング"
+  },
+  "本期使用最多": {
+    "en": "Most used this period",
+    "ja": "今期の使用上位"
+  },
+  "我的复盘": {
+    "en": "My review",
+    "ja": "マイレビュー"
+  },
+  "自动保存到本机": {
+    "en": "Saved locally automatically",
+    "ja": "ローカルに自動保存"
+  },
+  "本期亮点": {
+    "en": "Highlights",
+    "ja": "今期のハイライト"
+  },
+  "遇到的问题": {
+    "en": "Challenges",
+    "ja": "課題"
+  },
+  "下一步": {
+    "en": "Next",
+    "ja": "次へ"
+  },
+  "自由备注": {
+    "en": "Notes",
+    "ja": "メモ"
+  },
+  "做得好的地方…": {
+    "en": "What went well…",
+    "ja": "うまくいったこと…"
+  },
+  "卡住的地方…": {
+    "en": "What got in the way…",
+    "ja": "詰まったこと…"
+  },
+  "下一阶段想调整什么…": {
+    "en": "What to adjust next period…",
+    "ja": "次に調整したいこと…"
+  },
+  "其他想记下的内容…": {
+    "en": "Anything else…",
+    "ja": "その他のメモ…"
+  },
+  "保存复盘": {
+    "en": "Save review",
+    "ja": "レビューを保存"
+  },
+  "导出给 AI": {
+    "en": "Export for AI",
+    "ja": "AI 用に書き出す"
+  },
+  "导出的文件只包含聚合统计和你的备注，不包含窗口标题、网址或时间线条目。": {
+    "en": "The export contains aggregate statistics and your notes only — no window titles, URLs, or timeline entries.",
+    "ja": "書き出すファイルには集計データとメモだけが含まれます。ウィンドウタイトル、URL、タイムラインは含まれません。"
+  },
+  "保存在本机": {
+    "en": "Stored locally",
+    "ja": "ローカルに保存"
+  },
+  "新增阶段复盘：离线洞察、可编辑备注和 AI 导出文件": {
+    "en": "Added a period review with offline insights, editable notes, and an AI export file",
+    "ja": "期間レビューを追加：オフラインインサイト、編集可能なメモ、AI 用エクスポート"
+  },
+  "支持导出复盘时选择保存路径": {
+    "en": "Choose where to save the review export",
+    "ja": "レビューの書き出し先を選択できます"
+  },
+  "文字大小": {
+    "en": "Text size",
+    "ja": "文字サイズ"
+  },
+  "调整整个界面的文字大小；保存设置后生效。": {
+    "en": "Scale text across the interface. Applies after saving settings.",
+    "ja": "画面全体の文字サイズを調整します。設定の保存後に反映されます。"
+  },
+  "小": {
+    "en": "Small",
+    "ja": "小"
+  },
+  "标准": {
+    "en": "Standard",
+    "ja": "標準"
+  },
+  "大": {
+    "en": "Large",
+    "ja": "大"
+  },
+  "特大": {
+    "en": "Extra large",
+    "ja": "特大"
+  },
+  "新增界面文字大小调节（90%–120%）": {
+    "en": "Added interface text scaling (90%–120%)",
+    "ja": "画面の文字サイズ調整（90%〜120%）を追加"
+  },
+  "拖动滑杆可实时预览，保存设置后正式生效。": {
+    "en": "Drag the slider to preview. It applies after saving settings.",
+    "ja": "スライダーをドラッグするとプレビューできます。設定の保存後に反映されます。"
+  },
+  "文字大小预设": {
+    "en": "Text size presets",
+    "ja": "文字サイズのプリセット"
+  },
+  "总体字号": {
+    "en": "Overall text size",
+    "ja": "全体の文字サイズ"
+  },
+  "拖动滑杆可实时预览整个界面的文字大小，保存设置后正式生效。": {
+    "en": "Drag to preview the overall text size. It applies after saving settings.",
+    "ja": "スライダーで画面全体の文字サイズをプレビューできます。設定の保存後に反映されます。"
+  },
+  "分层字号": {
+    "en": "Text layers",
+    "ja": "階層ごとの文字サイズ"
+  },
+  "可单独放大某类文字": {
+    "en": "Adjust text layers independently",
+    "ja": "種類ごとに文字サイズを調整"
+  },
+  "小字": {
+    "en": "Small text",
+    "ja": "小さい文字"
+  },
+  "正文": {
+    "en": "Body text",
+    "ja": "本文"
+  },
+  "标题": {
+    "en": "Headings",
+    "ja": "見出し"
+  },
+  "总体字号预设": {
+    "en": "Overall text size presets",
+    "ja": "全体の文字サイズのプリセット"
+  },
+  "小字大小": {
+    "en": "Small text size",
+    "ja": "小さい文字のサイズ"
+  },
+  "正文大小": {
+    "en": "Body text size",
+    "ja": "本文の文字サイズ"
+  },
+  "标题大小": {
+    "en": "Heading size",
+    "ja": "見出しの文字サイズ"
+  },
+  "新增总体字号和分层字号调节": {
+    "en": "Added overall and layered text size controls",
+    "ja": "全体・階層別の文字サイズ調整を追加"
+  },
+  "分类可在「应用用时」中直接修改。专注占比 = 工作 + 学习。": {
+    "en": "Categories can be changed directly in \"App usage\". Focus ratio = Work + Study.",
+    "ja": "カテゴリは「アプリ使用時間」で直接変更できます。集中率 = 仕事 + 学習。"
+  },
+  "启动动画新增随机名言": {
+    "en": "Added a rotating quote to the boot animation",
+    "ja": "起動アニメーションにランダムな名言を追加"
+  },
+  "免责声明": {
+    "en": "Disclaimer",
+    "ja": "免責事項"
+  },
+  "查看首次启动时的记录范围、隐私说明和本机数据提示。": {
+    "en": "Review what is recorded, the privacy notes, and local data information shown on first launch.",
+    "ja": "初回起動時に表示される記録範囲、プライバシー、ローカルデータの説明を確認します。"
+  },
+  "查看": {
+    "en": "View",
+    "ja": "表示"
+  },
+  "常规": {
+    "en": "General",
+    "ja": "一般"
+  },
+  "隐私": {
+    "en": "Privacy",
+    "ja": "プライバシー"
+  },
+  "数据": {
+    "en": "Data",
+    "ja": "データ"
+  },
+  "设置分类": {
+    "en": "Settings categories",
+    "ja": "設定カテゴリ"
+  },
+  "设置窗口按常规、隐私、外观、数据分类": {
+    "en": "Settings are organized into General, Privacy, Appearance, and Data",
+    "ja": "設定を一般・プライバシー・外観・データに分類"
+  },
+  "删除应用记录": {
+    "en": "Delete app records",
+    "ja": "アプリ記録を削除"
+  },
+  "应用用时支持删除当前范围的应用记录": {
+    "en": "Delete an app's records for the current range from App usage",
+    "ja": "アプリ使用時間から現在の範囲の記録を削除できます"
+  },
+  "请确认": {
+    "en": "Please confirm",
+    "ja": "確認してください"
+  },
+  "确定": {
+    "en": "Confirm",
+    "ja": "確定"
+  },
+  "清除全部记录": {
+    "en": "Clear all records",
+    "ja": "すべての記録を消去"
+  },
+  "删除这段记录": {
+    "en": "Delete this block",
+    "ja": "この記録を削除"
+  },
+  "删除": {
+    "en": "Delete",
+    "ja": "削除"
+  },
+  "合并记录": {
+    "en": "Merge records",
+    "ja": "記録を結合"
+  },
+  "合并": {
+    "en": "Merge",
+    "ja": "結合"
+  },
+  "恢复备份": {
+    "en": "Restore backup",
+    "ja": "バックアップを復元"
+  },
+  "恢复": {
+    "en": "Restore",
+    "ja": "復元"
+  },
+  "删除确认改为应用内确认弹窗": {
+    "en": "Destructive confirmations now use an in-app dialog",
+    "ja": "削除確認をアプリ内ダイアログに変更"
+  },
+  "应用用时显示软件真实图标": {
+    "en": "Show real app icons in App usage",
+    "ja": "アプリ使用時間に実際のアプリアイコンを表示"
+  },
+  "应用图标": {
+    "en": "App icons",
+    "ja": "アプリアイコン"
+  },
+  "简化图标": {
+    "en": "Simplified icons",
+    "ja": "シンプルアイコン"
+  },
+  "系统原图标": {
+    "en": "Original system icons",
+    "ja": "本来のシステムアイコン"
+  },
+  "简化图标更贴合界面；系统图标使用软件原始图标。": {
+    "en": "Simplified icons match the interface; system icons use each app's original icon.",
+    "ja": "シンプルアイコンは画面になじみます。システムアイコンは各アプリ本来のアイコンを使用します。"
+  },
+  "应用用时支持简化图标": {
+    "en": "Simplified app icons in App usage",
+    "ja": "アプリ使用時間でシンプルアイコンに対応"
+  },
+  "图标样式": {
+    "en": "Icon style",
+    "ja": "アイコンスタイル"
+  },
+  "默认": {
+    "en": "Default",
+    "ja": "既定"
+  },
+  "简化": {
+    "en": "Simple",
+    "ja": "シンプル"
+  },
+  "原生": {
+    "en": "Original",
+    "ja": "本来"
+  },
+  "图标样式保存失败": {
+    "en": "Could not save the icon style",
+    "ja": "アイコンスタイルを保存できませんでした"
+  },
+  "颜色弹窗可单独调整每个应用的图标样式": {
+    "en": "Change each app's icon style from the color popover",
+    "ja": "カラーポップオーバーからアプリごとのアイコンスタイルを変更できます"
+  },
+  "自定义": {
+    "en": "Custom",
+    "ja": "カスタム"
+  },
+  "自定义图标已更新": {
+    "en": "Custom icon updated",
+    "ja": "カスタムアイコンを更新しました"
+  },
+  "自定义图标保存失败": {
+    "en": "Could not save the custom icon",
+    "ja": "カスタムアイコンを保存できませんでした"
+  },
+  "图片太大了，请选择 5MB 以内的图片": {
+    "en": "That image is too large — choose one under 5MB",
+    "ja": "画像が大きすぎます。5MB 以内の画像を選んでください"
+  },
+  "颜色弹窗支持自定义应用图标": {
+    "en": "Custom app icons from the color popover",
+    "ja": "カラーポップオーバーからカスタムアプリアイコンを設定"
+  },
+  "每日使用 K 线": {
+    "en": "Daily usage candles",
+    "ja": "日別使用 K 線"
+  },
+  "K 线统计范围": {
+    "en": "Candle range",
+    "ja": "K線の期間"
+  },
+  "30 天": {
+    "en": "30 days",
+    "ja": "30 日"
+  },
+  "60 天": {
+    "en": "60 days",
+    "ja": "60 日"
+  },
+  "90 天": {
+    "en": "90 days",
+    "ja": "90 日"
+  },
+  "下午不低于上午": {
+    "en": "Afternoon ≥ morning",
+    "ja": "午後が午前以上"
+  },
+  "下午少于上午": {
+    "en": "Afternoon < morning",
+    "ja": "午後が午前より少ない"
+  },
+  "概念版 · 按 6 小时时段拆分": {
+    "en": "Concept view · split into 6-hour blocks",
+    "ja": "コンセプト版・6時間ブロック単位"
+  },
+  "每日使用 K 线图": {
+    "en": "Daily usage candle chart",
+    "ja": "日別使用 K 線グラフ"
+  },
+  "开盘 = 上午用量，收盘 = 下午用量；最高 = 全天总量，最低 = 最闲 6 小时段。悬停查看全天总量。": {
+    "en": "Open = morning usage, close = afternoon usage; high = full-day total, low = quietest 6-hour block. Hover for details.",
+    "ja": "始値＝午前の使用量、終値＝午後の使用量。高値＝1日の合計、安値＝最も少ない6時間ブロック。ホバーで詳細を表示。"
+  },
+  "7 天": {
+    "en": "7 days",
+    "ja": "7 日"
+  },
+  "14 天": {
+    "en": "14 days",
+    "ja": "14 日"
+  },
+  "K 线指标": {
+    "en": "Candle metric",
+    "ja": "K線の指標"
+  },
+  "6 小时强度": {
+    "en": "6-hour intensity",
+    "ja": "6時間の強度"
+  },
+  "每日总量": {
+    "en": "Daily total",
+    "ja": "1日の合計"
+  },
+  "开盘 = 凌晨段，收盘 = 晚间段；高低 = 四个 6 小时段的最高/最低。悬停查看全天总量。": {
+    "en": "Open = early block, close = late block; high/low = busiest / quietest 6-hour block. Hover for the full-day total.",
+    "ja": "始値＝早朝ブロック、終値＝夜のブロック。高値・安値＝4つの6時間ブロックの最大／最小。ホバーで1日の合計を表示。"
+  },
+  "最后一段不低于第一段": {
+    "en": "Last block ≥ first block",
+    "ja": "最後のブロックが最初以上"
+  },
+  "最后一段少于第一段": {
+    "en": "Last block < first block",
+    "ja": "最後のブロックが最初未満"
+  },
+  "K 线支持 6 小时强度与每日总量两种指标": {
+    "en": "K-line supports 6-hour intensity and daily-total metrics",
+    "ja": "K線で6時間強度と1日の合計を切り替え可能"
+  },
+  "单日分时": {
+    "en": "Intraday",
+    "ja": "当日分足"
+  },
+  "多日趋势": {
+    "en": "Multi-day",
+    "ja": "複数日"
+  },
+  "K 线范围": {
+    "en": "Candle range",
+    "ja": "K線の範囲"
+  },
+  "使用分时 K 线": {
+    "en": "Intraday usage candles",
+    "ja": "当日分足 K線"
+  },
+  "每 15 分钟一根蜡烛；开/收 = 首/末 5 分钟，高低 = 5 分钟段最高/最低。悬停查看时段。": {
+    "en": "One candle every 15 minutes; open/close = first/last 5 minutes, high/low = 5-minute extremes. Hover for details.",
+    "ja": "15分ごとに1本。始値・終値＝最初／最後の5分、高値・安値＝5分間の最大／最小。ホバーで詳細。"
+  },
+  "尾段不低于首段": {
+    "en": "Last 5m ≥ first 5m",
+    "ja": "最後の5分が最初以上"
+  },
+  "尾段少于首段": {
+    "en": "Last 5m < first 5m",
+    "ja": "最後の5分が最初未満"
+  },
+  "概念版 · 当日 15 分钟分时": {
+    "en": "Concept view · 15-minute intraday",
+    "ja": "コンセプト版・当日15分足"
+  },
+  "使用分时走势": {
+    "en": "Intraday usage trend",
+    "ja": "当日の使用推移"
+  },
+  "走势": {
+    "en": "Trend",
+    "ja": "推移"
+  },
+  "K 线": {
+    "en": "Candles",
+    "ja": "K線"
+  },
+  "分时图形": {
+    "en": "Intraday chart",
+    "ja": "当日チャート"
+  },
+  "累计使用": {
+    "en": "Cumulative usage",
+    "ja": "累計使用"
+  },
+  "15 分钟用量": {
+    "en": "15-min usage",
+    "ja": "15分の使用量"
+  },
+  "概念版 · 当日分时走势": {
+    "en": "Concept view · intraday trend",
+    "ja": "コンセプト版・当日の推移"
+  },
+  "新增单日分时走势图": {
+    "en": "Added an intraday usage trend chart",
+    "ja": "当日の使用推移グラフを追加"
+  },
+  "绿色曲线 = 当天累计使用；橙色曲线 = 每 15 分钟使用量。悬停查看时段。": {
+    "en": "Green = cumulative usage; orange = usage per 15 minutes. Hover for details.",
+    "ja": "緑＝当日の累計使用、オレンジ＝15分ごとの使用量。ホバーで詳細。"
+  },
+  "绿色曲线 = 当天累计使用；橙色曲线 = 每 15 分钟使用量（从 0 基线起）。悬停查看时段。": {
+    "en": "Green = cumulative usage; orange = usage per 15 minutes from a zero baseline. Hover for details.",
+    "ja": "緑＝当日の累計使用、オレンジ＝15分ごとの使用量（0から）。ホバーで詳細。"
+  },
+  "支持给应用设置自定义显示名称": {
+    "en": "Custom display names for apps",
+    "ja": "アプリの表示名を変更可能"
+  },
+  "启动动画风格": {
+    "en": "Boot animation style",
+    "ja": "起動アニメーション"
+  },
+  "鹰角风": {
+    "en": "Hypergryph",
+    "ja": "ハイパーグリフ風"
+  },
+  "经典": {
+    "en": "Classic",
+    "ja": "クラシック"
+  },
+  "经典款与鹰角风任选；下次启动生效。": {
+    "en": "Choose between the classic and Hypergryph styles; applies next launch.",
+    "ja": "クラシックとハイパーグリフ風から選択。次回起動時に反映されます。"
+  },
+  "新增鹰角风启动动画，可在设置中选择": {
+    "en": "Added a Hypergryph-style boot animation, selectable in settings",
+    "ja": "設定で選択できるハイパーグリフ風の起動アニメーションを追加"
+  },
+  "鹰角风启动动画配套专属启动音效": {
+    "en": "Dedicated boot sound for the Hypergryph-style animation",
+    "ja": "ハイパーグリフ風アニメーション専用の起動音"
+  },
+  "预览动画": {
+    "en": "Preview",
+    "ja": "プレビュー"
+  },
+  "设置中可预览启动动画": {
+    "en": "Boot animation preview in settings",
+    "ja": "設定で起動アニメーションをプレビュー"
+  },
+  "经典款、鹰角风或自定义；下次启动生效。": {
+    "en": "Classic, Hypergryph, or a custom clip; applies next launch.",
+    "ja": "クラシック、ハイパーグリフ風、またはカスタム。次回起動時に反映されます。"
+  },
+  "自定义启动动画": {
+    "en": "Custom boot animation",
+    "ja": "カスタム起動アニメーション"
+  },
+  "支持 GIF / WebP / PNG / JPG / MP4 / WebM，建议 25MB 以内。": {
+    "en": "Supports GIF / WebP / PNG / JPG / MP4 / WebM, up to 25 MB.",
+    "ja": "GIF / WebP / PNG / JPG / MP4 / WebM に対応（25MB 以内推奨）。"
+  },
+  "选择文件": {
+    "en": "Choose file",
+    "ja": "ファイルを選択"
+  },
+  "移除": {
+    "en": "Remove",
+    "ja": "削除"
+  },
+  "当前文件：": {
+    "en": "Current file: ",
+    "ja": "現在のファイル："
+  },
+  "尚未选择文件": {
+    "en": "No file selected yet",
+    "ja": "ファイルが選択されていません"
+  },
+  "自定义启动动画已更新": {
+    "en": "Custom boot animation updated",
+    "ja": "カスタム起動アニメーションを更新しました"
+  },
+  "自定义动画已移除": {
+    "en": "Custom boot animation removed",
+    "ja": "カスタム起動アニメーションを削除しました"
+  },
+  "请先选择自定义动画文件": {
+    "en": "Choose a custom animation file first",
+    "ja": "先にカスタムアニメーションを選択してください"
+  },
+  "不支持这种文件格式": {
+    "en": "Unsupported file format",
+    "ja": "対応していないファイル形式です"
+  },
+  "文件太大，请选择 25MB 以内的文件": {
+    "en": "File is too large; choose one under 25 MB",
+    "ja": "ファイルが大きすぎます。25MB 以内を選択してください"
+  },
+  "自定义动画上传失败": {
+    "en": "Failed to upload custom animation",
+    "ja": "カスタムアニメーションのアップロードに失敗しました"
+  },
+  "移除自定义动画失败": {
+    "en": "Failed to remove custom animation",
+    "ja": "カスタムアニメーションの削除に失敗しました"
+  },
+  "新增自定义启动动画，可使用本机 GIF/视频作为片头": {
+    "en": "Added custom boot animations using a local GIF or video",
+    "ja": "ローカルの GIF/動画を使ったカスタム起動アニメーションを追加"
+  },
+  "自定义启动音效": {
+    "en": "Custom boot sound",
+    "ja": "カスタム起動音"
+  },
+  "支持 MP3 / WAV / M4A / OGG，会自动转为 WAV；建议 12 秒以内。留空则使用当前风格音效。": {
+    "en": "Supports MP3 / WAV / M4A / OGG and converts to WAV; 12 seconds max recommended. Leave empty to use the current style sound.",
+    "ja": "MP3 / WAV / M4A / OGG に対応し、WAV に変換します（12秒以内推奨）。空欄の場合は現在のスタイル音を使用します。"
+  },
+  "选择音效": {
+    "en": "Choose sound",
+    "ja": "音声を選択"
+  },
+  "当前音效：": {
+    "en": "Current sound: ",
+    "ja": "現在の音声："
+  },
+  "尚未选择音效": {
+    "en": "No custom sound selected",
+    "ja": "カスタム音声が選択されていません"
+  },
+  "自定义启动音效已更新": {
+    "en": "Custom boot sound updated",
+    "ja": "カスタム起動音を更新しました"
+  },
+  "自定义启动音效已移除": {
+    "en": "Custom boot sound removed",
+    "ja": "カスタム起動音を削除しました"
+  },
+  "音频文件太大，请选择 25MB 以内的文件": {
+    "en": "Audio file is too large; choose one under 25 MB",
+    "ja": "音声ファイルが大きすぎます。25MB 以内を選択してください"
+  },
+  "音效太长了，请选择 12 秒以内的音频": {
+    "en": "Sound is too long; choose audio under 12 seconds",
+    "ja": "音声が長すぎます。12秒以内の音声を選択してください"
+  },
+  "无法读取这个音频文件": {
+    "en": "Could not read this audio file",
+    "ja": "この音声ファイルを読み込めません"
+  },
+  "移除自定义音效失败": {
+    "en": "Failed to remove custom sound",
+    "ja": "カスタム音声の削除に失敗しました"
+  },
+  "新增自定义启动音效，可选择本机音频": {
+    "en": "Added custom boot sounds using a local audio file",
+    "ja": "ローカル音声を使ったカスタム起動音を追加"
+  },
+  "占使用": {
+    "en": "Share of usage",
+    "ja": "使用時間比"
+  },
+  "占全天": {
+    "en": "Share of day",
+    "ja": "1日の割合"
+  },
+  "数据状态": {
+    "en": "Data health",
+    "ja": "データ状態"
+  },
+  "检查中": {
+    "en": "Checking",
+    "ja": "確認中"
+  },
+  "需要检查": {
+    "en": "Needs attention",
+    "ja": "要確認"
+  },
+  "注意": {
+    "en": "Attention",
+    "ja": "注意"
+  },
+  "正常": {
+    "en": "Healthy",
+    "ja": "正常"
+  },
+  "上次保存": {
+    "en": "Last saved",
+    "ja": "最終保存"
+  },
+  "数据库": {
+    "en": "Database",
+    "ja": "データベース"
+  },
+  "使用记录": {
+    "en": "Usage records",
+    "ja": "使用記録"
+  },
+  "自动备份": {
+    "en": "Auto backups",
+    "ja": "自動バックアップ"
+  },
+  "最近备份": {
+    "en": "Latest backup",
+    "ja": "最新バックアップ"
+  },
+  "立即备份": {
+    "en": "Back up now",
+    "ja": "今すぐバックアップ"
+  },
+  "打开备份文件夹": {
+    "en": "Open backup folder",
+    "ja": "バックアップフォルダーを開く"
+  },
+  "有未保存的修改": {
+    "en": "Unsaved changes",
+    "ja": "未保存の変更"
+  },
+  "已打开备份文件夹": {
+    "en": "Backup folder opened",
+    "ja": "バックアップフォルダーを開きました"
+  },
+  "无法打开备份文件夹": {
+    "en": "Could not open the backup folder",
+    "ja": "バックアップフォルダーを開けませんでした"
+  },
+  "备份失败，请稍后重试": {
+    "en": "Backup failed — please try again",
+    "ja": "バックアップに失敗しました。もう一度お試しください"
+  },
+  "正在备份…": {
+    "en": "Backing up…",
+    "ja": "バックアップ中…"
+  },
+  "正在准备…": {
+    "en": "Preparing…",
+    "ja": "準備中…"
+  },
+  "正在恢复…": {
+    "en": "Restoring…",
+    "ja": "復元中…"
+  },
+  "正在清除…": {
+    "en": "Clearing…",
+    "ja": "消去中…"
+  },
+  "保存中…": {
+    "en": "Saving…",
+    "ja": "保存中…"
+  },
+  "当天使用最多": {
+    "en": "Most used today",
+    "ja": "本日最も使用"
+  },
+  "关闭窗口时": {
+    "en": "When closing the window",
+    "ja": "ウィンドウを閉じるとき"
+  },
+  "最小化到托盘": {
+    "en": "Minimize to tray",
+    "ja": "トレイに最小化"
+  },
+  "直接退出": {
+    "en": "Quit directly",
+    "ja": "直接終了"
+  },
+  "每次询问": {
+    "en": "Ask every time",
+    "ja": "毎回確認"
+  },
+  "关闭窗口不等于退出；可选择继续在托盘记录，或直接退出。": {
+    "en": "Closing the window is not quitting. Keep recording in the tray, or quit directly.",
+    "ja": "ウィンドウを閉じても終了ではありません。トレイで記録を続けるか、直接終了できます。"
+  },
+  "全部": {
+    "en": "All",
+    "ja": "すべて"
+  },
+  "搜索应用或进程名…": {
+    "en": "Search app or process name…",
+    "ja": "アプリ名またはプロセス名を検索…"
+  },
+  "搜索应用或进程名": {
+    "en": "Search app or process name",
+    "ja": "アプリ名またはプロセス名を検索"
+  },
+  "没有匹配的应用": {
+    "en": "No matching apps",
+    "ja": "一致するアプリはありません"
+  },
+  "试试原始进程名，或清除搜索和分类筛选": {
+    "en": "Try the original process name, or clear the search and category filter.",
+    "ja": "元のプロセス名を試すか、検索とカテゴリを解除してください。"
+  },
+  "快捷键：←/→ 切换日期 · T 今天 · Ctrl+P 暂停/继续 · / 搜索应用": {
+    "en": "Shortcuts: ←/→ change day · T today · Ctrl+P pause/resume · / search apps",
+    "ja": "ショートカット：←/→ 日付 · T 今日 · Ctrl+P 一時停止/再開 · / アプリ検索"
+  },
+  "快捷键": {
+    "en": "Shortcuts",
+    "ja": "ショートカット"
+  },
+  "点击按键后按下新的组合": {
+    "en": "Click a key, then press a new combination",
+    "ja": "キーをクリックして新しい組み合わせを押してください"
+  },
+  "这些快捷键在输入框和弹窗打开时不会触发。修改后需要保存设置。": {
+    "en": "Shortcuts are ignored while typing or when a dialog is open. Save settings after changing them.",
+    "ja": "入力中やダイアログ表示中はショートカットは無効です。変更後は設定を保存してください。"
+  },
+  "恢复全部默认": {
+    "en": "Restore all defaults",
+    "ja": "すべて既定に戻す"
+  },
+  "Esc 固定用于关闭弹窗或清空搜索，不参与自定义，避免把关闭能力改坏。": {
+    "en": "Esc is fixed for closing dialogs and clearing search, so it cannot be accidentally removed.",
+    "ja": "Esc はダイアログを閉じる／検索をクリアする固定キーです。"
+  },
+  "暂停 / 继续记录": {
+    "en": "Pause / resume recording",
+    "ja": "記録の一時停止／再開"
+  },
+  "聚焦应用搜索": {
+    "en": "Focus app search",
+    "ja": "アプリ検索にフォーカス"
+  },
+  "查看快捷键提示": {
+    "en": "Show shortcut help",
+    "ja": "ショートカットのヒント"
+  },
+  "切换到前一天": {
+    "en": "Go to the previous day",
+    "ja": "前日へ移動"
+  },
+  "切换到后一天": {
+    "en": "Go to the next day",
+    "ja": "翌日へ移動"
+  },
+  "跳回今天的时间线": {
+    "en": "Jump back to today’s timeline",
+    "ja": "今日のタイムラインに戻る"
+  },
+  "暂停或恢复记录": {
+    "en": "Pause or resume recording",
+    "ja": "記録を一時停止／再開"
+  },
+  "聚焦应用用时搜索框": {
+    "en": "Focus the app usage search box",
+    "ja": "アプリ使用時間の検索欄にフォーカス"
+  },
+  "打开设置中的快捷键页": {
+    "en": "Open the shortcuts page in settings",
+    "ja": "設定のショートカットページを開く"
+  },
+  "关闭弹窗 / 清空搜索": {
+    "en": "Close dialogs / clear search",
+    "ja": "ダイアログを閉じる／検索をクリア"
+  },
+  "固定键，避免误改后无法关闭弹窗": {
+    "en": "Fixed key, so dialogs can always be closed",
+    "ja": "ダイアログを閉じられるよう固定"
+  },
+  "按下新快捷键…": {
+    "en": "Press a new shortcut…",
+    "ja": "新しいショートカットを押してください…"
+  },
+  "这个组合被系统或浏览器占用，请换一个": {
+    "en": "That combination is reserved by the system or browser. Choose another.",
+    "ja": "この組み合わせはシステムまたはブラウザで使用されています。別のキーを選んでください。"
+  },
+  "命令面板": {
+    "en": "Command palette",
+    "ja": "コマンドパレット"
+  },
+  "搜索应用、页面或操作…": {
+    "en": "Search apps, pages or actions…",
+    "ja": "アプリ・ページ・操作を検索…"
+  },
+  "搜索应用、页面或操作": {
+    "en": "Search apps, pages or actions",
+    "ja": "アプリ・ページ・操作を検索"
+  },
+  "搜索应用、页面和操作": {
+    "en": "Search apps, pages and actions",
+    "ja": "アプリ・ページ・操作を検索"
+  },
+  "没有匹配的应用、页面或操作": {
+    "en": "No matching apps, pages or actions",
+    "ja": "一致するアプリ・ページ・操作はありません"
+  },
+  "↑↓ 选择": {
+    "en": "↑↓ select",
+    "ja": "↑↓ 選択"
+  },
+  "Enter 执行": {
+    "en": "Enter run",
+    "ja": "Enter 実行"
+  },
+  "Esc 关闭": {
+    "en": "Esc close",
+    "ja": "Esc 閉じる"
+  },
+  "撤销": {
+    "en": "Undo",
+    "ja": "元に戻す"
+  },
+  "已撤销上一次编辑": {
+    "en": "Undid the last edit",
+    "ja": "直前の編集を元に戻しました"
+  },
+  "没有可撤销的编辑": {
+    "en": "Nothing to undo",
+    "ja": "元に戻せる編集はありません"
+  },
+  "撤销步数": {
+    "en": "Undo steps",
+    "ja": "元に戻すステップ数"
+  },
+  "保留最近几次时间线编辑；可选 3–32 步，超出后最早的操作不能再撤销。": {
+    "en": "How many recent timeline edits to keep. Choose 3–32; older edits can no longer be undone.",
+    "ja": "最近のタイムライン編集を何件保持するか。3〜32 步まで選択でき、古い操作は元に戻せなくなります。"
+  },
+  "步": {
+    "en": "steps",
+    "ja": "步"
+  },
+  "撤销上一步": {
+    "en": "Undo last action",
+    "ja": "直前の操作を元に戻す"
+  },
+  "回退最近一次时间线编辑": {
+    "en": "Revert the most recent timeline edit",
+    "ja": "直近のタイムライン編集を元に戻す"
+  },
+  "动态效果": {
+    "en": "Motion",
+    "ja": "モーション"
+  },
+  "可分别关闭，减少干扰": {
+    "en": "Turn each effect off independently",
+    "ja": "各効果を個別にオフにできます"
+  },
+  "遵循系统“减少动态效果”": {
+    "en": "Follow system reduced motion",
+    "ja": "システムの「視差効果を減らす」に従う"
+  },
+  "系统开启减少动态效果时，自动降低所有动画。": {
+    "en": "When the system reduces motion, all animations are reduced automatically.",
+    "ja": "システムで動きを減らす設定が有効なとき、すべてのアニメーションを自動的に控えめにします。"
+  },
+  "遵循系统减少动态效果": {
+    "en": "Follow system reduced motion",
+    "ja": "システムの動きを減らす設定に従う"
+  },
+  "界面入场动画": {
+    "en": "Interface entrance animation",
+    "ja": "画面の登場アニメーション"
+  },
+  "侧栏逐项出现和卡片从下方弹入。": {
+    "en": "Sidebar items and cards animate in when the page loads.",
+    "ja": "サイドバーとカードが表示時にアニメーションします。"
+  },
+  "启动动画动效": {
+    "en": "Boot animation motion",
+    "ja": "起動アニメーションの動き"
+  },
+  "关闭后保留启动画面，但内部动画改为静态。": {
+    "en": "Keep the boot screen, but make its animations static.",
+    "ja": "起動画面は表示したまま、内部の動きを静止します。"
+  },
+  "图表绘制动画": {
+    "en": "Chart drawing animation",
+    "ja": "グラフ描画アニメーション"
+  },
+  "K 线、折线、环形图等直接显示最终状态。": {
+    "en": "Candles, lines and rings appear in their final state.",
+    "ja": "ローソク足・折れ線・リングを最終状態で表示します。"
+  },
+  "时隅": {
+    "en": "Nookhour",
+    "ja": "Nookhour"
+  },
+  "时间是一切财富中最宝贵的财富。": {
+    "en": "Time is the most valuable of all wealth.",
+    "ja": "時間はすべての富の中で最も貴重な富である。"
+  },
+  "— 德奥弗拉斯多": {
+    "en": "— Theophrastus",
+    "ja": "— テオプラストス"
+  },
+  "时隅 NOOKHOUR": {
+    "en": "Nookhour",
+    "ja": "Nookhour"
+  },
+  "时间正在被记录": {
+    "en": "Time is being recorded",
+    "ja": "時間を記録しています"
+  },
+  "正在同步时间线": {
+    "en": "Syncing timeline",
+    "ja": "タイムラインを同期中"
+  },
+  "时间线同步完成": {
+    "en": "Timeline synced",
+    "ja": "タイムライン同期完了"
+  },
+  "经典款、几何或自定义；下次启动生效。": {
+    "en": "Classic, geometry, or a custom clip; applies next launch.",
+    "ja": "クラシック、ジオメトリック、またはカスタム。次回起動時に反映されます。"
+  },
+  "几何": {
+    "en": "Geometry",
+    "ja": "ジオメトリック"
+  },
+  "重命名应用": {
+    "en": "Rename app",
+    "ja": "アプリ名を変更"
+  },
+  "只改变仪表盘里的显示名称，原始识别记录、分类、图标和统计都不会变。": {
+    "en": "Only the display name changes; the original record, category, icon and stats stay the same.",
+    "ja": "表示名だけを変更します。元の記録・カテゴリ・アイコン・統計は変わりません。"
+  },
+  "显示名称": {
+    "en": "Display name",
+    "ja": "表示名"
+  },
+  "保存名称": {
+    "en": "Save name",
+    "ja": "名前を保存"
+  },
+  "百分比口径": {
+    "en": "Percentage basis",
+    "ja": "割合の基準"
+  },
+  "占使用：该应用 ÷ 当天有记录的使用时长": {
+    "en": "Share of usage: app ÷ recorded usage today",
+    "ja": "使用時間比：アプリ ÷ 当日の記録された使用時間"
+  },
+  "占全天：该应用 ÷ 24 小时": {
+    "en": "Share of day: app ÷ 24 hours",
+    "ja": "1日の割合：アプリ ÷ 24 時間"
+  },
+  "清空搜索": {
+    "en": "Clear search",
+    "ja": "検索をクリア"
+  },
+  "按分类筛选": {
+    "en": "Filter by category",
+    "ja": "カテゴリで絞り込む"
+  },
+  "留空则恢复原始名称": {
+    "en": "Leave empty to restore the original name",
+    "ja": "空欄にすると元の名前に戻ります"
+  },
+  "分类": {
+    "en": "Category",
+    "ja": "カテゴリ"
+  },
+  "发送测试通知": {
+    "en": "Send test notification",
+    "ja": "テスト通知を送信"
+  },
+  "可选，默认关闭": {
+    "en": "Optional, off by default",
+    "ja": "任意・初期設定はオフ"
+  },
+  "按应用或分类设置上限": {
+    "en": "Set limits by app or category",
+    "ja": "アプリまたはカテゴリ別に上限を設定"
+  },
+  "提醒": {
+    "en": "Notifications",
+    "ja": "通知"
+  },
+  "检查系统是否允许时隅发送托盘通知。": {
+    "en": "Check whether Windows allows Nookhour to show tray notifications.",
+    "ja": "Windows が Nookhour の通知を許可しているか確認します。"
+  },
+  "每周一次，发送本周总时长、最常用应用和环比变化。": {
+    "en": "Once a week: total time, top app and week-over-week change.",
+    "ja": "週に一度、合計時間・最多アプリ・前週比を送信します。"
+  },
+  "每周小结": {
+    "en": "Weekly summary",
+    "ja": "週間まとめ"
+  },
+  "每周小结日期": {
+    "en": "Weekly summary day",
+    "ja": "週間まとめの曜日"
+  },
+  "每周小结时间": {
+    "en": "Weekly summary time",
+    "ja": "週間まとめの時刻"
+  },
+  "每天一次，发送今日使用时长、最常用应用和专注占比。": {
+    "en": "Once a day: today’s total time, top app and focus share.",
+    "ja": "1日1回、今日の使用時間・最多アプリ・集中率を送信します。"
+  },
+  "每日上限分钟": {
+    "en": "Daily limit in minutes",
+    "ja": "1日の上限（分）"
+  },
+  "每日小结": {
+    "en": "Daily summary",
+    "ja": "毎日のまとめ"
+  },
+  "每日小结时间": {
+    "en": "Daily summary time",
+    "ja": "毎日のまとめの時刻"
+  },
+  "每日目标": {
+    "en": "Daily goals",
+    "ja": "毎日の目標"
+  },
+  "测试通知": {
+    "en": "Test notification",
+    "ja": "テスト通知"
+  },
+  "添加目标": {
+    "en": "Add goal",
+    "ja": "目標を追加"
+  },
+  "目标与提醒": {
+    "en": "Goals & notifications",
+    "ja": "目標と通知"
+  },
+  "目标对象": {
+    "en": "Goal target",
+    "ja": "目標の対象"
+  },
+  "目标提醒": {
+    "en": "Goal alerts",
+    "ja": "目標アラート"
+  },
+  "目标类型": {
+    "en": "Goal type",
+    "ja": "目標の種類"
+  },
+  "目标达到 80% 或 100% 时通过托盘提醒一次。": {
+    "en": "Show one tray alert at 80% and 100% of a goal.",
+    "ja": "目標の 80% と 100% に達したとき、トレイで一度通知します。"
+  },
+  "目标进度会显示在应用用时区域；达到 80% 和 100% 时各提醒一次。目标保存在本机并随设置一起备份。": {
+    "en": "Goal progress appears in the app usage area; one alert each at 80% and 100%. Goals stay on this device and are included in backups.",
+    "ja": "目標の進捗はアプリ使用時間に表示されます。80% と 100% でそれぞれ一度通知します。目標はこの端末に保存され、バックアップにも含まれます。"
+  },
+  "当前运行方式不支持托盘通知": {
+    "en": "Tray notifications are not available in this mode",
+    "ja": "この起動方法ではトレイ通知を利用できません"
+  },
+  "还没有目标。可以从下方添加一个应用或分类的每日上限。": {
+    "en": "No goals yet. Add a daily limit for an app or category below.",
+    "ja": "目標はまだありません。下からアプリまたはカテゴリの1日の上限を追加できます。"
+  },
+  "请选择一个应用或分类": {
+    "en": "Choose an app or category",
+    "ja": "アプリまたはカテゴリを選択してください"
+  },
+  "请输入 1–1440 之间的分钟数": {
+    "en": "Enter a number of minutes between 1 and 1440",
+    "ja": "1〜1440 分の間で入力してください"
+  },
+  "这个目标已经存在": {
+    "en": "This goal already exists",
+    "ja": "この目標はすでに存在します"
+  },
+  "测试通知已发送": {
+    "en": "Test notification sent",
+    "ja": "テスト通知を送信しました"
+  },
+  "通知没有发出，请检查系统通知设置": {
+    "en": "Notification was not sent. Check your system notification settings.",
+    "ja": "通知を送信できませんでした。システムの通知設定を確認してください。"
+  },
+  "测试通知发送失败": {
+    "en": "Could not send test notification",
+    "ja": "テスト通知を送信できませんでした"
+  },
+  "启用这个目标": {
+    "en": "Enable this goal",
+    "ja": "この目標を有効にする"
+  },
+  "每日上限": {
+    "en": "Daily limit",
+    "ja": "1日の上限"
+  },
+  "目标达成": {
+    "en": "Goal completion",
+    "ja": "目標達成"
+  },
+  "全部达标": {
+    "en": "All days within limit",
+    "ja": "すべて達成"
+  },
+  "天达标": {
+    "en": "days within limit",
+    "ja": "日達成"
+  },
+  "超出": {
+    "en": "Over",
+    "ja": "超過"
+  },
+  "夜间面板灰度": {
+    "en": "Night panel tone",
+    "ja": "夜間パネルの明度"
+  },
+  "调整夜晚模式下面板的深浅；往左更浅，往右更深，不影响强调色。": {
+    "en": "Adjust how dark night panels look. Left is lighter, right is darker; accent colors are unchanged.",
+    "ja": "夜間パネルの濃さを調整します。左で明るく、右で暗くなります。アクセントカラーは変わりません。"
+  },
+  "浅": {
+    "en": "Light",
+    "ja": "明るい"
+  },
+  "深": {
+    "en": "Dark",
+    "ja": "暗い"
+  },
+  "透明": {
+    "en": "Transparent",
+    "ja": "透明"
+  },
+  "全灰": {
+    "en": "Fully gray",
+    "ja": "グレー"
+  },
+  "0 为完全透明，100 为完全灰色；调整后只影响夜间面板底色。": {
+    "en": "0 is fully transparent and 100 is fully grey. This only changes night panel backgrounds.",
+    "ja": "0 で完全透明、100 で完全なグレーになります。夜間パネルの背景色だけに適用されます。"
+  },
+  "窗口控制": {
+    "en": "Window controls",
+    "ja": "ウィンドウ操作"
+  },
+  "最小化": {
+    "en": "Minimize",
+    "ja": "最小化"
+  },
+  "最大化": {
+    "en": "Maximize",
+    "ja": "最大化"
+  },
+  "24 小时": {
+    "en": "24 hours",
+    "ja": "24時間"
+  },
+  "保存诊断记录": {
+    "en": "Save diagnostic log",
+    "ja": "診断ログを保存"
+  },
+  "加载中…": {
+    "en": "Loading…",
+    "ja": "読み込み中…"
+  },
+  "复制报告": {
+    "en": "Copy report",
+    "ja": "レポートをコピー"
+  },
+  "实时 + 最近 24 小时": {
+    "en": "Live + last 24 hours",
+    "ja": "リアルタイム + 過去24時間"
+  },
+  "导出诊断包": {
+    "en": "Export diagnostics",
+    "ja": "診断パッケージを書き出す"
+  },
+  "记录完整窗口标题": {
+    "en": "Record full window titles",
+    "ja": "ウィンドウタイトルを完全記録"
+  },
+  "诊断": {
+    "en": "Diagnostics",
+    "ja": "診断"
+  },
+  "诊断文件只保存在本机 data/diagnostics，不会上传。": {
+    "en": "Diagnostics stay local in data/diagnostics and are never uploaded.",
+    "ja": "診断ファイルはローカルの data/diagnostics にのみ保存され、アップロードされません。"
+  },
+  "诊断时间范围": {
+    "en": "Diagnostic time range",
+    "ja": "診断期間"
+  },
+  "追踪诊断": {
+    "en": "Tracking diagnostics",
+    "ja": "追跡診断"
+  },
+  "默认开启，仅保留最近 7 天；关闭后不再写入诊断文件。": {
+    "en": "Enabled by default, kept for 7 days; turn off to stop writing diagnostics.",
+    "ja": "既定で有効、直近7日のみ保持。オフにすると診断ファイルへ書き込みません。"
+  },
+  "默认隐藏窗口标题，仅本机诊断文件使用；开启后会记录完整标题。": {
+    "en": "Window titles are hidden by default and used only for local diagnostics; enable to record full titles.",
+    "ja": "ウィンドウタイトルは既定で非表示です。有効にすると完全なタイトルを記録します。"
+  },
+  "低内存模式": {
+    "en": "Low-memory mode",
+    "ja": "低メモリモード"
+  },
+  "关闭硬件加速和大部分动效，预计减少约 40% 私有内存；重启应用后生效。": {
+    "en": "Disable hardware acceleration and most effects. Expect about 40% less private memory; restart to apply.",
+    "ja": "ハードウェアアクセラレーションと大部分の演出を無効にします。プライベートメモリを約40%削減。再起動後に有効です。"
+  },
+  "关闭硬件加速、全部动画和启动音效，预计减少约 40% 私有内存；重启应用后生效。": {
+    "en": "Disable hardware acceleration, all animations and the startup sound. Expect about 40% less private memory; restart to apply.",
+    "ja": "ハードウェアアクセラレーション、全アニメーション、起動音を無効にします。プライベートメモリを約40%削減。再起動後に有効です。"
+  },
+  "重启会关闭当前窗口并重新启动；未保存的设置不会保留。": {
+    "en": "Restart closes and relaunches the window. Unsaved settings will be lost.",
+    "ja": "再起動すると現在のウィンドウを閉じて起動し直します。未保存の設定は失われます。"
+  },
+  "重启应用": {
+    "en": "Restart app",
+    "ja": "アプリを再起動"
+  },
+  "例如 Adobe XD": {
+    "en": "e.g. Adobe XD",
+    "ja": "例：Adobe XD"
+  },
+  "保存并应用": {
+    "en": "Save and apply",
+    "ja": "保存して適用"
+  },
+  "匹配值": {
+    "en": "Match value",
+    "ja": "一致値"
+  },
+  "应用名称": {
+    "en": "App name",
+    "ja": "アプリ名"
+  },
+  "把这个进程绑定到一个应用名称。以后同一个进程会优先使用这条规则，不再依赖进程名猜测。": {
+    "en": "Bind this process to an app name. The same process will use this rule instead of guessing from its executable name.",
+    "ja": "このプロセスをアプリ名に紐づけます。以後は実行ファイル名からの推測よりこのルールを優先します。"
+  },
+  "按可执行文件": {
+    "en": "By executable",
+    "ja": "実行ファイルで"
+  },
+  "按父进程": {
+    "en": "By parent process",
+    "ja": "親プロセスで"
+  },
+  "按窗口类": {
+    "en": "By window class",
+    "ja": "ウィンドウクラスで"
+  },
+  "纠正应用识别": {
+    "en": "Fix app identity",
+    "ja": "アプリ認識を修正"
+  },
+  "绑定方式": {
+    "en": "Binding method",
+    "ja": "紐づけ方法"
+  },
+  "应用纠正记录": {
+    "en": "App identity corrections",
+    "ja": "アプリ認識の修正履歴"
+  },
+  "按进程记住的名称": {
+    "en": "Names remembered by process",
+    "ja": "プロセスごとに記憶した名前"
+  },
+  "导出纠正记录": {
+    "en": "Export corrections",
+    "ja": "修正履歴をエクスポート"
+  },
+  "合并备份": {
+    "en": "Merge backup",
+    "ja": "バックアップを統合"
+  },
+  "检查并修复": {
+    "en": "Check and repair",
+    "ja": "確認と修復"
+  },
+  "跳到主要内容": {
+    "en": "Skip to main content",
+    "ja": "メインコンテンツへ移動"
+  },
+  "上一步": {
+    "en": "Previous",
+    "ja": "前へ"
+  },
+  "关闭新手导航": {
+    "en": "Close tour",
+    "ja": "ツアーを閉じる"
+  },
+  "开始导航": {
+    "en": "Start tour",
+    "ja": "ツアーを開始"
+  },
+  "新手导航": {
+    "en": "Feature tour",
+    "ja": "機能ツアー"
+  },
+  "跳过": {
+    "en": "Skip",
+    "ja": "スキップ"
+  },
+  "完成": {
+    "en": "Finish",
+    "ja": "完了"
+  },
+  "重新查看主要功能：总览、时间线、洞察、日历、复盘、隐私、数据和诊断。": {
+    "en": "Revisit the main features: overview, timeline, insights, calendar, review, privacy, data, and diagnostics.",
+    "ja": "主な機能を再確認：概要、タイムライン、分析、カレンダー、振り返り、プライバシー、データ、診断。"
+  },
+  "诊断使用说明": {
+    "en": "Diagnostics guide",
+    "ja": "診断ガイド"
+  },
+  "诊断记录前台窗口、识别来源、证据、采样和错误，用来定位记录问题。它不会上传，只保存在本机。": {
+    "en": "Diagnostics records foreground windows, identity source, evidence, samples, and errors to locate tracking issues. It stays on this device and is never uploaded.",
+    "ja": "診断は前面ウィンドウ、認識ソース、証拠、サンプル、エラーを記録し、記録の問題を特定します。アップロードされず、この PC にのみ保存されます。"
+  },
+  "什么时候需要诊断？": {
+    "en": "When do I need diagnostics?",
+    "ja": "診断が必要なとき"
+  },
+  "应用被识别错、时长漏记或多记、离开判定不准、提醒没有触发、窗口或托盘异常、崩溃或明显卡顿时，可以先看诊断，再导出诊断包。日常使用不需要一直打开。": {
+    "en": "Use diagnostics when an app is identified incorrectly, time is missing or over-counted, idle detection is inaccurate, reminders do not fire, the window or tray misbehaves, or the app crashes or feels slow. You do not need it for everyday use.",
+    "ja": "アプリの認識違い、時間の漏れ・過多、離席判定のずれ、リマインダーが来ない、ウィンドウやトレイの不具合、クラッシュや明らかな重さがあるときに確認し、診断パッケージを出力します。通常使用では開く必要はありません。"
+  },
+  "怎么进行诊断？": {
+    "en": "How do I run diagnostics?",
+    "ja": "診断の手順"
+  },
+  "先复现问题；打开设置 → 诊断，查看“当前状态”是否显示预期应用；选择 5 分钟、1 小时或 24 小时范围查看采样历史；点击“导出诊断包”，并说明你期望看到什么、实际看到什么、大概发生时间。": {
+    "en": "Reproduce the issue; open Settings → Diagnostics and check whether Current state shows the expected app; inspect samples over 5 minutes, 1 hour, or 24 hours; click Export diagnostics and describe what you expected, what happened, and when.",
+    "ja": "問題を再現し、設定 → 診断で「現在の状態」が期待するアプリか確認します。5分・1時間・24時間の範囲でサンプル履歴を見て、「診断パッケージを出力」を押し、期待した内容・実際の内容・発生時刻を伝えてください。"
+  },
+  "结果怎么看？": {
+    "en": "How do I read the results?",
+    "ja": "結果の見方"
+  },
+  "重点看识别来源、置信度和证据：用户纠正优先于内置指纹库，内置指纹库优先于发布者、签名和进程名兜底。置信度低或来源是 fallback 时，容易把相似进程识别错；“应用纠正记录”可以查看和删除已保存的纠正。": {
+    "en": "Focus on identity source, confidence, and evidence: user corrections beat the built-in catalog, which beats publisher, signature, and process-name fallbacks. Low confidence or fallback source makes similar processes easy to confuse; App corrections lets you review and delete saved corrections.",
+    "ja": "認識ソース、信頼度、証拠を確認します。ユーザー修正は内蔵カタログより優先され、カタログは発行者・署名・プロセス名のフォールバックより優先されます。信頼度が低い、または fallback の場合は類似プロセスを誤認しやすくなります。「アプリ修正履歴」で保存済みの修正を確認・削除できます。"
+  },
+  "隐私和文件说明": {
+    "en": "Privacy and files",
+    "ja": "プライバシーとファイル"
+  },
+  "诊断文件位于 data/diagnostics，默认隐藏窗口标题，仅保留最近 7 天。开启“记录完整窗口标题”后才会保存完整标题；分享诊断包前请确认其中没有敏感内容。诊断包和应用纠正记录都不会自动上传。": {
+    "en": "Diagnostics live in data/diagnostics, hide window titles by default, and keep the last 7 days. Full titles are saved only after enabling Record full window titles. Check for sensitive content before sharing a bundle. Bundles and app corrections are never uploaded automatically.",
+    "ja": "診断ファイルは data/diagnostics にあり、既定ではウィンドウタイトルを隠し、直近7日間のみ保持します。「完全なウィンドウタイトルを記録」を有効にした場合のみ完全なタイトルを保存します。共有前に機密情報がないか確認してください。診断パッケージとアプリ修正履歴は自動送信されません。"
+  },
+  "目标与提醒怎么用": {
+    "en": "How goals and reminders work",
+    "ja": "目標とリマインダーの使い方"
+  },
+  "目标是每天给某个应用或分类设一个使用上限，到达 80% 和 100% 时提醒一次。它不是强制锁屏，只是帮你及时收手。": {
+    "en": "A goal sets a daily limit for an app or category and reminds you at 80% and 100%. It does not lock the screen; it helps you stop in time.",
+    "ja": "目標はアプリまたはカテゴリの1日の上限を設定し、80%と100%で通知します。画面をロックするものではなく、切り上げの目安です。"
+  },
+  "怎么设置每日目标？": {
+    "en": "How do I set a daily goal?",
+    "ja": "日次目標の設定方法"
+  },
+  "在下方选择“应用”或“分类”，选目标对象，填写每日上限分钟数，然后点“添加目标”。目标进度会显示在应用用时区域；可随时编辑分钟数或删除。": {
+    "en": "Choose App or Category below, pick a target, enter the daily limit in minutes, and click Add goal. Progress appears in the app usage area; edit or delete it anytime.",
+    "ja": "下で「アプリ」または「カテゴリ」を選び、対象と1日の上限分数を入力して「目標を追加」を押します。進捗はアプリ使用時間欄に表示され、いつでも編集・削除できます。"
+  },
+  "每日 / 每周小结怎么用？": {
+    "en": "How do daily and weekly summaries work?",
+    "ja": "毎日・毎週のまとめの使い方"
+  },
+  "打开“每日小结”并选时间，会发送今天的使用时长、最常用应用和专注占比；打开“每周小结”并选星期和时间，会发送本周总量、最常用应用和环比变化。应用没在提醒时间运行，下次启动会补发。": {
+    "en": "Enable Daily summary and pick a time to get today’s usage, top app, and focus ratio. Enable Weekly summary and pick a weekday/time to get weekly total, top app, and change. If the app was closed at that time, it catches up on next launch.",
+    "ja": "「毎日のまとめ」を有効にして時刻を選ぶと、今日の使用時間・よく使うアプリ・集中率を送ります。「毎週のまとめ」を有効にして曜日と時刻を選ぶと、週間合計・よく使うアプリ・前週比を送ります。時刻にアプリが閉じていた場合は次回起動時に補完します。"
+  },
+  "为什么没有收到提醒？": {
+    "en": "Why am I not getting reminders?",
+    "ja": "通知が来ない理由"
+  },
+  "先点“发送测试通知”，检查 Windows 通知权限和勿扰模式。目标提醒需要保持“目标提醒”开关开启；时隅退出后不会发送，重新打开后才会继续检查。": {
+    "en": "Click Send test notification first and check Windows notification permissions and Do Not Disturb. Keep Goal reminders enabled; Nookhour cannot notify while it is closed, and resumes checking after launch.",
+    "ja": "まず「テスト通知を送信」を押し、Windows の通知権限と集中モードを確認してください。「目標リマインダー」を有効にしておく必要があります。Nookhour の終了中は通知されず、再起動後に確認を再開します。"
+  },
+  "提醒和排除记录的关系": {
+    "en": "Reminders and excluded apps",
+    "ja": "リマインダーと除外設定"
+  },
+  "被排除的应用不会产生使用记录，也不会累计目标进度。敏感标题被打码或忽略后，目标仍按应用/分类的总时长计算，不依赖窗口标题。": {
+    "en": "Excluded apps create no usage records and do not count toward goals. Masked or ignored sensitive titles do not affect goals, which use app/category duration rather than window titles.",
+    "ja": "除外したアプリは使用記録を作らず、目標の進捗にも加算されません。機密タイトルをマスクまたは無視しても、目標はウィンドウタイトルではなくアプリ/カテゴリの合計時間で計算されます。"
+  },
+  "数据说明": {
+    "en": "About your data",
+    "ja": "データについて"
+  },
+  "时隅的数据全部保存在本机。下面先说明有哪些数据、保存在哪里，以及自动备份的规则；具体操作步骤在下一节。": {
+    "en": "All Nookhour data stays on this device. This section explains what is stored, where, and how automatic backups work; step-by-step operations are in the next section.",
+    "ja": "Nookhour のデータはすべてこの PC に保存されます。ここではデータの種類・保存場所・自動バックアップの規則を説明し、具体的な操作は次の節にまとめます。"
+  },
+  "数据保存在哪里？": {
+    "en": "Where is the data stored?",
+    "ja": "データの保存場所"
+  },
+  "主数据库是 data/timetrace.db（SQLite），设置保存在 data/settings.json，自动备份在 data/backups，诊断文件在 data/diagnostics，自定义背景是 data/background.jpg。整个 data 文件夹都不要随意删除。": {
+    "en": "The main database is data/timetrace.db (SQLite); settings are in data/settings.json; automatic backups are in data/backups; diagnostics are in data/diagnostics; the custom background is data/background.jpg. Do not delete the data folder casually.",
+    "ja": "メイン DB は data/timetrace.db（SQLite）、設定は data/settings.json、自動バックアップは data/backups、診断は data/diagnostics、カスタム背景は data/background.jpg です。data フォルダ全体を削除しないでください。"
+  },
+  "数据库里记录了什么？": {
+    "en": "What is stored in the database?",
+    "ja": "データベースの内容"
+  },
+  "使用记录按时间段保存应用名、进程名、窗口标题、来源和备注，并区分使用中与离开；还包括每日汇总、设置、应用纠正记录和复盘备注。窗口标题可能包含敏感内容，分享数据前请先检查。": {
+    "en": "Usage intervals store app name, process name, window title, source, and note, and distinguish active from away. It also includes daily rollups, settings, app corrections, and review notes. Window titles may be sensitive; check before sharing.",
+    "ja": "使用記録は区間ごとにアプリ名、プロセス名、ウィンドウタイトル、ソース、メモを保存し、使用中と離席を区別します。日次集計、設定、アプリ修正、振り返りメモも含みます。タイトルには機密情報が含まれる場合があるため、共有前に確認してください。"
+  },
+  "自动备份和保留策略": {
+    "en": "Automatic backups and retention",
+    "ja": "自動バックアップと保持期間"
+  },
+  "应用每天第一次写入时会自动生成一份 timetrace-日期.db，只保留最近 7 份；默认保留 3650 天的使用明细。自动备份只防数据库损坏，不替代手动导出的异地备份。": {
+    "en": "On the first write each day, Nookhour creates timetrace-date.db and keeps the latest 7. Usage details are kept for 3650 days by default. Automatic backups guard against database damage but do not replace off-device manual exports.",
+    "ja": "毎日最初の書き込み時に timetrace-日付.db を自動作成し、直近7件のみ保持します。使用明細は既定で3650日保持します。自動バックアップは DB 破損対策であり、手動の外部バックアップの代わりではありません。"
+  },
+  "完整备份包含什么？": {
+    "en": "What does a full backup contain?",
+    "ja": "完全バックアップの内容"
+  },
+  "“完整备份 JSON”包含使用记录、设置、每日汇总、应用纠正记录和自定义背景，不包含诊断文件、缓存和程序文件。JSON 可以在另一台电脑恢复；SQLite 和 CSV 的用途不同。": {
+    "en": "Full backup JSON includes usage records, settings, daily rollups, app corrections, and the custom background. It excludes diagnostics, cache, and program files. JSON can be restored on another PC; SQLite and CSV serve different purposes.",
+    "ja": "完全バックアップ JSON には使用記録、設定、日次集計、アプリ修正、カスタム背景が含まれます。診断、キャッシュ、プログラムファイルは含みません。JSON は別の PC でも復元できます。SQLite と CSV は用途が異なります。"
+  },
+  "备份与导入导出教程": {
+    "en": "Backup, import, and export tutorial",
+    "ja": "バックアップ・入出力の手順"
+  },
+  "建议先做一次“完整备份 JSON”，再尝试恢复或合并。恢复会覆盖，合并只追加；两者不是同一个操作。": {
+    "en": "Create a Full backup JSON before restoring or merging. Restore overwrites; merge only appends. They are different operations.",
+    "ja": "復元や統合の前に「完全バックアップ JSON」を作成してください。復元は上書き、統合は追加のみで、別の操作です。"
+  },
+  "1. 完整备份 JSON：日常最推荐": {
+    "en": "1. Full backup JSON: best for daily use",
+    "ja": "1. 完全バックアップ JSON：日常に最適"
+  },
+  "点击“完整备份 JSON”，浏览器会下载 nookhour-backup-日期.json。把文件放到数据文件夹以外的地方，例如另一个硬盘或云盘；它既能留档，也能在重装后用“从备份恢复”导入。": {
+    "en": "Click Full backup JSON to download nookhour-backup-date.json. Keep it outside the data folder, such as another drive or cloud storage; it works as an archive and can be imported with Restore after reinstalling.",
+    "ja": "「完全バックアップ JSON」を押すと nookhour-backup-日付.json をダウンロードします。データフォルダ外（別ドライブやクラウド）に保存してください。保管用にも、再インストール後の復元にも使えます。"
+  },
+  "2. 从备份恢复：覆盖当前数据": {
+    "en": "2. Restore: overwrite current data",
+    "ja": "2. 復元：現在のデータを上書き"
+  },
+  "点击“从备份恢复”，选择之前导出的 JSON，确认后会覆盖当前使用记录、设置、汇总、纠正记录和背景。操作前会自动备份当前数据库；恢复完成后页面会重新加载。只支持 JSON，不支持直接选 SQLite。": {
+    "en": "Click Restore, choose a previously exported JSON, and confirm to overwrite current records, settings, summaries, corrections, and background. The current database is backed up first, and the page reloads afterward. JSON only; SQLite cannot be selected here.",
+    "ja": "「バックアップから復元」を押し、以前の JSON を選んで確認すると、使用記録・設定・集計・修正・背景を上書きします。実行前に現在の DB を自動バックアップし、完了後にページを再読み込みします。JSON のみ対応で、SQLite は選べません。"
+  },
+  "3. 合并备份：只追加，不覆盖": {
+    "en": "3. Merge backup: append only",
+    "ja": "3. バックアップ統合：追加のみ"
+  },
+  "点击“合并备份”，选择另一个 JSON。它只把当前数据库里不存在的使用记录追加进来，不覆盖现有设置、背景和纠正记录，适合合并旧备份或多台电脑的记录；重复记录会跳过。": {
+    "en": "Click Merge backup and choose another JSON. It appends only usage records not already present, without overwriting settings, background, or corrections. Useful for old backups or multiple PCs; duplicates are skipped.",
+    "ja": "「バックアップを統合」を押し、別の JSON を選びます。現在の DB にない使用記録だけを追加し、設定・背景・修正は上書きしません。古いバックアップや複数 PC の統合に便利で、重複はスキップします。"
+  },
+  "4. 下载 SQLite、导出 CSV：查看或高级备份": {
+    "en": "4. SQLite download and CSV export",
+    "ja": "4. SQLite ダウンロードと CSV 出力"
+  },
+  "“下载 SQLite”得到完整数据库文件，适合高级备份或分析，但不能在设置里直接导入；“导出 CSV”只导出使用记录，适合表格分析，不能用来恢复。两者都不包含程序本身。": {
+    "en": "Download SQLite gives the full database for advanced backup or analysis, but it cannot be imported in Settings. Export CSV contains usage records only, for spreadsheets, and cannot restore data. Neither includes the program itself.",
+    "ja": "「SQLite をダウンロード」は完全な DB ファイルで、上級バックアップや分析向けですが設定から直接インポートできません。「CSV を出力」は使用記録のみで表計算向け、復元には使えません。どちらもプログラム本体を含みません。"
+  },
+  "5. 检查并修复、打开文件夹": {
+    "en": "5. Check and repair, open folders",
+    "ja": "5. 確認と修復、フォルダを開く"
+  },
+  "“检查并修复”会做完整性检查、整理索引并回收空闲页，不会补回已经丢失的记录，建议先备份。“打开数据文件夹”和“打开备份文件夹”可以手动查看或复制文件；不要在应用运行时手动替换数据库。": {
+    "en": "Check and repair runs integrity checks, optimizes indexes, and reclaims free pages; it cannot recover lost records, so back up first. Open data/backup folders lets you inspect or copy files manually; do not replace the database while the app is running.",
+    "ja": "「確認と修復」は整合性検査、インデックス整理、空きページ回収を行いますが、失われた記録は復元できません。先にバックアップしてください。「データ/バックアップフォルダを開く」で手動確認・コピーができます。実行中に DB を手動で置き換えないでください。"
+  },
+  "说明": {
+    "en": "Guide",
+    "ja": "ガイド"
+  },
+  "使用说明": {
+    "en": "User guide",
+    "ja": "使い方"
+  },
+  "数据、备份、目标与诊断": {
+    "en": "Data, backups, goals, and diagnostics",
+    "ja": "データ・バックアップ・目標・診断"
+  },
+  "数据与备份说明": {
+    "en": "Data and backup guide",
+    "ja": "データとバックアップの説明"
+  },
+  "数据位置、自动备份、恢复、合并、导出与修复": {
+    "en": "Data location, automatic backups, restore, merge, export, and repair",
+    "ja": "保存場所、自動バックアップ、復元、統合、出力、修復"
+  },
+  "时隅的数据全部保存在本机。下面把数据说明和备份操作放在一起；展开这一节即可查看全部内容。": {
+    "en": "All Nookhour data stays on this device. Data details and backup operations are combined below; expand this section to see everything.",
+    "ja": "Nookhour のデータはすべてこの PC に保存されます。データの説明とバックアップ操作をまとめました。この節を展開するとすべて確認できます。"
+  },
+  "每日目标、每日/每周小结、提醒排查": {
+    "en": "Daily goals, daily/weekly summaries, reminder troubleshooting",
+    "ja": "日次目標、毎日/毎週のまとめ、通知の確認"
+  },
+  "何时诊断、如何操作、结果与隐私": {
+    "en": "When to diagnose, how to run it, results, and privacy",
+    "ja": "診断のタイミング、手順、結果、プライバシー"
+  },
+  "详细说明": {
+    "en": "Detailed guide",
+    "ja": "詳細ガイド"
+  },
+  "渐变主题": {
+    "en": "Gradient theme",
+    "ja": "グラデーションテーマ"
+  },
+  "使用两色渐变，主视觉、按钮和选中状态会更有层次。": {
+    "en": "Use a two-color gradient for a richer hero, buttons, and selected states.",
+    "ja": "2色グラデーションでメインビジュアル・ボタン・選択状態に奥行きを出します。"
+  },
+  "自定义渐变": {
+    "en": "Custom gradient",
+    "ja": "カスタムグラデーション"
+  },
+  "分别选择起点和终点颜色，再应用。": {
+    "en": "Pick a start and end color, then apply.",
+    "ja": "開始色と終了色を選んで適用します。"
+  },
+  "渐变起点颜色": {
+    "en": "Gradient start color",
+    "ja": "グラデーション開始色"
+  },
+  "渐变终点颜色": {
+    "en": "Gradient end color",
+    "ja": "グラデーション終了色"
+  },
+  "应用渐变": {
+    "en": "Apply gradient",
+    "ja": "グラデーションを適用"
+  },
+  "纯色": {
+    "en": "Solid",
+    "ja": "単色"
+  },
+  "青绿 → 海蓝": {
+    "en": "Teal → Sea blue",
+    "ja": "ティール → シーブルー"
+  },
+  "海蓝 → 雾紫": {
+    "en": "Sea blue → Mist violet",
+    "ja": "シーブルー → ミストバイオレット"
+  },
+  "琥珀 → 玫红": {
+    "en": "Amber → Rose",
+    "ja": "アンバー → ローズ"
+  },
+  "雾紫 → 海蓝": {
+    "en": "Mist violet → Sea blue",
+    "ja": "ミストバイオレット → シーブルー"
+  },
+  "全屏应用不判离开": {
+    "en": "Fullscreen apps don't count as away",
+    "ja": "全画面アプリは離席扱いにしない"
+  },
+  "看电影、演示或全屏游戏时，即使长时间不碰键鼠也继续计时；关闭后按上面的离开判定处理。": {
+    "en": "Keep counting while watching a movie, presenting, or playing a fullscreen game, even without keyboard or mouse input. Turn this off to use the away detection above.",
+    "ja": "映画・プレゼン・全画面ゲームの間は、キーボードやマウスを長時間操作しなくても記録を続けます。オフにすると上の離席判定に従います。"
+  },
+  "应用时长": {
+    "en": "App usage",
+    "ja": "アプリ使用時間"
+  },
+  "应用时长与合并": {
+    "en": "App usage and merging",
+    "ja": "アプリ使用時間と統合"
+  },
+  "同一个软件如果因为改过识别方式被记成多个名字，可以在下面选中它们合并成一条；合并会改写历史记录，操作前自动备份数据库。": {
+    "en": "If the same app was recorded under several names after you changed how it is recognized, select them below and merge them into one. Merging rewrites history; the database is backed up first.",
+    "ja": "認識方法を変えたことで同じアプリが複数の名前で記録されている場合、下で選んで1つに統合できます。統合は履歴を書き換えます（実行前にデータベースを自動バックアップ）。"
+  },
+  "合并所选": {
+    "en": "Merge selected",
+    "ja": "選択を統合"
+  },
+  "合并到": {
+    "en": "Merge into",
+    "ja": "統合先"
+  },
+  "或输入新名称": {
+    "en": "or type a new name",
+    "ja": "または新しい名前を入力"
+  },
+  "先勾选要合并的应用": {
+    "en": "Select the apps to merge first",
+    "ja": "まず統合するアプリを選択してください"
+  },
+  "总时长": {
+    "en": "Total",
+    "ja": "合計"
+  },
+  "片段": {
+    "en": "Segments",
+    "ja": "セグメント"
+  },
+  "最近进程": {
+    "en": "Latest process",
+    "ja": "最近のプロセス"
+  },
+  "正在统计应用时长…": {
+    "en": "Counting app usage…",
+    "ja": "アプリ使用時間を集計中…"
+  },
+  "删除记录": {
+    "en": "Delete records",
+    "ja": "記録を削除"
+  },
+  "只改变仪表盘里的显示名称，原始识别记录、分类、图标和统计都不会变；改名后「应用时长」表会同步显示新名称。": {
+    "en": "Only the display name in the dashboard changes; the original records, categories, icons, and statistics stay the same. The app usage table shows the new name as well.",
+    "ja": "ダッシュボードの表示名だけが変わります（元の記録・カテゴリ・アイコン・統計は変わりません）。アプリ使用時間の表にも新しい名前が反映されます。"
+  },
+  "展开全部": {
+    "en": "Show all",
+    "ja": "すべて表示"
+  },
+  "收起": {
+    "en": "Collapse",
+    "ja": "折りたたむ"
+  },
+  "15 天": {
+    "en": "15 days",
+    "ja": "15 日"
+  },
+  "1 个月": {
+    "en": "1 month",
+    "ja": "1 か月"
+  },
+  "3 个月": {
+    "en": "3 months",
+    "ja": "3 か月"
+  },
+  "6 个月": {
+    "en": "6 months",
+    "ja": "6 か月"
+  },
+  "趋势时间范围": {
+    "en": "Trend range",
+    "ja": "トレンド期間"
+  },
+  "分类趋势": {
+    "en": "Category trend",
+    "ja": "カテゴリ別トレンド"
+  }
+}

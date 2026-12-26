@@ -1,0 +1,18 @@
+{
+  "name": "nookhour-web",
+  "private": true,
+  "version": "1.6.0",
+  "description": "时隅 Nookhour 前端面板（源码为 ES 模块，构建后产出单个 app.js）",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node --check src/main.js && node --check app.js",
+    "pretest": "node build.mjs",
+    "test": "node tests/boot.test.mjs",
+    "test:live": "node tests/boot-live.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.0"
+  }
+}
